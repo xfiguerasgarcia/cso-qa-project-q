@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "1.0",
+  "owner": "Xavier Figueras",
+  "statusDefinitions": {
+    "AVAILABLE": "Implemented, evidence-backed, tested, and usable when its declared source is available.",
+    "PARTIAL": "Implemented with an explicit, evidence-backed limitation that must be reviewed before relying on it.",
+    "UNSUPPORTED": "No validated rule or source is available; Reader must not infer a result."
+  },
+  "catalog": {
+    "issue-eligibility": "Reader-qualified issue scope and exclusions",
+    "priority-criticality": "Original priority plus normalized criticality",
+    "priority-dimensions": "Stable Reader-issued priority dimension identifiers",
+    "resolution-outcomes": "Normalized final-resolution outcomes",
+    "lifecycle-events": "Completed and reopened workflow events",
+    "lifecycle-facts": "Batched factual lifecycle aggregates",
+    "cycle-time": "Per-issue created-to-final-resolution measurement",
+    "cycle-time-facts": "Batched factual cycle-time totals",
+    "component-classification": "Reader interpretation of Jira Components",
+    "feature-classification": "Reader interpretation of a game Feature",
+    "game-areas": "Reader-issued Game Area catalogue and facts",
+    "player-facing": "Reader player-facing classification",
+    "release-context": "Current release context used for environment interpretation",
+    "historical-release-state": "As-of release-state evidence for historical environment classification",
+    "release-catalog": "Reader-owned release selection and catalog",
+    "release-timeline": "Dated release list with Reader-owned status",
+    "release-membership": "Selected Affects Version membership",
+    "release-cohorts": "Pre/post/DEV/RT release issue subsets",
+    "release-deadline-facts": "Completion-state facts at a release or lockdown deadline",
+    "issue-history": "Batched daily historical issue facts",
+    "issue-facts": "Batched daily or period issue facts",
+    "discovery-context": "Normalized discovery-context evidence"
+  },
+  "games": {
+    "stfc": {
+      "adapterCapabilityVersion": "stfc.v1",
+      "owner": "Xavier Figueras",
+      "sources": {
+        "jira": "Jira ST Bugs, current Affects Version release state, and project versions"
+      },
+      "capabilities": {
+        "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Project, issue type, and Components must be supplied; ST Bugs with the Web component are excluded.", "testEvidence": "STFC eligibility fixtures" },
+        "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; P0 / Critical and P1 / Important are critical.", "testEvidence": "STFC priority fixtures" },
+        "release-context": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Affects Version and each current Jira version released state must be supplied. Empty Affects Version is LIVE by approved business rule.", "testEvidence": "STFC environment fixtures" },
+        "release-catalog": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Current Jira project version ID, release state, archive state, and release date must be supplied.", "testEvidence": "STFC release catalog fixtures" }
+      }
+    },
+    "stumble-guys": {
+      "adapterCapabilityVersion": "stumble-guys-space.v32",
+      "owner": "Xavier Figueras",
+      "sources": {
+        "jira": "Jira SPACE Bugs, versions, issue fields, and changelog",
+        "historicalVersionStates": "Reader-owned historical SPACE version-state observations",
+        "lockdown": "Reader-owned approved lockdown metadata"
+      },
+      "capabilities": {
+        "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Project, issue type, status, and Components must be supplied.", "testEvidence": "SPACE eligibility fixtures" },
+        "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; P0/P1 are critical.", "testEvidence": "SPACE priority fixtures" },
+        "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied; the approved Done, Won't Fix, By Design, Duplicate, and Other grouping is applied.", "testEvidence": "resolution outcome fixtures" },
+        "lifecycle-events": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Complete Jira changelog status events are required.", "testEvidence": "lifecycle fixtures" },
+        "lifecycle-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Configured Jira changelog transport is required.", "testEvidence": "lifecycle facts fixtures" },
+        "cycle-time": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira created and final resolutiondate must be valid.", "testEvidence": "cycle-time fixtures" },
+        "cycle-time-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Eligible context-selected issues with final resolution dates are required.", "testEvidence": "cycle-time facts fixtures" },
+        "component-classification": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Components must be supplied; the primary Component is Reader-owned.", "testEvidence": "component fixtures" },
+        "game-areas": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Reader Component-to-Game-Area catalogue must be available.", "testEvidence": "Game Area fixtures" },
+        "player-facing": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Eligible LIVE issue and supplied labels matching the approved label policy are required.", "testEvidence": "player-facing label fixtures" },
+        "release-context": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Affects Versions and current Jira release state must be supplied.", "testEvidence": "environment fixtures" },
+        "historical-release-state": { "status": "AVAILABLE", "source": "Reader historical version-state ledger", "evidenceRequirement": "Exact-dated or explicit last-known version-state observations are required; requests without the required observation return unavailable.", "testEvidence": "historical release-state ledger and classification fixtures" },
+        "release-catalog": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira version ID, release state, archive state, and release date must be supplied.", "testEvidence": "release catalog fixtures" },
+        "release-timeline": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Non-archived Jira versions with valid release dates are required.", "testEvidence": "release timeline fixtures" },
+        "release-membership": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected Jira version and issue Affects Versions must be supplied.", "testEvidence": "release membership fixtures" },
+        "release-cohorts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected release, issue creation date, and approved lockdown evidence for DEV/RT are required.", "testEvidence": "release cohort fixtures" },
+        "release-deadline-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected cohort and complete Jira status changelog are required.", "testEvidence": "release deadline fixtures" },
+        "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current release context are required.", "testEvidence": "issue history fixtures" },
+        "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "issue facts fixtures" },
+        "discovery-context": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bug found during field must be supplied; unmapped values remain UNKNOWN.", "testEvidence": "discovery-context fixtures" }
+      }
+    },
+    "dice-with-buddies": {
+      "adapterCapabilityVersion": "dice-with-buddies.v5",
+      "owner": "Xavier Figueras",
+      "sources": {
+        "jira": "Jira DICEPROJ Bugs, versions, issue fields, and changelog",
+        "asana": "Reader-owned Asana Releases project 1209554880845130",
+        "confluence": "Reader-owned Confluence QA Labels Glossary 484180997"
+      },
+      "capabilities": {
+        "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Project, issue type, status, Components, and Labels must be supplied.", "testEvidence": "Dice eligibility fixtures" },
+        "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; Blocker/Critical are critical.", "testEvidence": "Dice priority fixtures" },
+        "priority-dimensions": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Reader-issued Dice priority catalogue is configured.", "testEvidence": "Dice priority dimension fixtures" },
+        "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied.", "testEvidence": "Dice resolution outcome fixtures" },
+        "lifecycle-events": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Complete Jira changelog status events are required.", "testEvidence": "Dice lifecycle fixtures" },
+        "lifecycle-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Configured Jira changelog transport is required.", "testEvidence": "Dice lifecycle facts fixtures" },
+        "cycle-time": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira created and final resolutiondate must be valid.", "testEvidence": "Dice cycle-time fixtures" },
+        "cycle-time-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Eligible context-selected issues with final resolution dates are required.", "testEvidence": "Dice cycle-time facts fixtures" },
+        "feature-classification": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A Jira label must match the Reader-owned glossary Feature mapping.", "testEvidence": "Dice Feature fixtures" },
+        "game-areas": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "Reader-issued Feature/Game Area catalogue must be available.", "testEvidence": "Dice Game Area fixtures" },
+        "release-context": { "status": "AVAILABLE", "source": "asana", "evidenceRequirement": "A matching Jira version and dated Asana release record are required.", "testEvidence": "Dice release context fixtures" },
+        "historical-release-state": { "status": "AVAILABLE", "source": "asana+jira", "evidenceRequirement": "Asana's authoritative ordered release catalogue, a rollout date on or before the requested date, and complete Jira Affects/Fix Version changelog evidence are required.", "testEvidence": "Dice historical release-context fixture" },
+        "release-catalog": { "status": "AVAILABLE", "source": "asana", "evidenceRequirement": "A matching Jira version and dated Asana release record are required.", "testEvidence": "Dice release catalog fixtures" },
+        "release-timeline": { "status": "AVAILABLE", "source": "asana", "evidenceRequirement": "A dated Asana release record must match a non-archived Jira version.", "testEvidence": "adapter-owned release timeline fixtures" },
+        "release-membership": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected Jira version and issue Affects Versions must be supplied.", "testEvidence": "Dice release membership fixtures" },
+        "release-cohorts": { "status": "AVAILABLE", "source": "asana", "evidenceRequirement": "Selected release and Asana release/lockdown dates are required.", "testEvidence": "Dice release cohort fixtures" },
+        "release-deadline-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected cohort and complete Jira status changelog are required.", "testEvidence": "Dice release deadline fixtures" },
+        "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current Dice release context are required.", "testEvidence": "Dice factual API fixtures" },
+        "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "Dice factual API fixtures" }
+      }
+    },
+    "scrabble-go": {
+      "adapterCapabilityVersion": "scrabble-go.v3",
+      "owner": "Xavier Figueras",
+      "sources": { "jira": "Jira SCR Bugs, versions, issue fields, and changelog", "confluence": "Reader-owned Confluence Releases Data database 1994620992" },
+      "capabilities": {
+        "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "SCR Bug scope and Scrabble Version customfield_11095 must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "lifecycle-events": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Complete Jira changelog status events are required.", "testEvidence": "Scrabble factual API fixtures" },
+        "lifecycle-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Configured Jira changelog transport is required.", "testEvidence": "Scrabble factual API fixtures" },
+        "cycle-time": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira created and final resolutiondate must be valid.", "testEvidence": "Scrabble factual API fixtures" },
+        "cycle-time-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Eligible context-selected issues with final resolution dates are required.", "testEvidence": "Scrabble factual API fixtures" },
+        "release-context": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A product-scoped, dated Confluence release must match a Jira version.", "testEvidence": "configured ScrabbleGO source fixture" },
+        "historical-release-state": { "status": "AVAILABLE", "source": "confluence+jira", "evidenceRequirement": "A dated Releases Data row with Android Rollout Start and complete Jira Affects Version/Scrabble Version changelog evidence are required; missing evidence returns unavailable.", "testEvidence": "Scrabble historical release-context fixture" },
+        "release-catalog": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A product-scoped, dated Confluence release must match a Jira version.", "testEvidence": "Scrabble adapter fixtures" },
+        "release-timeline": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A product-scoped Confluence Android Rollout Start must match a non-archived Jira version.", "testEvidence": "adapter-owned release timeline fixtures" },
+        "release-membership": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected Jira version and issue Affects Versions must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "release-cohorts": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "Selected Confluence release date and lockdown date are required.", "testEvidence": "Scrabble release cohort fixtures" },
+        "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current release context are required.", "testEvidence": "Scrabble factual API fixtures" },
+        "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "Scrabble factual API fixtures" }
+      }
+    },
+    "scrabble-2": {
+      "adapterCapabilityVersion": "scrabble-2.v3",
+      "owner": "Xavier Figueras",
+      "sources": { "jira": "Jira SCR Bugs, versions, issue fields, and changelog", "confluence": "Reader-owned Confluence Releases Data database 1994620992" },
+      "capabilities": {
+        "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "SCR Bug scope and Scrabble Version customfield_11095 must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "lifecycle-events": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Complete Jira changelog status events are required.", "testEvidence": "Scrabble factual API fixtures" },
+        "lifecycle-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Configured Jira changelog transport is required.", "testEvidence": "Scrabble factual API fixtures" },
+        "cycle-time": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira created and final resolutiondate must be valid.", "testEvidence": "Scrabble factual API fixtures" },
+        "cycle-time-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Eligible context-selected issues with final resolution dates are required.", "testEvidence": "Scrabble factual API fixtures" },
+        "release-context": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A product-scoped, dated Confluence release must match a Jira version.", "testEvidence": "Scrabble adapter fixtures" },
+        "historical-release-state": { "status": "AVAILABLE", "source": "confluence+jira", "evidenceRequirement": "A dated Releases Data row with Android Rollout Start and complete Jira Affects Version/Scrabble Version changelog evidence are required; missing evidence returns unavailable.", "testEvidence": "Scrabble historical release-context fixture" },
+        "release-catalog": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A product-scoped, dated Confluence release must match a Jira version.", "testEvidence": "Scrabble adapter fixtures" },
+        "release-timeline": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A product-scoped Confluence Android Rollout Start must match a non-archived Jira version.", "testEvidence": "adapter-owned release timeline fixtures" },
+        "release-membership": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected Jira version and issue Affects Versions must be supplied.", "testEvidence": "Scrabble adapter fixtures" },
+        "release-cohorts": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "Selected Confluence release date and lockdown date are required.", "testEvidence": "Scrabble release cohort fixtures" },
+        "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current release context are required.", "testEvidence": "Scrabble factual API fixtures" },
+        "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "Scrabble factual API fixtures" }
+      }
+    },
+    "wheel-of-fortune": {
+      "adapterCapabilityVersion": "wheel-of-fortune.v2",
+      "owner": "Xavier Figueras",
+      "sources": { "jira": "Jira WOF Bugs, versions, issue fields, and changelog", "confluence": "Reader-owned Confluence Builds 669255125" },
+      "capabilities": {
+        "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "WOF Bug scope and workflow status must be supplied.", "testEvidence": "WOF adapter fixtures" },
+        "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; Blocker/Critical are critical.", "testEvidence": "WOF adapter fixtures" },
+        "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied.", "testEvidence": "WOF adapter fixtures" },
+        "lifecycle-events": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Complete Jira changelog status events are required.", "testEvidence": "WOF adapter fixtures" },
+        "lifecycle-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Configured Jira changelog transport is required.", "testEvidence": "WOF factual API fixtures" },
+        "cycle-time": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira created and final resolutiondate must be valid.", "testEvidence": "WOF factual API fixtures" },
+        "cycle-time-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Eligible context-selected issues with final resolution dates are required.", "testEvidence": "WOF factual API fixtures" },
+        "release-context": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A production LIVE build in Confluence must match a numeric Jira version.", "testEvidence": "WOF adapter fixtures" },
+        "release-catalog": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A production LIVE build in Confluence must match a numeric Jira version.", "testEvidence": "WOF adapter fixtures" },
+        "release-timeline": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A dated LIVE Confluence build must match a non-archived numeric Jira version.", "testEvidence": "adapter-owned release timeline fixtures" },
+        "release-membership": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected Jira version and issue Affects Versions must be supplied.", "testEvidence": "WOF adapter fixtures" },
+        "release-cohorts": { "status": "PARTIAL", "source": "confluence", "evidenceRequirement": "Release date is available from the Builds source.", "limitation": "PRE_RELEASE_DEFECTS and POST_RELEASE_DEFECTS are supported; DEV_DEFECTS and RT_DEFECTS remain unavailable because no approved lockdown date exists.", "testEvidence": "WOF release cohort fixtures" },
+        "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current production build context are required.", "testEvidence": "WOF factual API fixtures" },
+        "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "WOF factual API fixtures" }
+      }
+    }
+  }
+}

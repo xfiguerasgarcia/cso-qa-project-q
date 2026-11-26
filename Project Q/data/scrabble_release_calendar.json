@@ -1,0 +1,118 @@
+{
+  "updatedAt": "2026-11-09T08:38:04.351Z",
+  "pageId": "101555866",
+  "releases": [
+    {
+      "product": "Scrabble Go",
+      "version": "1.111.0",
+      "name": "Release 1.111.0",
+      "lockdownDate": "2026-09-14",
+      "releaseDate": "2026-09-21"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.110.0",
+      "name": "Release 1.110.0",
+      "lockdownDate": "2026-09-10",
+      "releaseDate": "2026-09-14"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.109.3",
+      "name": "Release 1.109.3",
+      "lockdownDate": "2026-08-10",
+      "releaseDate": "2026-08-13"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.109.2",
+      "name": "Release 1.109.2",
+      "lockdownDate": "2026-08-03",
+      "releaseDate": "2026-08-06"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.109.1",
+      "name": "Release 1.109.1",
+      "lockdownDate": "2026-07-20",
+      "releaseDate": "2026-07-23"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.109.0",
+      "name": "Release 1.109.0",
+      "lockdownDate": "2026-07-13",
+      "releaseDate": "2026-07-16"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.108.0",
+      "name": "Release 1.108.0",
+      "lockdownDate": "2026-06-29",
+      "releaseDate": "2026-07-02"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.107.3",
+      "name": "Release 1.107.3",
+      "lockdownDate": "2026-06-22",
+      "releaseDate": "2026-06-25"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.107.2",
+      "name": "Release 1.107.2",
+      "lockdownDate": "2026-06-15",
+      "releaseDate": "2026-06-18"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.107.1",
+      "name": "Release 1.107.1",
+      "lockdownDate": "2026-06-01",
+      "releaseDate": "2026-06-04"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.107.0",
+      "name": "Release 1.107.0",
+      "lockdownDate": "2026-05-04",
+      "releaseDate": "2026-05-07"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.106.0",
+      "name": "Release 1.106.0",
+      "lockdownDate": "2026-04-16",
+      "releaseDate": "2026-04-21"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.105.2",
+      "name": "Release 1.105.2",
+      "lockdownDate": "2026-04-01",
+      "releaseDate": "2026-04-07"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.105.1",
+      "name": "Release 1.105.1",
+      "lockdownDate": "2026-03-18",
+      "releaseDate": "2026-03-18"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.105.0",
+      "name": "Release 1.105.0",
+      "lockdownDate": "2026-03-04",
+      "releaseDate": "2026-03-16"
+    },
+    {
+      "product": "Scrabble Go",
+      "version": "1.104.2",
+      "name": "Release 1.104.2",
+      "lockdownDate": "2026-03-10",
+      "releaseDate": "2026-03-10"
+    }
+  ]
+}

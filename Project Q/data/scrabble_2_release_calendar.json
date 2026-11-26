@@ -1,0 +1,104 @@
+{
+  "updatedAt": "2026-11-25T04:58:03.555Z",
+  "pageId": "101555866",
+  "releases": [
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.34.1",
+      "name": "Release 2.34.1",
+      "lockdownDate": "2026-09-16",
+      "releaseDate": "2026-09-16"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.34.0",
+      "name": "Release 2.34.0",
+      "lockdownDate": "2026-09-07",
+      "releaseDate": "2026-09-10"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.33.0",
+      "name": "Release 2.33.0",
+      "lockdownDate": "2026-08-24",
+      "releaseDate": "2026-08-27"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.32.0",
+      "name": "Release 2.32.0",
+      "lockdownDate": "2026-08-17",
+      "releaseDate": "2026-08-20"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.31.0",
+      "name": "Release 2.31.0",
+      "lockdownDate": "2026-07-27",
+      "releaseDate": "2026-07-30"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.30.1",
+      "name": "Release 2.30.1",
+      "lockdownDate": "2026-07-13",
+      "releaseDate": "2026-07-20"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.30.0",
+      "name": "Release 2.30.0",
+      "lockdownDate": "2026-06-29",
+      "releaseDate": "2026-07-02"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.29.0",
+      "name": "Release 2.29.0",
+      "lockdownDate": "2026-06-08",
+      "releaseDate": "2026-06-25"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.28.0",
+      "name": "Release 2.28.0",
+      "lockdownDate": "2026-06-01",
+      "releaseDate": "2026-06-04"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.27.1",
+      "name": "Release 2.27.1",
+      "lockdownDate": "2026-05-26",
+      "releaseDate": "2026-05-28"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.27.0",
+      "name": "Release 2.27.0",
+      "lockdownDate": "2026-05-12",
+      "releaseDate": "2026-05-18"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.26.1",
+      "name": "Release 2.26.1",
+      "lockdownDate": "2026-04-23",
+      "releaseDate": "2026-04-27"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.25.0",
+      "name": "Release 2.25.0",
+      "lockdownDate": "2026-03-24",
+      "releaseDate": "2026-03-30"
+    },
+    {
+      "product": "Scrabble (2.0)",
+      "version": "2.24.2",
+      "name": "Release 2.24.2",
+      "lockdownDate": "2026-03-09",
+      "releaseDate": "2026-03-12"
+    }
+  ]
+}

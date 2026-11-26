@@ -1,0 +1,474 @@
+{
+  "updatedAt": "2026-11-06T05:02:47.852Z",
+  "pageId": "484180997",
+  "features": [
+    {
+      "feature": "Achivements",
+      "label": "Achievements"
+    },
+    {
+      "feature": "AdminTool",
+      "label": "AdminTool"
+    },
+    {
+      "feature": "Ads",
+      "label": "Ads"
+    },
+    {
+      "feature": "Adventure",
+      "label": "Adventure"
+    },
+    {
+      "feature": "Albums",
+      "label": "Albums"
+    },
+    {
+      "feature": "Analytics",
+      "label": "Analytics"
+    },
+    {
+      "feature": "Animations",
+      "label": "animations"
+    },
+    {
+      "feature": "AppleSignIn",
+      "label": "AppleSignIn"
+    },
+    {
+      "feature": "Avatar",
+      "label": "Avatar"
+    },
+    {
+      "feature": "BackButton",
+      "label": "Backbutton"
+    },
+    {
+      "feature": "Background",
+      "label": "Background"
+    },
+    {
+      "feature": "Bingo game mode",
+      "label": "Bingo"
+    },
+    {
+      "feature": "BonusRolls",
+      "label": "BonusRolls"
+    },
+    {
+      "feature": "Boosts",
+      "label": "Boost"
+    },
+    {
+      "feature": "Bots",
+      "label": "Bots"
+    },
+    {
+      "feature": "Bowling",
+      "label": "Bowling"
+    },
+    {
+      "feature": "Buddy ranks",
+      "label": "BuddyRanks"
+    },
+    {
+      "feature": "Buffs",
+      "label": "Buffs"
+    },
+    {
+      "feature": "Bulk grant",
+      "label": "BulkGrant"
+    },
+    {
+      "feature": "Bundlelorian",
+      "label": "Bundlelorian"
+    },
+    {
+      "feature": "Celebrations",
+      "label": "Celebrations"
+    },
+    {
+      "feature": "Chat",
+      "label": "Chat"
+    },
+    {
+      "feature": "Cheats",
+      "label": "Cheat"
+    },
+    {
+      "feature": "Collections",
+      "label": "Collections"
+    },
+    {
+      "feature": "Connectivity",
+      "label": "Connectivity"
+    },
+    {
+      "feature": "Coupons",
+      "label": "Coupons"
+    },
+    {
+      "feature": "Csift",
+      "label": "core-csift"
+    },
+    {
+      "feature": "Daily Calendar",
+      "label": "DailyCalendar"
+    },
+    {
+      "feature": "Daily chest",
+      "label": "DailyChest"
+    },
+    {
+      "feature": "deeplink",
+      "label": "deeplink"
+    },
+    {
+      "feature": "DIAM",
+      "label": "diam"
+    },
+    {
+      "feature": "Diam 3/4 ctas",
+      "label": "diam_3ctas"
+    },
+    {
+      "feature": "Dice",
+      "label": "VanityDice"
+    },
+    {
+      "feature": "Dice prize claw",
+      "label": "DicePrizeClaw"
+    },
+    {
+      "feature": "Dice swap",
+      "label": "Match5"
+    },
+    {
+      "feature": "Dice world",
+      "label": "DiceWorld"
+    },
+    {
+      "feature": "Dice world new onboarding",
+      "label": "core-dw-onboarding"
+    },
+    {
+      "feature": "Dice world race",
+      "label": "DiceWorldRace"
+    },
+    {
+      "feature": "Emblems",
+      "label": "Emblems"
+    },
+    {
+      "feature": "Emoji",
+      "label": "Emoji"
+    },
+    {
+      "feature": "End of game screen",
+      "label": "EOGO"
+    },
+    {
+      "feature": "Energy",
+      "label": "entry_system"
+    },
+    {
+      "feature": "Event engine",
+      "label": "EventEngine"
+    },
+    {
+      "feature": "External reward flow",
+      "label": "core-ext-reward-flow"
+    },
+    {
+      "feature": "Families",
+      "label": "Families"
+    },
+    {
+      "feature": "Family champions / competitive",
+      "label": "CompetitiveFamily"
+    },
+    {
+      "feature": "Family feast",
+      "label": "FamilyFeast"
+    },
+    {
+      "feature": "Family games",
+      "label": "FamilyGames"
+    },
+    {
+      "feature": "Family level up",
+      "label": "core-family-level-up"
+    },
+    {
+      "feature": "Forfeit",
+      "label": "Forfeit"
+    },
+    {
+      "feature": "Frames",
+      "label": "Frames"
+    },
+    {
+      "feature": "Frames",
+      "label": "VanityFrame"
+    },
+    {
+      "feature": "FTUE",
+      "label": "FTUE"
+    },
+    {
+      "feature": "Gameboards",
+      "label": "GameBoard"
+    },
+    {
+      "feature": "GDPR",
+      "label": "GDPR"
+    },
+    {
+      "feature": "Gift grab",
+      "label": "GiftGrab"
+    },
+    {
+      "feature": "GSS",
+      "label": "GSS"
+    },
+    {
+      "feature": "H2H",
+      "label": "H2H"
+    },
+    {
+      "feature": "Haptics",
+      "label": "core-haptics"
+    },
+    {
+      "feature": "High rollers",
+      "label": "highrollers"
+    },
+    {
+      "feature": "Home lobby",
+      "label": "HomeLobby"
+    },
+    {
+      "feature": "IAP",
+      "label": "IAP"
+    },
+    {
+      "feature": "Inbox",
+      "label": "Inbox"
+    },
+    {
+      "feature": "Interstitials",
+      "label": "interstitial"
+    },
+    {
+      "feature": "Inventory",
+      "label": "Inventory"
+    },
+    {
+      "feature": "Kingdoms",
+      "label": "kingdoms"
+    },
+    {
+      "feature": "Level",
+      "label": "level"
+    },
+    {
+      "feature": "Liquid bonus rolls",
+      "label": "liquid_bonus_rolls"
+    },
+    {
+      "feature": "Loading screen",
+      "label": "loadingscreen"
+    },
+    {
+      "feature": "Local notifications",
+      "label": "Localnotifications"
+    },
+    {
+      "feature": "Localization",
+      "label": "Localization"
+    },
+    {
+      "feature": "Login screen",
+      "label": "Loginscreen"
+    },
+    {
+      "feature": "Messages",
+      "label": "messages"
+    },
+    {
+      "feature": "Newsfeed",
+      "label": "Newsfeed"
+    },
+    {
+      "feature": "Onboarding",
+      "label": "onboarding"
+    },
+    {
+      "feature": "Paint&Roll",
+      "label": "Coloring"
+    },
+    {
+      "feature": "Piggy Bank",
+      "label": "PiggyBank"
+    },
+    {
+      "feature": "Pop up store",
+      "label": "PopupStore"
+    },
+    {
+      "feature": "Prize climb Bowling",
+      "label": "PrizeClimbBowling"
+    },
+    {
+      "feature": "Prize Climb classic",
+      "label": "PrizeClimb"
+    },
+    {
+      "feature": "Prizepass",
+      "label": "PrizePass"
+    },
+    {
+      "feature": "Profile",
+      "label": "profile"
+    },
+    {
+      "feature": "Promo modes",
+      "label": "PromoMode"
+    },
+    {
+      "feature": "Purchases",
+      "label": "Purchases"
+    },
+    {
+      "feature": "Push notifications",
+      "label": "PushNotification"
+    },
+    {
+      "feature": "PVP",
+      "label": "PVP"
+    },
+    {
+      "feature": "Road trip",
+      "label": "FamilyRoadTrip"
+    },
+    {
+      "feature": "RV",
+      "label": "RV"
+    },
+    {
+      "feature": "ScopelyID",
+      "label": "ScopelyID"
+    },
+    {
+      "feature": "Score effects",
+      "label": "ScoreEffects"
+    },
+    {
+      "feature": "Scratchers",
+      "label": "Scratchers"
+    },
+    {
+      "feature": "Second bonus roll",
+      "label": "2ndBonusRoll"
+    },
+    {
+      "feature": "Settings",
+      "label": "Settings"
+    },
+    {
+      "feature": "SIWA",
+      "label": "SIWA"
+    },
+    {
+      "feature": "Social",
+      "label": "Social"
+    },
+    {
+      "feature": "Social dice world",
+      "label": "SocialDW"
+    },
+    {
+      "feature": "Solo event",
+      "label": "MilestoneV2"
+    },
+    {
+      "feature": "Soluxlite",
+      "label": "core-soluxlite"
+    },
+    {
+      "feature": "Sounds",
+      "label": "core-sounds"
+    },
+    {
+      "feature": "Star catcher",
+      "label": "StarCatcher"
+    },
+    {
+      "feature": "Stickers",
+      "label": "Stickers"
+    },
+    {
+      "feature": "Store",
+      "label": "store"
+    },
+    {
+      "feature": "Survivor seasons",
+      "label": "SurvivorSeasons"
+    },
+    {
+      "feature": "Tarot cards",
+      "label": "TarotCards"
+    },
+    {
+      "feature": "Tournaments",
+      "label": "Tournaments"
+    },
+    {
+      "feature": "Treasure hunt",
+      "label": "TreasureHunt"
+    },
+    {
+      "feature": "Treasure hunt win streak",
+      "label": "TH_WS"
+    },
+    {
+      "feature": "Tropical race",
+      "label": "Race"
+    },
+    {
+      "feature": "VFX",
+      "label": "VFX"
+    },
+    {
+      "feature": "Victory rush",
+      "label": "Victory_Rush"
+    },
+    {
+      "feature": "Wheels",
+      "label": "Wheel"
+    },
+    {
+      "feature": "Widgets",
+      "label": "Widgets"
+    },
+    {
+      "feature": "Wild Stickers",
+      "label": "WildStickers"
+    },
+    {
+      "feature": "Gold Scratchers",
+      "label": "GoldScratcher"
+    },
+    {
+      "feature": "Energy with BR",
+      "label": "ESE_BR"
+    },
+    {
+      "feature": "Subscription revamp",
+      "label": "SubscriptionVR"
+    },
+    {
+      "feature": "Store Facelift",
+      "label": "core-store"
+    }
+  ]
+}

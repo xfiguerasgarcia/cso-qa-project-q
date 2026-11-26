@@ -1,0 +1,4379 @@
+{
+  "version": 1,
+  "snapshots": {
+    "SPACE:DEV:SPACE-RESOLUTION-OUTCOME-V1-2026-08-04": [
+      {
+        "date": "2026-05-04",
+        "fixed": 685,
+        "byDesign": 66,
+        "wontFix": 64,
+        "duplicate": 88,
+        "other": 1464,
+        "total": 2367
+      },
+      {
+        "date": "2026-05-05",
+        "fixed": 704,
+        "byDesign": 66,
+        "wontFix": 66,
+        "duplicate": 89,
+        "other": 1466,
+        "total": 2391
+      },
+      {
+        "date": "2026-05-06",
+        "fixed": 718,
+        "byDesign": 66,
+        "wontFix": 67,
+        "duplicate": 90,
+        "other": 1469,
+        "total": 2410
+      },
+      {
+        "date": "2026-05-07",
+        "fixed": 722,
+        "byDesign": 66,
+        "wontFix": 68,
+        "duplicate": 94,
+        "other": 1469,
+        "total": 2419
+      },
+      {
+        "date": "2026-05-08",
+        "fixed": 730,
+        "byDesign": 66,
+        "wontFix": 69,
+        "duplicate": 95,
+        "other": 1470,
+        "total": 2430
+      },
+      {
+        "date": "2026-05-09",
+        "fixed": 730,
+        "byDesign": 66,
+        "wontFix": 69,
+        "duplicate": 95,
+        "other": 1470,
+        "total": 2430
+      },
+      {
+        "date": "2026-05-10",
+        "fixed": 730,
+        "byDesign": 66,
+        "wontFix": 69,
+        "duplicate": 95,
+        "other": 1470,
+        "total": 2430
+      },
+      {
+        "date": "2026-05-11",
+        "fixed": 731,
+        "byDesign": 66,
+        "wontFix": 69,
+        "duplicate": 96,
+        "other": 1470,
+        "total": 2432
+      },
+      {
+        "date": "2026-05-12",
+        "fixed": 738,
+        "byDesign": 66,
+        "wontFix": 69,
+        "duplicate": 96,
+        "other": 1470,
+        "total": 2439
+      },
+      {
+        "date": "2026-05-13",
+        "fixed": 754,
+        "byDesign": 66,
+        "wontFix": 70,
+        "duplicate": 96,
+        "other": 1470,
+        "total": 2456
+      },
+      {
+        "date": "2026-05-14",
+        "fixed": 762,
+        "byDesign": 66,
+        "wontFix": 72,
+        "duplicate": 96,
+        "other": 1472,
+        "total": 2468
+      },
+      {
+        "date": "2026-05-15",
+        "fixed": 762,
+        "byDesign": 66,
+        "wontFix": 72,
+        "duplicate": 96,
+        "other": 1473,
+        "total": 2469
+      },
+      {
+        "date": "2026-05-16",
+        "fixed": 762,
+        "byDesign": 66,
+        "wontFix": 72,
+        "duplicate": 96,
+        "other": 1473,
+        "total": 2469
+      },
+      {
+        "date": "2026-05-17",
+        "fixed": 762,
+        "byDesign": 66,
+        "wontFix": 72,
+        "duplicate": 96,
+        "other": 1473,
+        "total": 2469
+      },
+      {
+        "date": "2026-05-18",
+        "fixed": 765,
+        "byDesign": 66,
+        "wontFix": 72,
+        "duplicate": 97,
+        "other": 1474,
+        "total": 2474
+      },
+      {
+        "date": "2026-05-19",
+        "fixed": 767,
+        "byDesign": 67,
+        "wontFix": 73,
+        "duplicate": 97,
+        "other": 1474,
+        "total": 2478
+      },
+      {
+        "date": "2026-05-20",
+        "fixed": 779,
+        "byDesign": 69,
+        "wontFix": 73,
+        "duplicate": 97,
+        "other": 1474,
+        "total": 2492
+      },
+      {
+        "date": "2026-05-21",
+        "fixed": 783,
+        "byDesign": 70,
+        "wontFix": 75,
+        "duplicate": 99,
+        "other": 1476,
+        "total": 2503
+      },
+      {
+        "date": "2026-05-22",
+        "fixed": 793,
+        "byDesign": 70,
+        "wontFix": 75,
+        "duplicate": 99,
+        "other": 1476,
+        "total": 2513
+      },
+      {
+        "date": "2026-05-23",
+        "fixed": 793,
+        "byDesign": 70,
+        "wontFix": 75,
+        "duplicate": 99,
+        "other": 1476,
+        "total": 2513
+      },
+      {
+        "date": "2026-05-24",
+        "fixed": 793,
+        "byDesign": 70,
+        "wontFix": 75,
+        "duplicate": 99,
+        "other": 1476,
+        "total": 2513
+      },
+      {
+        "date": "2026-05-25",
+        "fixed": 802,
+        "byDesign": 70,
+        "wontFix": 75,
+        "duplicate": 99,
+        "other": 1476,
+        "total": 2522
+      },
+      {
+        "date": "2026-05-26",
+        "fixed": 815,
+        "byDesign": 73,
+        "wontFix": 75,
+        "duplicate": 100,
+        "other": 1476,
+        "total": 2539
+      },
+      {
+        "date": "2026-05-27",
+        "fixed": 818,
+        "byDesign": 74,
+        "wontFix": 75,
+        "duplicate": 100,
+        "other": 1476,
+        "total": 2543
+      },
+      {
+        "date": "2026-05-28",
+        "fixed": 827,
+        "byDesign": 75,
+        "wontFix": 75,
+        "duplicate": 101,
+        "other": 1478,
+        "total": 2556
+      },
+      {
+        "date": "2026-05-29",
+        "fixed": 835,
+        "byDesign": 75,
+        "wontFix": 75,
+        "duplicate": 101,
+        "other": 1482,
+        "total": 2568
+      },
+      {
+        "date": "2026-05-30",
+        "fixed": 835,
+        "byDesign": 75,
+        "wontFix": 75,
+        "duplicate": 101,
+        "other": 1482,
+        "total": 2568
+      },
+      {
+        "date": "2026-05-31",
+        "fixed": 843,
+        "byDesign": 76,
+        "wontFix": 75,
+        "duplicate": 101,
+        "other": 1482,
+        "total": 2577
+      },
+      {
+        "date": "2026-06-01",
+        "fixed": 850,
+        "byDesign": 78,
+        "wontFix": 75,
+        "duplicate": 101,
+        "other": 1485,
+        "total": 2589
+      },
+      {
+        "date": "2026-06-02",
+        "fixed": 859,
+        "byDesign": 78,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1488,
+        "total": 2602
+      },
+      {
+        "date": "2026-06-03",
+        "fixed": 874,
+        "byDesign": 78,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1490,
+        "total": 2619
+      },
+      {
+        "date": "2026-06-04",
+        "fixed": 905,
+        "byDesign": 80,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1496,
+        "total": 2658
+      },
+      {
+        "date": "2026-06-05",
+        "fixed": 919,
+        "byDesign": 81,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1497,
+        "total": 2674
+      },
+      {
+        "date": "2026-06-06",
+        "fixed": 919,
+        "byDesign": 81,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1497,
+        "total": 2674
+      },
+      {
+        "date": "2026-06-07",
+        "fixed": 922,
+        "byDesign": 81,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1498,
+        "total": 2678
+      },
+      {
+        "date": "2026-06-08",
+        "fixed": 927,
+        "byDesign": 81,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1498,
+        "total": 2683
+      },
+      {
+        "date": "2026-06-09",
+        "fixed": 935,
+        "byDesign": 81,
+        "wontFix": 75,
+        "duplicate": 102,
+        "other": 1498,
+        "total": 2691
+      },
+      {
+        "date": "2026-06-10",
+        "fixed": 938,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1500,
+        "total": 2697
+      },
+      {
+        "date": "2026-06-11",
+        "fixed": 941,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1502,
+        "total": 2702
+      },
+      {
+        "date": "2026-06-12",
+        "fixed": 944,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1503,
+        "total": 2706
+      },
+      {
+        "date": "2026-06-13",
+        "fixed": 944,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1503,
+        "total": 2706
+      },
+      {
+        "date": "2026-06-14",
+        "fixed": 944,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1503,
+        "total": 2706
+      },
+      {
+        "date": "2026-06-15",
+        "fixed": 944,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1505,
+        "total": 2708
+      },
+      {
+        "date": "2026-06-16",
+        "fixed": 947,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1507,
+        "total": 2713
+      },
+      {
+        "date": "2026-06-17",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1508,
+        "total": 2716
+      },
+      {
+        "date": "2026-06-18",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1508,
+        "total": 2716
+      },
+      {
+        "date": "2026-06-19",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1509,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-20",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1509,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-21",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1509,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-22",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1509,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-23",
+        "fixed": 949,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1509,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-24",
+        "fixed": 950,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1509,
+        "total": 2718
+      },
+      {
+        "date": "2026-06-25",
+        "fixed": 950,
+        "byDesign": 81,
+        "wontFix": 76,
+        "duplicate": 102,
+        "other": 1510,
+        "total": 2719
+      },
+      {
+        "date": "2026-06-26",
+        "fixed": 951,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1510,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-27",
+        "fixed": 951,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1510,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-28",
+        "fixed": 951,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1510,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-29",
+        "fixed": 951,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1510,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-30",
+        "fixed": 959,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1510,
+        "total": 2730
+      },
+      {
+        "date": "2026-07-01",
+        "fixed": 960,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1511,
+        "total": 2732
+      },
+      {
+        "date": "2026-07-02",
+        "fixed": 965,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1511,
+        "total": 2737
+      },
+      {
+        "date": "2026-07-03",
+        "fixed": 966,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1512,
+        "total": 2739
+      },
+      {
+        "date": "2026-07-04",
+        "fixed": 967,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1512,
+        "total": 2740
+      },
+      {
+        "date": "2026-07-05",
+        "fixed": 967,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1512,
+        "total": 2740
+      },
+      {
+        "date": "2026-07-06",
+        "fixed": 969,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1513,
+        "total": 2743
+      },
+      {
+        "date": "2026-07-07",
+        "fixed": 969,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1513,
+        "total": 2743
+      },
+      {
+        "date": "2026-07-08",
+        "fixed": 969,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1513,
+        "total": 2743
+      },
+      {
+        "date": "2026-07-09",
+        "fixed": 971,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 103,
+        "other": 1513,
+        "total": 2745
+      },
+      {
+        "date": "2026-07-10",
+        "fixed": 971,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2747
+      },
+      {
+        "date": "2026-07-11",
+        "fixed": 971,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2747
+      },
+      {
+        "date": "2026-07-12",
+        "fixed": 971,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2747
+      },
+      {
+        "date": "2026-07-13",
+        "fixed": 972,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2748
+      },
+      {
+        "date": "2026-07-14",
+        "fixed": 975,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2751
+      },
+      {
+        "date": "2026-07-15",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-16",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-17",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-18",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-19",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-20",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-21",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-22",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 104,
+        "other": 1514,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-23",
+        "fixed": 977,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2756
+      },
+      {
+        "date": "2026-07-24",
+        "fixed": 978,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2757
+      },
+      {
+        "date": "2026-07-25",
+        "fixed": 978,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2757
+      },
+      {
+        "date": "2026-07-26",
+        "fixed": 978,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2757
+      },
+      {
+        "date": "2026-07-27",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-28",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-29",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-30",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 77,
+        "duplicate": 105,
+        "other": 1516,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-31",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 98,
+        "duplicate": 105,
+        "other": 1517,
+        "total": 2782
+      },
+      {
+        "date": "2026-08-01",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 98,
+        "duplicate": 105,
+        "other": 1517,
+        "total": 2782
+      },
+      {
+        "date": "2026-08-02",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 98,
+        "duplicate": 105,
+        "other": 1517,
+        "total": 2782
+      },
+      {
+        "date": "2026-08-03",
+        "fixed": 981,
+        "byDesign": 81,
+        "wontFix": 98,
+        "duplicate": 106,
+        "other": 1517,
+        "total": 2783
+      },
+      {
+        "date": "2026-08-04",
+        "fixed": 983,
+        "byDesign": 81,
+        "wontFix": 98,
+        "duplicate": 107,
+        "other": 1518,
+        "total": 2787
+      }
+    ],
+    "SPACE:DEV:SPACE-RESOLUTION-OUTCOME-V2-2026-08-04": [
+      {
+        "date": "2026-05-04",
+        "done": 1871,
+        "wontFix": 145,
+        "byDesign": 107,
+        "duplicate": 88,
+        "other": 156,
+        "total": 2367
+      },
+      {
+        "date": "2026-05-05",
+        "done": 1890,
+        "wontFix": 147,
+        "byDesign": 107,
+        "duplicate": 89,
+        "other": 158,
+        "total": 2391
+      },
+      {
+        "date": "2026-05-06",
+        "done": 1904,
+        "wontFix": 149,
+        "byDesign": 108,
+        "duplicate": 90,
+        "other": 159,
+        "total": 2410
+      },
+      {
+        "date": "2026-05-07",
+        "done": 1908,
+        "wontFix": 150,
+        "byDesign": 108,
+        "duplicate": 94,
+        "other": 159,
+        "total": 2419
+      },
+      {
+        "date": "2026-05-08",
+        "done": 1917,
+        "wontFix": 151,
+        "byDesign": 108,
+        "duplicate": 95,
+        "other": 159,
+        "total": 2430
+      },
+      {
+        "date": "2026-05-09",
+        "done": 1917,
+        "wontFix": 151,
+        "byDesign": 108,
+        "duplicate": 95,
+        "other": 159,
+        "total": 2430
+      },
+      {
+        "date": "2026-05-10",
+        "done": 1917,
+        "wontFix": 151,
+        "byDesign": 108,
+        "duplicate": 95,
+        "other": 159,
+        "total": 2430
+      },
+      {
+        "date": "2026-05-11",
+        "done": 1918,
+        "wontFix": 151,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 159,
+        "total": 2432
+      },
+      {
+        "date": "2026-05-12",
+        "done": 1925,
+        "wontFix": 151,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 159,
+        "total": 2439
+      },
+      {
+        "date": "2026-05-13",
+        "done": 1941,
+        "wontFix": 152,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 159,
+        "total": 2456
+      },
+      {
+        "date": "2026-05-14",
+        "done": 1949,
+        "wontFix": 154,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 161,
+        "total": 2468
+      },
+      {
+        "date": "2026-05-15",
+        "done": 1949,
+        "wontFix": 154,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 162,
+        "total": 2469
+      },
+      {
+        "date": "2026-05-16",
+        "done": 1949,
+        "wontFix": 154,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 162,
+        "total": 2469
+      },
+      {
+        "date": "2026-05-17",
+        "done": 1949,
+        "wontFix": 154,
+        "byDesign": 108,
+        "duplicate": 96,
+        "other": 162,
+        "total": 2469
+      },
+      {
+        "date": "2026-05-18",
+        "done": 1952,
+        "wontFix": 154,
+        "byDesign": 108,
+        "duplicate": 97,
+        "other": 163,
+        "total": 2474
+      },
+      {
+        "date": "2026-05-19",
+        "done": 1954,
+        "wontFix": 155,
+        "byDesign": 109,
+        "duplicate": 97,
+        "other": 163,
+        "total": 2478
+      },
+      {
+        "date": "2026-05-20",
+        "done": 1966,
+        "wontFix": 155,
+        "byDesign": 111,
+        "duplicate": 97,
+        "other": 163,
+        "total": 2492
+      },
+      {
+        "date": "2026-05-21",
+        "done": 1971,
+        "wontFix": 157,
+        "byDesign": 112,
+        "duplicate": 99,
+        "other": 164,
+        "total": 2503
+      },
+      {
+        "date": "2026-05-22",
+        "done": 1981,
+        "wontFix": 157,
+        "byDesign": 112,
+        "duplicate": 99,
+        "other": 164,
+        "total": 2513
+      },
+      {
+        "date": "2026-05-23",
+        "done": 1981,
+        "wontFix": 157,
+        "byDesign": 112,
+        "duplicate": 99,
+        "other": 164,
+        "total": 2513
+      },
+      {
+        "date": "2026-05-24",
+        "done": 1981,
+        "wontFix": 157,
+        "byDesign": 112,
+        "duplicate": 99,
+        "other": 164,
+        "total": 2513
+      },
+      {
+        "date": "2026-05-25",
+        "done": 1990,
+        "wontFix": 157,
+        "byDesign": 112,
+        "duplicate": 99,
+        "other": 164,
+        "total": 2522
+      },
+      {
+        "date": "2026-05-26",
+        "done": 2003,
+        "wontFix": 157,
+        "byDesign": 115,
+        "duplicate": 100,
+        "other": 164,
+        "total": 2539
+      },
+      {
+        "date": "2026-05-27",
+        "done": 2006,
+        "wontFix": 157,
+        "byDesign": 116,
+        "duplicate": 100,
+        "other": 164,
+        "total": 2543
+      },
+      {
+        "date": "2026-05-28",
+        "done": 2016,
+        "wontFix": 157,
+        "byDesign": 118,
+        "duplicate": 101,
+        "other": 164,
+        "total": 2556
+      },
+      {
+        "date": "2026-05-29",
+        "done": 2028,
+        "wontFix": 157,
+        "byDesign": 118,
+        "duplicate": 101,
+        "other": 164,
+        "total": 2568
+      },
+      {
+        "date": "2026-05-30",
+        "done": 2028,
+        "wontFix": 157,
+        "byDesign": 118,
+        "duplicate": 101,
+        "other": 164,
+        "total": 2568
+      },
+      {
+        "date": "2026-05-31",
+        "done": 2036,
+        "wontFix": 157,
+        "byDesign": 119,
+        "duplicate": 101,
+        "other": 164,
+        "total": 2577
+      },
+      {
+        "date": "2026-06-01",
+        "done": 2043,
+        "wontFix": 157,
+        "byDesign": 121,
+        "duplicate": 101,
+        "other": 167,
+        "total": 2589
+      },
+      {
+        "date": "2026-06-02",
+        "done": 2053,
+        "wontFix": 157,
+        "byDesign": 121,
+        "duplicate": 102,
+        "other": 169,
+        "total": 2602
+      },
+      {
+        "date": "2026-06-03",
+        "done": 2069,
+        "wontFix": 157,
+        "byDesign": 121,
+        "duplicate": 102,
+        "other": 170,
+        "total": 2619
+      },
+      {
+        "date": "2026-06-04",
+        "done": 2104,
+        "wontFix": 157,
+        "byDesign": 124,
+        "duplicate": 102,
+        "other": 171,
+        "total": 2658
+      },
+      {
+        "date": "2026-06-05",
+        "done": 2118,
+        "wontFix": 157,
+        "byDesign": 125,
+        "duplicate": 102,
+        "other": 172,
+        "total": 2674
+      },
+      {
+        "date": "2026-06-06",
+        "done": 2118,
+        "wontFix": 157,
+        "byDesign": 125,
+        "duplicate": 102,
+        "other": 172,
+        "total": 2674
+      },
+      {
+        "date": "2026-06-07",
+        "done": 2121,
+        "wontFix": 157,
+        "byDesign": 125,
+        "duplicate": 102,
+        "other": 173,
+        "total": 2678
+      },
+      {
+        "date": "2026-06-08",
+        "done": 2126,
+        "wontFix": 157,
+        "byDesign": 125,
+        "duplicate": 102,
+        "other": 173,
+        "total": 2683
+      },
+      {
+        "date": "2026-06-09",
+        "done": 2134,
+        "wontFix": 157,
+        "byDesign": 125,
+        "duplicate": 102,
+        "other": 173,
+        "total": 2691
+      },
+      {
+        "date": "2026-06-10",
+        "done": 2137,
+        "wontFix": 158,
+        "byDesign": 126,
+        "duplicate": 102,
+        "other": 174,
+        "total": 2697
+      },
+      {
+        "date": "2026-06-11",
+        "done": 2140,
+        "wontFix": 158,
+        "byDesign": 128,
+        "duplicate": 102,
+        "other": 174,
+        "total": 2702
+      },
+      {
+        "date": "2026-06-12",
+        "done": 2144,
+        "wontFix": 158,
+        "byDesign": 128,
+        "duplicate": 102,
+        "other": 174,
+        "total": 2706
+      },
+      {
+        "date": "2026-06-13",
+        "done": 2144,
+        "wontFix": 158,
+        "byDesign": 128,
+        "duplicate": 102,
+        "other": 174,
+        "total": 2706
+      },
+      {
+        "date": "2026-06-14",
+        "done": 2144,
+        "wontFix": 158,
+        "byDesign": 128,
+        "duplicate": 102,
+        "other": 174,
+        "total": 2706
+      },
+      {
+        "date": "2026-06-15",
+        "done": 2144,
+        "wontFix": 158,
+        "byDesign": 129,
+        "duplicate": 102,
+        "other": 175,
+        "total": 2708
+      },
+      {
+        "date": "2026-06-16",
+        "done": 2147,
+        "wontFix": 158,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 175,
+        "total": 2713
+      },
+      {
+        "date": "2026-06-17",
+        "done": 2149,
+        "wontFix": 158,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2716
+      },
+      {
+        "date": "2026-06-18",
+        "done": 2149,
+        "wontFix": 158,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2716
+      },
+      {
+        "date": "2026-06-19",
+        "done": 2149,
+        "wontFix": 159,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-20",
+        "done": 2149,
+        "wontFix": 159,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-21",
+        "done": 2149,
+        "wontFix": 159,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-22",
+        "done": 2149,
+        "wontFix": 159,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-23",
+        "done": 2149,
+        "wontFix": 159,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2717
+      },
+      {
+        "date": "2026-06-24",
+        "done": 2150,
+        "wontFix": 159,
+        "byDesign": 131,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2718
+      },
+      {
+        "date": "2026-06-25",
+        "done": 2150,
+        "wontFix": 159,
+        "byDesign": 132,
+        "duplicate": 102,
+        "other": 176,
+        "total": 2719
+      },
+      {
+        "date": "2026-06-26",
+        "done": 2151,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 176,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-27",
+        "done": 2151,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 176,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-28",
+        "done": 2151,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 176,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-29",
+        "done": 2151,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 176,
+        "total": 2722
+      },
+      {
+        "date": "2026-06-30",
+        "done": 2159,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 176,
+        "total": 2730
+      },
+      {
+        "date": "2026-07-01",
+        "done": 2160,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2732
+      },
+      {
+        "date": "2026-07-02",
+        "done": 2165,
+        "wontFix": 160,
+        "byDesign": 132,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2737
+      },
+      {
+        "date": "2026-07-03",
+        "done": 2166,
+        "wontFix": 160,
+        "byDesign": 133,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2739
+      },
+      {
+        "date": "2026-07-04",
+        "done": 2167,
+        "wontFix": 160,
+        "byDesign": 133,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2740
+      },
+      {
+        "date": "2026-07-05",
+        "done": 2167,
+        "wontFix": 160,
+        "byDesign": 133,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2740
+      },
+      {
+        "date": "2026-07-06",
+        "done": 2169,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2743
+      },
+      {
+        "date": "2026-07-07",
+        "done": 2169,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2743
+      },
+      {
+        "date": "2026-07-08",
+        "done": 2169,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2743
+      },
+      {
+        "date": "2026-07-09",
+        "done": 2171,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 103,
+        "other": 177,
+        "total": 2745
+      },
+      {
+        "date": "2026-07-10",
+        "done": 2171,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2747
+      },
+      {
+        "date": "2026-07-11",
+        "done": 2171,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2747
+      },
+      {
+        "date": "2026-07-12",
+        "done": 2171,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2747
+      },
+      {
+        "date": "2026-07-13",
+        "done": 2172,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2748
+      },
+      {
+        "date": "2026-07-14",
+        "done": 2175,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2751
+      },
+      {
+        "date": "2026-07-15",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-16",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-17",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-18",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-19",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-20",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-21",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-22",
+        "done": 2177,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 104,
+        "other": 178,
+        "total": 2753
+      },
+      {
+        "date": "2026-07-23",
+        "done": 2178,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2756
+      },
+      {
+        "date": "2026-07-24",
+        "done": 2179,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2757
+      },
+      {
+        "date": "2026-07-25",
+        "done": 2179,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2757
+      },
+      {
+        "date": "2026-07-26",
+        "done": 2179,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2757
+      },
+      {
+        "date": "2026-07-27",
+        "done": 2182,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-28",
+        "done": 2182,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-29",
+        "done": 2182,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-30",
+        "done": 2182,
+        "wontFix": 160,
+        "byDesign": 134,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2760
+      },
+      {
+        "date": "2026-07-31",
+        "done": 2182,
+        "wontFix": 181,
+        "byDesign": 135,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2782
+      },
+      {
+        "date": "2026-08-01",
+        "done": 2182,
+        "wontFix": 181,
+        "byDesign": 135,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2782
+      },
+      {
+        "date": "2026-08-02",
+        "done": 2182,
+        "wontFix": 181,
+        "byDesign": 135,
+        "duplicate": 105,
+        "other": 179,
+        "total": 2782
+      },
+      {
+        "date": "2026-08-03",
+        "done": 2182,
+        "wontFix": 181,
+        "byDesign": 135,
+        "duplicate": 106,
+        "other": 179,
+        "total": 2783
+      },
+      {
+        "date": "2026-08-04",
+        "done": 2184,
+        "wontFix": 181,
+        "byDesign": 135,
+        "duplicate": 107,
+        "other": 180,
+        "total": 2787
+      },
+      {
+        "date": "2026-08-05",
+        "done": 2184,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 107,
+        "other": 180,
+        "total": 2790
+      },
+      {
+        "date": "2026-08-06",
+        "done": 2184,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 107,
+        "other": 180,
+        "total": 2790
+      },
+      {
+        "date": "2026-08-07",
+        "done": 2188,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 107,
+        "other": 183,
+        "total": 2797
+      },
+      {
+        "date": "2026-08-08",
+        "done": 2188,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 107,
+        "other": 183,
+        "total": 2797
+      },
+      {
+        "date": "2026-08-09",
+        "done": 2188,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 107,
+        "other": 183,
+        "total": 2797
+      },
+      {
+        "date": "2026-08-10",
+        "done": 2188,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 108,
+        "other": 183,
+        "total": 2798
+      },
+      {
+        "date": "2026-08-11",
+        "done": 2191,
+        "wontFix": 181,
+        "byDesign": 138,
+        "duplicate": 108,
+        "other": 183,
+        "total": 2801
+      },
+      {
+        "date": "2026-08-12",
+        "done": 2191,
+        "wontFix": 182,
+        "byDesign": 138,
+        "duplicate": 108,
+        "other": 183,
+        "total": 2802
+      },
+      {
+        "date": "2026-08-13",
+        "done": 2199,
+        "wontFix": 182,
+        "byDesign": 141,
+        "duplicate": 108,
+        "other": 184,
+        "total": 2814
+      },
+      {
+        "date": "2026-08-14",
+        "done": 2201,
+        "wontFix": 182,
+        "byDesign": 142,
+        "duplicate": 109,
+        "other": 184,
+        "total": 2818
+      },
+      {
+        "date": "2026-08-15",
+        "done": 2202,
+        "wontFix": 182,
+        "byDesign": 144,
+        "duplicate": 109,
+        "other": 184,
+        "total": 2821
+      },
+      {
+        "date": "2026-08-16",
+        "done": 2196,
+        "wontFix": 182,
+        "byDesign": 144,
+        "duplicate": 109,
+        "other": 184,
+        "total": 2815
+      },
+      {
+        "date": "2026-08-17",
+        "done": 2200,
+        "wontFix": 182,
+        "byDesign": 144,
+        "duplicate": 109,
+        "other": 184,
+        "total": 2819
+      },
+      {
+        "date": "2026-08-18",
+        "done": 2201,
+        "wontFix": 182,
+        "byDesign": 144,
+        "duplicate": 109,
+        "other": 184,
+        "total": 2820
+      },
+      {
+        "date": "2026-08-19",
+        "done": 2211,
+        "wontFix": 184,
+        "byDesign": 144,
+        "duplicate": 109,
+        "other": 184,
+        "total": 2832
+      },
+      {
+        "date": "2026-08-20",
+        "done": 2216,
+        "wontFix": 184,
+        "byDesign": 145,
+        "duplicate": 110,
+        "other": 184,
+        "total": 2839
+      },
+      {
+        "date": "2026-08-21",
+        "done": 2218,
+        "wontFix": 184,
+        "byDesign": 146,
+        "duplicate": 111,
+        "other": 185,
+        "total": 2844
+      },
+      {
+        "date": "2026-08-22",
+        "done": 2218,
+        "wontFix": 184,
+        "byDesign": 146,
+        "duplicate": 111,
+        "other": 185,
+        "total": 2844
+      },
+      {
+        "date": "2026-08-23",
+        "done": 2218,
+        "wontFix": 184,
+        "byDesign": 146,
+        "duplicate": 111,
+        "other": 185,
+        "total": 2844
+      },
+      {
+        "date": "2026-08-24",
+        "done": 2227,
+        "wontFix": 185,
+        "byDesign": 146,
+        "duplicate": 112,
+        "other": 185,
+        "total": 2855
+      },
+      {
+        "date": "2026-08-25",
+        "done": 2229,
+        "wontFix": 185,
+        "byDesign": 147,
+        "duplicate": 113,
+        "other": 185,
+        "total": 2859
+      },
+      {
+        "date": "2026-08-26",
+        "done": 2235,
+        "wontFix": 185,
+        "byDesign": 148,
+        "duplicate": 113,
+        "other": 186,
+        "total": 2867
+      },
+      {
+        "date": "2026-08-27",
+        "done": 2238,
+        "wontFix": 187,
+        "byDesign": 148,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2873
+      },
+      {
+        "date": "2026-08-28",
+        "done": 2242,
+        "wontFix": 187,
+        "byDesign": 149,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2878
+      },
+      {
+        "date": "2026-08-29",
+        "done": 2242,
+        "wontFix": 187,
+        "byDesign": 149,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2878
+      },
+      {
+        "date": "2026-08-30",
+        "done": 2243,
+        "wontFix": 187,
+        "byDesign": 149,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2879
+      },
+      {
+        "date": "2026-08-31",
+        "done": 2248,
+        "wontFix": 187,
+        "byDesign": 149,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2884
+      },
+      {
+        "date": "2026-09-01",
+        "done": 2246,
+        "wontFix": 188,
+        "byDesign": 149,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2883
+      },
+      {
+        "date": "2026-09-02",
+        "done": 2253,
+        "wontFix": 188,
+        "byDesign": 149,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2890
+      },
+      {
+        "date": "2026-09-03",
+        "done": 2261,
+        "wontFix": 189,
+        "byDesign": 156,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2906
+      },
+      {
+        "date": "2026-09-04",
+        "done": 2263,
+        "wontFix": 190,
+        "byDesign": 157,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2910
+      },
+      {
+        "date": "2026-09-05",
+        "done": 2263,
+        "wontFix": 190,
+        "byDesign": 157,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2910
+      },
+      {
+        "date": "2026-09-06",
+        "done": 2263,
+        "wontFix": 190,
+        "byDesign": 158,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2911
+      },
+      {
+        "date": "2026-09-07",
+        "done": 2264,
+        "wontFix": 190,
+        "byDesign": 158,
+        "duplicate": 113,
+        "other": 187,
+        "total": 2912
+      },
+      {
+        "date": "2026-09-08",
+        "done": 2270,
+        "wontFix": 192,
+        "byDesign": 159,
+        "duplicate": 114,
+        "other": 188,
+        "total": 2923
+      },
+      {
+        "date": "2026-09-09",
+        "done": 2270,
+        "wontFix": 192,
+        "byDesign": 159,
+        "duplicate": 114,
+        "other": 188,
+        "total": 2923
+      },
+      {
+        "date": "2026-09-10",
+        "done": 2244,
+        "wontFix": 194,
+        "byDesign": 147,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2878
+      },
+      {
+        "date": "2026-09-11",
+        "done": 2244,
+        "wontFix": 194,
+        "byDesign": 147,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2878
+      },
+      {
+        "date": "2026-09-12",
+        "done": 2248,
+        "wontFix": 195,
+        "byDesign": 147,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2883
+      },
+      {
+        "date": "2026-09-13",
+        "done": 2248,
+        "wontFix": 195,
+        "byDesign": 147,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2883
+      },
+      {
+        "date": "2026-09-14",
+        "done": 2251,
+        "wontFix": 196,
+        "byDesign": 148,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2888
+      },
+      {
+        "date": "2026-09-15",
+        "done": 2253,
+        "wontFix": 196,
+        "byDesign": 148,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2890
+      },
+      {
+        "date": "2026-09-16",
+        "done": 2261,
+        "wontFix": 196,
+        "byDesign": 148,
+        "duplicate": 107,
+        "other": 186,
+        "total": 2898
+      },
+      {
+        "date": "2026-09-17",
+        "done": 2266,
+        "wontFix": 196,
+        "byDesign": 153,
+        "duplicate": 107,
+        "other": 187,
+        "total": 2909
+      },
+      {
+        "date": "2026-09-18",
+        "done": 2273,
+        "wontFix": 196,
+        "byDesign": 157,
+        "duplicate": 107,
+        "other": 190,
+        "total": 2923
+      },
+      {
+        "date": "2026-09-19",
+        "done": 2278,
+        "wontFix": 196,
+        "byDesign": 158,
+        "duplicate": 107,
+        "other": 191,
+        "total": 2930
+      },
+      {
+        "date": "2026-09-21",
+        "done": 2282,
+        "wontFix": 197,
+        "byDesign": 159,
+        "duplicate": 108,
+        "other": 193,
+        "total": 2939
+      },
+      {
+        "date": "2026-09-22",
+        "done": 2285,
+        "wontFix": 197,
+        "byDesign": 159,
+        "duplicate": 108,
+        "other": 193,
+        "total": 2942
+      },
+      {
+        "date": "2026-09-23",
+        "done": 2285,
+        "wontFix": 197,
+        "byDesign": 160,
+        "duplicate": 108,
+        "other": 195,
+        "total": 2945
+      },
+      {
+        "date": "2026-09-24",
+        "done": 2290,
+        "wontFix": 197,
+        "byDesign": 160,
+        "duplicate": 109,
+        "other": 195,
+        "total": 2951
+      },
+      {
+        "date": "2026-09-25",
+        "done": 2290,
+        "wontFix": 197,
+        "byDesign": 160,
+        "duplicate": 109,
+        "other": 195,
+        "total": 2951
+      },
+      {
+        "date": "2026-09-26",
+        "done": 2290,
+        "wontFix": 197,
+        "byDesign": 161,
+        "duplicate": 109,
+        "other": 195,
+        "total": 2952
+      },
+      {
+        "date": "2026-09-27",
+        "done": 2290,
+        "wontFix": 197,
+        "byDesign": 161,
+        "duplicate": 109,
+        "other": 195,
+        "total": 2952
+      },
+      {
+        "date": "2026-09-28",
+        "done": 2290,
+        "wontFix": 197,
+        "byDesign": 161,
+        "duplicate": 109,
+        "other": 195,
+        "total": 2952
+      },
+      {
+        "date": "2026-10-01",
+        "done": 2334,
+        "wontFix": 199,
+        "byDesign": 162,
+        "duplicate": 112,
+        "other": 201,
+        "total": 3008
+      },
+      {
+        "date": "2026-10-02",
+        "done": 2334,
+        "wontFix": 199,
+        "byDesign": 162,
+        "duplicate": 112,
+        "other": 201,
+        "total": 3008
+      },
+      {
+        "date": "2026-10-04",
+        "done": 2319,
+        "wontFix": 195,
+        "byDesign": 158,
+        "duplicate": 110,
+        "other": 196,
+        "total": 2978
+      },
+      {
+        "date": "2026-10-05",
+        "done": 2338,
+        "wontFix": 195,
+        "byDesign": 160,
+        "duplicate": 110,
+        "other": 196,
+        "total": 2999
+      },
+      {
+        "date": "2026-10-06",
+        "done": 2375,
+        "wontFix": 195,
+        "byDesign": 162,
+        "duplicate": 110,
+        "other": 198,
+        "total": 3040
+      },
+      {
+        "date": "2026-10-07",
+        "done": 2379,
+        "wontFix": 195,
+        "byDesign": 162,
+        "duplicate": 111,
+        "other": 201,
+        "total": 3048
+      },
+      {
+        "date": "2026-10-08",
+        "done": 2388,
+        "wontFix": 195,
+        "byDesign": 162,
+        "duplicate": 112,
+        "other": 202,
+        "total": 3059
+      },
+      {
+        "date": "2026-10-09",
+        "done": 2396,
+        "wontFix": 195,
+        "byDesign": 163,
+        "duplicate": 112,
+        "other": 202,
+        "total": 3068
+      },
+      {
+        "date": "2026-10-10",
+        "done": 2396,
+        "wontFix": 195,
+        "byDesign": 163,
+        "duplicate": 112,
+        "other": 202,
+        "total": 3068
+      },
+      {
+        "date": "2026-10-11",
+        "done": 2396,
+        "wontFix": 195,
+        "byDesign": 163,
+        "duplicate": 112,
+        "other": 202,
+        "total": 3068
+      },
+      {
+        "date": "2026-10-12",
+        "done": 2401,
+        "wontFix": 195,
+        "byDesign": 163,
+        "duplicate": 112,
+        "other": 202,
+        "total": 3073
+      },
+      {
+        "date": "2026-10-13",
+        "done": 2406,
+        "wontFix": 196,
+        "byDesign": 163,
+        "duplicate": 113,
+        "other": 204,
+        "total": 3082
+      },
+      {
+        "date": "2026-10-14",
+        "done": 2417,
+        "wontFix": 196,
+        "byDesign": 165,
+        "duplicate": 113,
+        "other": 205,
+        "total": 3096
+      },
+      {
+        "date": "2026-10-15",
+        "done": 2438,
+        "wontFix": 201,
+        "byDesign": 171,
+        "duplicate": 115,
+        "other": 211,
+        "total": 3136
+      },
+      {
+        "date": "2026-10-16",
+        "done": 2447,
+        "wontFix": 201,
+        "byDesign": 171,
+        "duplicate": 116,
+        "other": 211,
+        "total": 3146
+      },
+      {
+        "date": "2026-10-17",
+        "done": 2454,
+        "wontFix": 201,
+        "byDesign": 175,
+        "duplicate": 116,
+        "other": 211,
+        "total": 3157
+      },
+      {
+        "date": "2026-10-18",
+        "done": 2454,
+        "wontFix": 201,
+        "byDesign": 175,
+        "duplicate": 116,
+        "other": 212,
+        "total": 3158
+      },
+      {
+        "date": "2026-10-19",
+        "done": 2455,
+        "wontFix": 196,
+        "byDesign": 170,
+        "duplicate": 114,
+        "other": 208,
+        "total": 3143
+      },
+      {
+        "date": "2026-10-20",
+        "done": 2455,
+        "wontFix": 196,
+        "byDesign": 170,
+        "duplicate": 114,
+        "other": 209,
+        "total": 3144
+      },
+      {
+        "date": "2026-10-21",
+        "done": 2456,
+        "wontFix": 196,
+        "byDesign": 170,
+        "duplicate": 114,
+        "other": 210,
+        "total": 3146
+      },
+      {
+        "date": "2026-10-22",
+        "done": 2480,
+        "wontFix": 197,
+        "byDesign": 171,
+        "duplicate": 115,
+        "other": 211,
+        "total": 3174
+      },
+      {
+        "date": "2026-10-23",
+        "done": 2490,
+        "wontFix": 197,
+        "byDesign": 173,
+        "duplicate": 115,
+        "other": 213,
+        "total": 3188
+      },
+      {
+        "date": "2026-10-24",
+        "done": 2490,
+        "wontFix": 197,
+        "byDesign": 173,
+        "duplicate": 115,
+        "other": 213,
+        "total": 3188
+      },
+      {
+        "date": "2026-10-25",
+        "done": 2491,
+        "wontFix": 197,
+        "byDesign": 173,
+        "duplicate": 115,
+        "other": 213,
+        "total": 3189
+      },
+      {
+        "date": "2026-10-26",
+        "done": 2498,
+        "wontFix": 197,
+        "byDesign": 175,
+        "duplicate": 115,
+        "other": 214,
+        "total": 3199
+      },
+      {
+        "date": "2026-10-27",
+        "done": 2500,
+        "wontFix": 197,
+        "byDesign": 175,
+        "duplicate": 115,
+        "other": 214,
+        "total": 3201
+      },
+      {
+        "date": "2026-10-28",
+        "done": 2516,
+        "wontFix": 198,
+        "byDesign": 181,
+        "duplicate": 115,
+        "other": 244,
+        "total": 3254
+      },
+      {
+        "date": "2026-10-29",
+        "done": 2516,
+        "wontFix": 198,
+        "byDesign": 181,
+        "duplicate": 115,
+        "other": 245,
+        "total": 3255
+      },
+      {
+        "date": "2026-10-30",
+        "done": 2523,
+        "wontFix": 198,
+        "byDesign": 183,
+        "duplicate": 116,
+        "other": 245,
+        "total": 3265
+      },
+      {
+        "date": "2026-10-31",
+        "done": 2526,
+        "wontFix": 199,
+        "byDesign": 183,
+        "duplicate": 116,
+        "other": 248,
+        "total": 3272
+      },
+      {
+        "date": "2026-11-01",
+        "done": 2527,
+        "wontFix": 199,
+        "byDesign": 183,
+        "duplicate": 116,
+        "other": 251,
+        "total": 3276
+      },
+      {
+        "date": "2026-11-02",
+        "done": 2534,
+        "wontFix": 199,
+        "byDesign": 184,
+        "duplicate": 116,
+        "other": 251,
+        "total": 3284
+      },
+      {
+        "date": "2026-11-03",
+        "done": 2543,
+        "wontFix": 199,
+        "byDesign": 185,
+        "duplicate": 116,
+        "other": 254,
+        "total": 3297
+      },
+      {
+        "date": "2026-11-04",
+        "done": 2555,
+        "wontFix": 199,
+        "byDesign": 190,
+        "duplicate": 117,
+        "other": 256,
+        "total": 3317
+      },
+      {
+        "date": "2026-11-05",
+        "done": 2539,
+        "wontFix": 198,
+        "byDesign": 182,
+        "duplicate": 115,
+        "other": 254,
+        "total": 3288
+      },
+      {
+        "date": "2026-11-06",
+        "done": 2539,
+        "wontFix": 198,
+        "byDesign": 182,
+        "duplicate": 115,
+        "other": 254,
+        "total": 3288
+      }
+    ],
+    "DICEPROJ:DEV:DICE-LIVE-DEV-V3-2026-09-18:DICE-RESOLUTION-OUTCOME-V1-2026-09-18": [
+      {
+        "date": "2026-06-23",
+        "done": 2222,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2629
+      },
+      {
+        "date": "2026-06-24",
+        "done": 2223,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2630
+      },
+      {
+        "date": "2026-06-25",
+        "done": 2225,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2632
+      },
+      {
+        "date": "2026-06-26",
+        "done": 2186,
+        "wontFix": 116,
+        "byDesign": 123,
+        "duplicate": 45,
+        "other": 110,
+        "total": 2580
+      },
+      {
+        "date": "2026-06-27",
+        "done": 2186,
+        "wontFix": 116,
+        "byDesign": 123,
+        "duplicate": 45,
+        "other": 110,
+        "total": 2580
+      },
+      {
+        "date": "2026-06-28",
+        "done": 2229,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 110,
+        "total": 2635
+      },
+      {
+        "date": "2026-06-29",
+        "done": 2231,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 110,
+        "total": 2637
+      },
+      {
+        "date": "2026-06-30",
+        "done": 2233,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 110,
+        "total": 2639
+      },
+      {
+        "date": "2026-07-01",
+        "done": 2236,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 110,
+        "total": 2642
+      },
+      {
+        "date": "2026-07-02",
+        "done": 2238,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2645
+      },
+      {
+        "date": "2026-07-03",
+        "done": 2238,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2645
+      },
+      {
+        "date": "2026-07-04",
+        "done": 2238,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2645
+      },
+      {
+        "date": "2026-07-05",
+        "done": 2238,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2645
+      },
+      {
+        "date": "2026-07-06",
+        "done": 2243,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-07",
+        "done": 2247,
+        "wontFix": 124,
+        "byDesign": 127,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2654
+      },
+      {
+        "date": "2026-07-08",
+        "done": 2249,
+        "wontFix": 124,
+        "byDesign": 128,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2657
+      },
+      {
+        "date": "2026-07-09",
+        "done": 2254,
+        "wontFix": 124,
+        "byDesign": 129,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2663
+      },
+      {
+        "date": "2026-07-10",
+        "done": 2234,
+        "wontFix": 125,
+        "byDesign": 128,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2643
+      },
+      {
+        "date": "2026-07-11",
+        "done": 2234,
+        "wontFix": 125,
+        "byDesign": 128,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2643
+      },
+      {
+        "date": "2026-07-12",
+        "done": 2234,
+        "wontFix": 125,
+        "byDesign": 128,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2643
+      },
+      {
+        "date": "2026-07-13",
+        "done": 2234,
+        "wontFix": 125,
+        "byDesign": 128,
+        "duplicate": 45,
+        "other": 111,
+        "total": 2643
+      },
+      {
+        "date": "2026-07-14",
+        "done": 2234,
+        "wontFix": 125,
+        "byDesign": 128,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2644
+      },
+      {
+        "date": "2026-07-15",
+        "done": 2235,
+        "wontFix": 125,
+        "byDesign": 129,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2646
+      },
+      {
+        "date": "2026-07-16",
+        "done": 2237,
+        "wontFix": 125,
+        "byDesign": 129,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2648
+      },
+      {
+        "date": "2026-07-17",
+        "done": 2238,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-18",
+        "done": 2238,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-19",
+        "done": 2238,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-20",
+        "done": 2238,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-21",
+        "done": 2238,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-22",
+        "done": 2238,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2650
+      },
+      {
+        "date": "2026-07-23",
+        "done": 2240,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2652
+      },
+      {
+        "date": "2026-07-24",
+        "done": 2241,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2653
+      },
+      {
+        "date": "2026-07-25",
+        "done": 2241,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2653
+      },
+      {
+        "date": "2026-07-26",
+        "done": 2241,
+        "wontFix": 125,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2653
+      },
+      {
+        "date": "2026-07-27",
+        "done": 2251,
+        "wontFix": 125,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2664
+      },
+      {
+        "date": "2026-07-28",
+        "done": 2269,
+        "wontFix": 124,
+        "byDesign": 130,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2680
+      },
+      {
+        "date": "2026-07-29",
+        "done": 2272,
+        "wontFix": 124,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2684
+      },
+      {
+        "date": "2026-07-30",
+        "done": 2274,
+        "wontFix": 124,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 112,
+        "total": 2686
+      },
+      {
+        "date": "2026-07-31",
+        "done": 2274,
+        "wontFix": 124,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2687
+      },
+      {
+        "date": "2026-08-01",
+        "done": 2274,
+        "wontFix": 124,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2687
+      },
+      {
+        "date": "2026-08-02",
+        "done": 2274,
+        "wontFix": 124,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2687
+      },
+      {
+        "date": "2026-08-03",
+        "done": 2276,
+        "wontFix": 124,
+        "byDesign": 131,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2689
+      },
+      {
+        "date": "2026-08-04",
+        "done": 2277,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2691
+      },
+      {
+        "date": "2026-08-05",
+        "done": 2278,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2692
+      },
+      {
+        "date": "2026-08-06",
+        "done": 2278,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2692
+      },
+      {
+        "date": "2026-08-07",
+        "done": 2279,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2693
+      },
+      {
+        "date": "2026-08-08",
+        "done": 2279,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2693
+      },
+      {
+        "date": "2026-08-09",
+        "done": 2279,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 45,
+        "other": 113,
+        "total": 2693
+      },
+      {
+        "date": "2026-08-10",
+        "done": 2284,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 46,
+        "other": 113,
+        "total": 2699
+      },
+      {
+        "date": "2026-08-11",
+        "done": 2288,
+        "wontFix": 124,
+        "byDesign": 132,
+        "duplicate": 46,
+        "other": 113,
+        "total": 2703
+      },
+      {
+        "date": "2026-08-12",
+        "done": 2336,
+        "wontFix": 283,
+        "byDesign": 184,
+        "duplicate": 79,
+        "other": 233,
+        "total": 3115
+      },
+      {
+        "date": "2026-08-13",
+        "done": 2339,
+        "wontFix": 283,
+        "byDesign": 184,
+        "duplicate": 79,
+        "other": 233,
+        "total": 3118
+      },
+      {
+        "date": "2026-08-14",
+        "done": 2339,
+        "wontFix": 283,
+        "byDesign": 184,
+        "duplicate": 79,
+        "other": 233,
+        "total": 3118
+      },
+      {
+        "date": "2026-08-15",
+        "done": 2339,
+        "wontFix": 283,
+        "byDesign": 184,
+        "duplicate": 79,
+        "other": 233,
+        "total": 3118
+      },
+      {
+        "date": "2026-08-16",
+        "done": 2339,
+        "wontFix": 283,
+        "byDesign": 184,
+        "duplicate": 79,
+        "other": 233,
+        "total": 3118
+      },
+      {
+        "date": "2026-08-17",
+        "done": 2340,
+        "wontFix": 283,
+        "byDesign": 184,
+        "duplicate": 79,
+        "other": 234,
+        "total": 3120
+      },
+      {
+        "date": "2026-08-18",
+        "done": 2345,
+        "wontFix": 284,
+        "byDesign": 184,
+        "duplicate": 80,
+        "other": 234,
+        "total": 3127
+      },
+      {
+        "date": "2026-08-19",
+        "done": 2348,
+        "wontFix": 284,
+        "byDesign": 184,
+        "duplicate": 80,
+        "other": 234,
+        "total": 3130
+      },
+      {
+        "date": "2026-08-20",
+        "done": 2351,
+        "wontFix": 285,
+        "byDesign": 185,
+        "duplicate": 80,
+        "other": 234,
+        "total": 3135
+      },
+      {
+        "date": "2026-08-21",
+        "done": 2351,
+        "wontFix": 285,
+        "byDesign": 187,
+        "duplicate": 81,
+        "other": 234,
+        "total": 3138
+      },
+      {
+        "date": "2026-08-22",
+        "done": 2351,
+        "wontFix": 285,
+        "byDesign": 187,
+        "duplicate": 81,
+        "other": 234,
+        "total": 3138
+      },
+      {
+        "date": "2026-08-23",
+        "done": 2351,
+        "wontFix": 285,
+        "byDesign": 187,
+        "duplicate": 81,
+        "other": 234,
+        "total": 3138
+      },
+      {
+        "date": "2026-08-24",
+        "done": 2352,
+        "wontFix": 285,
+        "byDesign": 187,
+        "duplicate": 81,
+        "other": 234,
+        "total": 3139
+      },
+      {
+        "date": "2026-08-25",
+        "done": 2354,
+        "wontFix": 285,
+        "byDesign": 187,
+        "duplicate": 81,
+        "other": 234,
+        "total": 3141
+      },
+      {
+        "date": "2026-08-26",
+        "done": 2358,
+        "wontFix": 285,
+        "byDesign": 190,
+        "duplicate": 82,
+        "other": 235,
+        "total": 3150
+      },
+      {
+        "date": "2026-08-27",
+        "done": 2358,
+        "wontFix": 285,
+        "byDesign": 190,
+        "duplicate": 83,
+        "other": 235,
+        "total": 3151
+      },
+      {
+        "date": "2026-08-28",
+        "done": 2360,
+        "wontFix": 285,
+        "byDesign": 190,
+        "duplicate": 83,
+        "other": 235,
+        "total": 3153
+      },
+      {
+        "date": "2026-08-29",
+        "done": 2360,
+        "wontFix": 285,
+        "byDesign": 190,
+        "duplicate": 83,
+        "other": 235,
+        "total": 3153
+      },
+      {
+        "date": "2026-08-30",
+        "done": 2300,
+        "wontFix": 124,
+        "byDesign": 136,
+        "duplicate": 48,
+        "other": 115,
+        "total": 2723
+      },
+      {
+        "date": "2026-08-31",
+        "done": 2331,
+        "wontFix": 124,
+        "byDesign": 133,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2751
+      },
+      {
+        "date": "2026-09-01",
+        "done": 2311,
+        "wontFix": 124,
+        "byDesign": 136,
+        "duplicate": 48,
+        "other": 116,
+        "total": 2735
+      },
+      {
+        "date": "2026-09-02",
+        "done": 2315,
+        "wontFix": 125,
+        "byDesign": 137,
+        "duplicate": 48,
+        "other": 116,
+        "total": 2741
+      },
+      {
+        "date": "2026-09-18",
+        "done": 2351,
+        "wontFix": 124,
+        "byDesign": 133,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2771
+      },
+      {
+        "date": "2026-09-19",
+        "done": 2352,
+        "wontFix": 124,
+        "byDesign": 133,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2772
+      },
+      {
+        "date": "2026-09-21",
+        "done": 2355,
+        "wontFix": 124,
+        "byDesign": 134,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2776
+      },
+      {
+        "date": "2026-09-22",
+        "done": 2357,
+        "wontFix": 124,
+        "byDesign": 135,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2779
+      },
+      {
+        "date": "2026-09-23",
+        "done": 2357,
+        "wontFix": 124,
+        "byDesign": 135,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2779
+      },
+      {
+        "date": "2026-09-24",
+        "done": 2357,
+        "wontFix": 124,
+        "byDesign": 135,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2779
+      },
+      {
+        "date": "2026-09-25",
+        "done": 2357,
+        "wontFix": 124,
+        "byDesign": 135,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2779
+      },
+      {
+        "date": "2026-09-26",
+        "done": 2358,
+        "wontFix": 124,
+        "byDesign": 135,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2780
+      },
+      {
+        "date": "2026-09-27",
+        "done": 2358,
+        "wontFix": 124,
+        "byDesign": 135,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2780
+      },
+      {
+        "date": "2026-09-28",
+        "done": 2347,
+        "wontFix": 124,
+        "byDesign": 134,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2768
+      },
+      {
+        "date": "2026-10-01",
+        "done": 2352,
+        "wontFix": 125,
+        "byDesign": 136,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2776
+      },
+      {
+        "date": "2026-10-02",
+        "done": 2352,
+        "wontFix": 125,
+        "byDesign": 136,
+        "duplicate": 47,
+        "other": 116,
+        "total": 2776
+      },
+      {
+        "date": "2026-10-16",
+        "done": 2367,
+        "wontFix": 131,
+        "byDesign": 138,
+        "duplicate": 47,
+        "other": 117,
+        "total": 2800
+      },
+      {
+        "date": "2026-10-17",
+        "done": 2367,
+        "wontFix": 131,
+        "byDesign": 138,
+        "duplicate": 47,
+        "other": 117,
+        "total": 2800
+      },
+      {
+        "date": "2026-10-18",
+        "done": 2367,
+        "wontFix": 131,
+        "byDesign": 138,
+        "duplicate": 47,
+        "other": 117,
+        "total": 2800
+      },
+      {
+        "date": "2026-10-20",
+        "done": 2367,
+        "wontFix": 131,
+        "byDesign": 138,
+        "duplicate": 48,
+        "other": 118,
+        "total": 2802
+      },
+      {
+        "date": "2026-10-21",
+        "done": 2367,
+        "wontFix": 131,
+        "byDesign": 138,
+        "duplicate": 48,
+        "other": 118,
+        "total": 2802
+      },
+      {
+        "date": "2026-10-26",
+        "done": 2378,
+        "wontFix": 131,
+        "byDesign": 140,
+        "duplicate": 48,
+        "other": 119,
+        "total": 2816
+      },
+      {
+        "date": "2026-10-27",
+        "done": 2378,
+        "wontFix": 131,
+        "byDesign": 140,
+        "duplicate": 48,
+        "other": 119,
+        "total": 2816
+      },
+      {
+        "date": "2026-11-03",
+        "done": 2381,
+        "wontFix": 131,
+        "byDesign": 140,
+        "duplicate": 47,
+        "other": 120,
+        "total": 2819
+      },
+      {
+        "date": "2026-11-04",
+        "done": 2382,
+        "wontFix": 131,
+        "byDesign": 140,
+        "duplicate": 47,
+        "other": 120,
+        "total": 2820
+      },
+      {
+        "date": "2026-11-05",
+        "done": 2383,
+        "wontFix": 131,
+        "byDesign": 141,
+        "duplicate": 47,
+        "other": 120,
+        "total": 2822
+      },
+      {
+        "date": "2026-11-06",
+        "done": 2383,
+        "wontFix": 131,
+        "byDesign": 141,
+        "duplicate": 47,
+        "other": 120,
+        "total": 2822
+      }
+    ],
+    "SCR:DEV:SCR-LIVE-DEV-V1-2026-09-18:SCR-RESOLUTION-OUTCOME-V1-2026-09-18": [
+      {
+        "date": "2026-09-18",
+        "done": 10232,
+        "wontFix": 1272,
+        "byDesign": 1287,
+        "duplicate": 615,
+        "other": 3171,
+        "total": 16577
+      },
+      {
+        "date": "2026-09-19",
+        "done": 10234,
+        "wontFix": 1272,
+        "byDesign": 1287,
+        "duplicate": 615,
+        "other": 3171,
+        "total": 16579
+      },
+      {
+        "date": "2026-09-21",
+        "done": 10234,
+        "wontFix": 1272,
+        "byDesign": 1287,
+        "duplicate": 615,
+        "other": 3171,
+        "total": 16579
+      },
+      {
+        "date": "2026-09-23",
+        "done": 10248,
+        "wontFix": 1272,
+        "byDesign": 1288,
+        "duplicate": 617,
+        "other": 3171,
+        "total": 16596
+      },
+      {
+        "date": "2026-09-24",
+        "done": 10248,
+        "wontFix": 1272,
+        "byDesign": 1288,
+        "duplicate": 617,
+        "other": 3171,
+        "total": 16596
+      },
+      {
+        "date": "2026-09-25",
+        "done": 10248,
+        "wontFix": 1272,
+        "byDesign": 1288,
+        "duplicate": 617,
+        "other": 3171,
+        "total": 16596
+      },
+      {
+        "date": "2026-09-26",
+        "done": 10248,
+        "wontFix": 1272,
+        "byDesign": 1288,
+        "duplicate": 617,
+        "other": 3171,
+        "total": 16596
+      },
+      {
+        "date": "2026-09-27",
+        "done": 10248,
+        "wontFix": 1272,
+        "byDesign": 1288,
+        "duplicate": 617,
+        "other": 3171,
+        "total": 16596
+      },
+      {
+        "date": "2026-09-28",
+        "done": 10248,
+        "wontFix": 1272,
+        "byDesign": 1288,
+        "duplicate": 617,
+        "other": 3171,
+        "total": 16596
+      }
+    ],
+    "SCR:DEV:SCR-LIVE-DEV-V2-2026-09-21:SCR-RESOLUTION-OUTCOME-V1-2026-09-18": [
+      {
+        "date": "2026-08-23",
+        "done": 928,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1260
+      },
+      {
+        "date": "2026-08-24",
+        "done": 928,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1260
+      },
+      {
+        "date": "2026-08-25",
+        "done": 930,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1262
+      },
+      {
+        "date": "2026-08-26",
+        "done": 930,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1262
+      },
+      {
+        "date": "2026-08-27",
+        "done": 935,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1267
+      },
+      {
+        "date": "2026-08-28",
+        "done": 935,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1267
+      },
+      {
+        "date": "2026-08-29",
+        "done": 935,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1267
+      },
+      {
+        "date": "2026-08-30",
+        "done": 935,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1267
+      },
+      {
+        "date": "2026-08-31",
+        "done": 936,
+        "wontFix": 117,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1268
+      },
+      {
+        "date": "2026-09-01",
+        "done": 936,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1273
+      },
+      {
+        "date": "2026-09-02",
+        "done": 938,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1275
+      },
+      {
+        "date": "2026-09-03",
+        "done": 945,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1282
+      },
+      {
+        "date": "2026-09-04",
+        "done": 945,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1282
+      },
+      {
+        "date": "2026-09-05",
+        "done": 945,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1282
+      },
+      {
+        "date": "2026-09-06",
+        "done": 948,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1285
+      },
+      {
+        "date": "2026-09-07",
+        "done": 950,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1287
+      },
+      {
+        "date": "2026-09-08",
+        "done": 950,
+        "wontFix": 117,
+        "byDesign": 66,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1287
+      },
+      {
+        "date": "2026-09-09",
+        "done": 953,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1291
+      },
+      {
+        "date": "2026-09-10",
+        "done": 957,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1295
+      },
+      {
+        "date": "2026-09-11",
+        "done": 957,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1295
+      },
+      {
+        "date": "2026-09-12",
+        "done": 957,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1295
+      },
+      {
+        "date": "2026-09-13",
+        "done": 957,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1295
+      },
+      {
+        "date": "2026-09-14",
+        "done": 960,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1298
+      },
+      {
+        "date": "2026-09-15",
+        "done": 964,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1302
+      },
+      {
+        "date": "2026-09-16",
+        "done": 969,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1307
+      },
+      {
+        "date": "2026-09-17",
+        "done": 972,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1310
+      },
+      {
+        "date": "2026-09-18",
+        "done": 976,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1314
+      },
+      {
+        "date": "2026-09-19",
+        "done": 976,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1314
+      },
+      {
+        "date": "2026-09-20",
+        "done": 976,
+        "wontFix": 117,
+        "byDesign": 67,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1314
+      },
+      {
+        "date": "2026-09-21",
+        "done": 902,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1232
+      },
+      {
+        "date": "2026-09-22",
+        "done": 902,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 35,
+        "other": 119,
+        "total": 1232
+      },
+      {
+        "date": "2026-09-23",
+        "done": 991,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 37,
+        "other": 119,
+        "total": 1332
+      },
+      {
+        "date": "2026-09-24",
+        "done": 991,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 37,
+        "other": 119,
+        "total": 1332
+      },
+      {
+        "date": "2026-09-25",
+        "done": 991,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 37,
+        "other": 119,
+        "total": 1332
+      },
+      {
+        "date": "2026-09-26",
+        "done": 991,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 37,
+        "other": 119,
+        "total": 1332
+      },
+      {
+        "date": "2026-09-27",
+        "done": 991,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 37,
+        "other": 119,
+        "total": 1332
+      },
+      {
+        "date": "2026-09-28",
+        "done": 991,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 37,
+        "other": 119,
+        "total": 1332
+      },
+      {
+        "date": "2026-10-01",
+        "done": 1013,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 39,
+        "other": 119,
+        "total": 1356
+      },
+      {
+        "date": "2026-10-02",
+        "done": 1013,
+        "wontFix": 117,
+        "byDesign": 68,
+        "duplicate": 39,
+        "other": 119,
+        "total": 1356
+      },
+      {
+        "date": "2026-10-15",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-16",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-17",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-18",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-20",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-21",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-26",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-27",
+        "done": 969,
+        "wontFix": 115,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1303
+      },
+      {
+        "date": "2026-10-29",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 121,
+        "total": 1304
+      },
+      {
+        "date": "2026-10-30",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      },
+      {
+        "date": "2026-11-03",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      },
+      {
+        "date": "2026-11-04",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      },
+      {
+        "date": "2026-11-05",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      },
+      {
+        "date": "2026-11-06",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      },
+      {
+        "date": "2026-11-07",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      },
+      {
+        "date": "2026-11-09",
+        "done": 969,
+        "wontFix": 116,
+        "byDesign": 61,
+        "duplicate": 37,
+        "other": 122,
+        "total": 1305
+      }
+    ],
+    "SCR2:DEV:SCR-LIVE-DEV-V2-2026-09-21:SCR-RESOLUTION-OUTCOME-V1-2026-09-18": [
+      {
+        "date": "2026-09-22",
+        "done": 340,
+        "wontFix": 4,
+        "byDesign": 15,
+        "duplicate": 2,
+        "other": 3,
+        "total": 364
+      },
+      {
+        "date": "2026-09-23",
+        "done": 340,
+        "wontFix": 4,
+        "byDesign": 15,
+        "duplicate": 2,
+        "other": 3,
+        "total": 364
+      },
+      {
+        "date": "2026-09-24",
+        "done": 308,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 328
+      },
+      {
+        "date": "2026-09-25",
+        "done": 308,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 328
+      },
+      {
+        "date": "2026-09-26",
+        "done": 309,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 329
+      },
+      {
+        "date": "2026-09-27",
+        "done": 309,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 329
+      },
+      {
+        "date": "2026-09-28",
+        "done": 309,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 329
+      },
+      {
+        "date": "2026-10-01",
+        "done": 309,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 329
+      },
+      {
+        "date": "2026-10-02",
+        "done": 309,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 329
+      },
+      {
+        "date": "2026-10-15",
+        "done": 310,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 330
+      },
+      {
+        "date": "2026-10-16",
+        "done": 310,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 330
+      },
+      {
+        "date": "2026-10-17",
+        "done": 310,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 330
+      },
+      {
+        "date": "2026-10-18",
+        "done": 310,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 330
+      },
+      {
+        "date": "2026-10-20",
+        "done": 311,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 331
+      },
+      {
+        "date": "2026-10-21",
+        "done": 311,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 331
+      },
+      {
+        "date": "2026-10-26",
+        "done": 311,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 331
+      },
+      {
+        "date": "2026-10-27",
+        "done": 311,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 331
+      },
+      {
+        "date": "2026-10-29",
+        "done": 312,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 332
+      },
+      {
+        "date": "2026-10-30",
+        "done": 312,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 332
+      },
+      {
+        "date": "2026-11-03",
+        "done": 312,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 332
+      },
+      {
+        "date": "2026-11-04",
+        "done": 312,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 332
+      },
+      {
+        "date": "2026-11-05",
+        "done": 312,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 332
+      },
+      {
+        "date": "2026-11-06",
+        "done": 314,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 334
+      },
+      {
+        "date": "2026-11-07",
+        "done": 314,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 334
+      },
+      {
+        "date": "2026-11-09",
+        "done": 313,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 333
+      },
+      {
+        "date": "2026-11-10",
+        "done": 313,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 333
+      },
+      {
+        "date": "2026-11-25",
+        "done": 320,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 340
+      }
+    ],
+    "WOF:DEV:WOF-LIVE-DEV-V1-2026-10-01:WOF-RESOLUTION-OUTCOME-V1-2026-10-01": [
+      {
+        "date": "2026-10-01",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 1,
+        "duplicate": 0,
+        "other": 0,
+        "total": 1
+      }
+    ],
+    "WOF:DEV:WOF-LIVE-DEV-V2-2026-10-01:WOF-RESOLUTION-OUTCOME-V1-2026-10-01": [
+      {
+        "date": "2026-10-01",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 1,
+        "duplicate": 0,
+        "other": 0,
+        "total": 1
+      }
+    ],
+    "WOF:DEV:WOF-LIVE-DEV-V4-2026-10-01:WOF-RESOLUTION-OUTCOME-V1-2026-10-01": [
+      {
+        "date": "2026-10-01",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 1,
+        "duplicate": 0,
+        "other": 0,
+        "total": 1
+      },
+      {
+        "date": "2026-10-02",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 1,
+        "duplicate": 0,
+        "other": 0,
+        "total": 1
+      },
+      {
+        "date": "2026-10-15",
+        "done": 2,
+        "wontFix": 0,
+        "byDesign": 2,
+        "duplicate": 0,
+        "other": 1,
+        "total": 5
+      },
+      {
+        "date": "2026-10-16",
+        "done": 2,
+        "wontFix": 0,
+        "byDesign": 2,
+        "duplicate": 0,
+        "other": 1,
+        "total": 5
+      },
+      {
+        "date": "2026-10-17",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-10-18",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-10-20",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-10-21",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-10-26",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-10-27",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-10-29",
+        "done": 2,
+        "wontFix": 0,
+        "byDesign": 1,
+        "duplicate": 0,
+        "other": 0,
+        "total": 3
+      },
+      {
+        "date": "2026-10-30",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-03",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-04",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-05",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-06",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-07",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-09",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-10",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-11-25",
+        "done": 1,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "project-kpi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "KPI policy and presentation built on factual counts from Project Reader.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,25 @@
+/** Evidence-backed migration policy from Project Q on 2026-11-05. */
+export const DICE_WITH_BUDDIES = {
+  game: "dice-with-buddies",
+  projectKey: "DICEPROJ",
+  reportingTimezone: "Europe/Madrid",
+  issueType: "Bug",
+  archivedStatus: "Archived",
+  excludedComponents: new Set(["Toolbox"]),
+  excludedLabels: new Set(["backtracking"]),
+  criticalPriorities: new Set(["Blocker", "Critical"]),
+  nonCriticalPriorities: new Set(["Major", "Minor", "Trivial"]),
+  completedStatuses: new Set(["Done", "Closed", "Resolved", "N/A", "Cancelled", "DEPRECATED (JIRA 2.0)", "Closed Invalid"]),
+  reopenedStatuses: new Set(["Open", "In Progress", "Reopened"]),
+  asanaProjectId: "1209554880845130",
+  featureGlossaryPageId: "484180997",
+  priorityDimensions: Object.freeze([
+    { id: "BLOCKER", label: "Blocker", order: 0, criticality: "CRITICAL" },
+    { id: "CRITICAL", label: "Critical", order: 1, criticality: "CRITICAL" },
+    { id: "MAJOR", label: "Major", order: 2, criticality: "NON_CRITICAL" },
+    { id: "MINOR", label: "Minor", order: 3, criticality: "NON_CRITICAL" },
+    { id: "TRIVIAL", label: "Trivial", order: 4, criticality: "NON_CRITICAL" },
+    { id: "NONE", label: "None", order: 98, criticality: "UNKNOWN" },
+    { id: "UNKNOWN", label: "Unknown", order: 99, criticality: "UNKNOWN" },
+  ]),
+};

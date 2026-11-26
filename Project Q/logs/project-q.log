@@ -1,0 +1,671 @@
+Project Q is running at http://localhost:3000
+Project Q is running at http://localhost:3001
+Project Q is running at http://localhost:3002
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] #1 completed in 154760ms: health game=2 mode=LIVE
+file:///Users/xavi.figueras/Projects/Project%20Q/server.mjs:4417
+    throw new Error(`${serviceName} request failed before receiving a response. ${formatErrorWithCause(error)}`);
+          ^
+
+Error: Jira request failed before receiving a response. fetch failed (underlying network cause: code: UND_ERR_CONNECT_TIMEOUT, message: Connect Timeout Error (attempted address: scopely.atlassian.net:443, timeout: 10000ms))
+    at fetchWithTimeout (file:///Users/xavi.figueras/Projects/Project%20Q/server.mjs:4417:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async queryJiraProjectVersions (file:///Users/xavi.figueras/Projects/Project%20Q/server.mjs:4052:20)
+    at async Promise.all (index 1)
+    at async refreshWofReleaseContext (file:///Users/xavi.figueras/Projects/Project%20Q/server.mjs:4022:36)
+    at async Promise.all (index 2)
+    at async file:///Users/xavi.figueras/Projects/Project%20Q/server.mjs:292:1
+
+Node.js v24.22.1
+Project Q is running at http://localhost:3000
+Project Q is running at http://localhost:3001
+Project Q is running at http://localhost:3002
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] #1 completed in 119536ms: health game=2 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 5773ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 6ms: Reader leakage snapshot
+[Project Q] health stage completed in 4312ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 4704ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #1 completed in 10482ms: health game=2 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 5613ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 7ms: Reader leakage snapshot
+[Project Q] health stage completed in 4745ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 5186ms: Reader cycle time (LIVE, 30 days)
+[Project Q] #1 completed in 10812ms: health game=2 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 6416ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 7ms: Reader leakage snapshot
+[Project Q] health stage completed in 3552ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 3718ms: Reader cycle time (LIVE, 30 days)
+[Project Q] #1 completed in 10153ms: health game=2 mode=LIVE
+[Project Q] #2 started: health game=2 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 8044ms: Reader open issues (DEV)
+[Project Q] health stage started: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage started: Reader cycle time (DEV, 30 days)
+[Project Q] health stage completed in 3853ms: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage completed in 4374ms: Reader cycle time (DEV, 30 days)
+[Project Q] #2 completed in 21630ms: health game=2 mode=DEV
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 9517ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 10ms: Reader leakage snapshot
+[Project Q] health stage completed in 3345ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 3944ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #3 completed in 13473ms: health game=2 mode=LIVE
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Jira request failed before receiving a response. fetch failed (underlying network cause: code: UND_ERR_CONNECT_TIMEOUT, message: Connect Timeout Error (attempted address: scopely.atlassian.net:443, timeout: 10000ms))
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 7794ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage failed after 1061ms: Reader leakage snapshot — Project Reader could not provide DEV_DEFECTS for 0.103: Selected release lockdown date is unavailable.
+[Project Q] #1 failed after 8866ms: health game=2 mode=LIVE — Project Reader could not provide DEV_DEFECTS for 0.103: Selected release lockdown date is unavailable.
+[Project Q] health stage completed in 4199ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 4339ms: Reader cycle time (LIVE, 30 days)
+Project Q could not save today's Stumble Guys snapshot: Project Reader could not provide DEV_DEFECTS for 0.103: Selected release lockdown date is unavailable.
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 9814ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage failed after 17ms: Reader leakage snapshot — Could not read local leakage risk store: Expected double-quoted property name in JSON at position 524288 (line 18131 column 2)
+[Project Q] #1 failed after 9841ms: health game=2 mode=LIVE — Could not read local leakage risk store: Expected double-quoted property name in JSON at position 524288 (line 18131 column 2)
+[Project Q] health stage completed in 3404ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 3854ms: Reader cycle time (LIVE, 30 days)
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 9070ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 10ms: Reader leakage snapshot
+[Project Q] health stage completed in 3690ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 4488ms: Reader cycle time (LIVE, 30 days)
+[Project Q] #1 completed in 13574ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 278180ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 10361ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 12ms: Reader leakage snapshot
+[Project Q] health stage completed in 4574ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 5727ms: Reader cycle time (LIVE, 30 days)
+[Project Q] #1 completed in 16105ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 1851ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #4 started: health game=2 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 9118ms: Reader open issues (DEV)
+[Project Q] health stage started: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage started: Reader cycle time (DEV, 30 days)
+[Project Q] health stage completed in 6180ms: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage completed in 7162ms: Reader cycle time (DEV, 30 days)
+[Project Q] #4 completed in 26655ms: health game=2 mode=DEV
+[Project Q] #5 started: health game=2 mode=LIVE
+[Project Q] #5 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #6 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #6 completed in 1ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #7 started: health game=2 mode=LIVE
+[Project Q] #7 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #8 started: health game=2 mode=LIVE
+[Project Q] #8 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #9 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #9 completed in 2ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 15750ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 7ms: Reader leakage snapshot
+[Project Q] health stage completed in 3794ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 4111ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #1 completed in 19877ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 1040ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=snapshot range=1m
+[Project Q] #3 completed in 33283ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=snapshot range=1m
+[Project Q] #4 started: health game=2 mode=LIVE
+[Project Q] #4 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #5 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=snapshot range=1m
+[Project Q] #5 completed in 7359ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=snapshot range=1m
+[Project Q] #6 started: health game=2 mode=LIVE
+[Project Q] #6 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #7 started: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=snapshot range=3m
+[Project Q] #7 completed in 20931ms: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=snapshot range=3m
+[Project Q] #8 started: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #8 completed in 54844ms: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #9 started: health game=2 mode=LIVE
+[Project Q] #9 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #10 started: dashboard game=2 kpi=player_facing_defect_concentration mode=LIVE view=trend range=3m
+[Project Q] #10 completed in 60952ms: dashboard game=2 kpi=player_facing_defect_concentration mode=LIVE view=trend range=3m
+[Project Q] #11 started: health game=2 mode=LIVE
+[Project Q] #11 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #12 started: health game=2 mode=LIVE
+[Project Q] #12 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #13 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=3m
+[Project Q] #13 completed in 60134ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=3m
+[Project Q] #14 started: health game=3 mode=LIVE
+[Project Q] #15 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] #14 completed in 6946ms: health game=3 mode=LIVE
+[Project Q] health stage completed in 7293ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 11ms: Reader leakage snapshot
+[Project Q] health stage completed in 5213ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 5451ms: Reader cycle time (LIVE, 30 days)
+[Project Q] #15 completed in 12752ms: health game=2 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 9328ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 10ms: Reader leakage snapshot
+[Project Q] health stage completed in 3145ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 4966ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #1 completed in 14306ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 3377ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #4 started: dashboard game=2 kpi=bug_risk mode=LIVE view=trend range=1m
+[Project Q] #4 completed in 524ms: dashboard game=2 kpi=bug_risk mode=LIVE view=trend range=1m
+[Project Q] #5 started: health game=2 mode=LIVE
+[Project Q] #5 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #6 started: dashboard game=2 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #6 completed in 21569ms: dashboard game=2 kpi=critical_aging mode=LIVE view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage failed after 1591ms: Reader open issues (LIVE) — Configured source request failed (410).
+[Project Q] #1 failed after 1593ms: health game=2 mode=LIVE — Configured source request failed (410).
+[Project Q] #2 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage failed after 791ms: Reader open issues (LIVE) — Configured source request failed (410).
+[Project Q] #2 failed after 791ms: health game=2 mode=LIVE — Configured source request failed (410).
+Project Q could not save today's Stumble Guys snapshot: Project Reader could not provide PRE_RELEASE_DEFECTS for 0.104: Issue source is unavailable: Configured source request failed (410).
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 14076ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 18ms: Reader leakage snapshot
+[Project Q] health stage completed in 4303ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage completed in 4379ms: Reader cycle time (LIVE, 30 days)
+[Project Q] #1 completed in 18464ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 301ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #4 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=1m
+[Project Q] #4 completed in 10313ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=1m
+[Project Q] #5 started: health game=2 mode=LIVE
+[Project Q] #5 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #6 started: health game=2 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 10836ms: Reader open issues (DEV)
+[Project Q] health stage started: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage started: Reader cycle time (DEV, 30 days)
+[Project Q] health stage started: Reader lifecycle facts (DEV, 30 days)
+[Project Q] health stage completed in 6719ms: Reader cycle time (DEV, 30 days)
+[Project Q] health stage completed in 6776ms: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage completed in 84999ms: Reader lifecycle facts (DEV, 30 days)
+[Project Q] #6 completed in 95840ms: health game=2 mode=DEV
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 9156ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 19ms: Reader leakage snapshot
+[Project Q] health stage completed in 3695ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 3729ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #1 completed in 12894ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 610ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #4 started: dashboard game=2 kpi=bug_risk mode=LIVE view=trend range=1m
+[Project Q] #4 completed in 350ms: dashboard game=2 kpi=bug_risk mode=LIVE view=trend range=1m
+[Project Q] #5 started: health game=2 mode=LIVE
+[Project Q] #5 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #6 started: dashboard game=2 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #6 completed in 17791ms: dashboard game=2 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #7 started: health game=2 mode=LIVE
+[Project Q] #7 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #8 started: dashboard game=2 kpi=overall_aging mode=LIVE view=trend range=1m
+[Project Q] #8 completed in 33566ms: dashboard game=2 kpi=overall_aging mode=LIVE view=trend range=1m
+[Project Q] #9 started: health game=2 mode=LIVE
+[Project Q] #9 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #10 started: dashboard game=2 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #10 completed in 5772ms: dashboard game=2 kpi=resolution_speed mode=LIVE view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 5604ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 20ms: Reader leakage snapshot
+[Project Q] health stage completed in 2687ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 2777ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #1 completed in 8390ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 2690ms: dashboard game=2 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #4 started: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #4 completed in 28356ms: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+Project Q could not save today's Stumble Guys snapshot: Project Reader could not provide PRE_RELEASE_DEFECTS for 0.104: Issue source is unavailable: This operation was aborted
+[Project Q] #5 started: health game=2 mode=LIVE
+[Project Q] #5 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #6 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #6 completed in 660ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #7 started: health game=2 mode=LIVE
+[Project Q] #7 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #8 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #8 completed in 1ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #9 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=snapshot range=3m
+[Project Q] #9 completed in 4955ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=snapshot range=3m
+[Project Q] #10 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #10 completed in 263ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #11 started: health game=2 mode=LIVE
+[Project Q] #11 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #12 started: dashboard game=2 kpi=player_facing_defect_concentration mode=LIVE view=trend range=3m
+[Project Q] #12 completed in 26598ms: dashboard game=2 kpi=player_facing_defect_concentration mode=LIVE view=trend range=3m
+[Project Q] #13 started: health game=2 mode=LIVE
+[Project Q] #13 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #14 started: health game=2 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 5404ms: Reader open issues (DEV)
+[Project Q] health stage started: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage started: Reader cycle time (DEV, 30 days)
+[Project Q] health stage started: Reader lifecycle facts (DEV, 30 days)
+[Project Q] health stage completed in 2504ms: Reader cycle time (DEV, 30 days)
+[Project Q] health stage completed in 2860ms: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage completed in 44574ms: Reader lifecycle facts (DEV, 30 days)
+[Project Q] #14 completed in 49981ms: health game=2 mode=DEV
+[Project Q] #15 started: dashboard game=2 kpi=total_open_bugs mode=DEV view=trend range=3m
+[Project Q] #15 completed in 468ms: dashboard game=2 kpi=total_open_bugs mode=DEV view=trend range=3m
+[Project Q] #16 started: health game=2 mode=DEV
+[Project Q] #16 completed in 0ms: health game=2 mode=DEV
+[Project Q] #17 started: dashboard game=2 kpi=critical_aging mode=DEV view=trend range=3m
+[Project Q] #17 completed in 17778ms: dashboard game=2 kpi=critical_aging mode=DEV view=trend range=3m
+[Project Q] #18 started: health game=2 mode=DEV
+[Project Q] #18 completed in 1ms: health game=2 mode=DEV
+[Project Q] #19 started: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=3m
+[Project Q] #19 completed in 35241ms: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=3m
+[Project Q] #20 started: health game=2 mode=LIVE
+[Project Q] #20 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #21 started: health game=2 mode=DEV
+[Project Q] #21 completed in 1ms: health game=2 mode=DEV
+[Project Q] #22 started: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=1m
+[Project Q] #22 completed in 22114ms: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=1m
+[Project Q] #23 started: health game=2 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 6911ms: Reader open issues (DEV)
+[Project Q] health stage started: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage started: Reader cycle time (DEV, 30 days)
+[Project Q] health stage started: Reader lifecycle facts (DEV, 30 days)
+[Project Q] health stage completed in 2883ms: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage completed in 3152ms: Reader cycle time (DEV, 30 days)
+[Project Q] health stage completed in 44241ms: Reader lifecycle facts (DEV, 30 days)
+[Project Q] #23 completed in 51155ms: health game=2 mode=DEV
+[Project Q] #24 started: dashboard game=2 kpi=resolution_speed mode=DEV view=trend range=1m
+[Project Q] #24 completed in 3569ms: dashboard game=2 kpi=resolution_speed mode=DEV view=trend range=1m
+[Project Q] #25 started: health game=2 mode=DEV
+[Project Q] #25 completed in 0ms: health game=2 mode=DEV
+[Project Q] #26 started: dashboard game=2 kpi=fix_quality mode=DEV view=trend range=1m
+[Project Q] #26 completed in 46513ms: dashboard game=2 kpi=fix_quality mode=DEV view=trend range=1m
+[Project Q] #27 started: health game=2 mode=DEV
+[Project Q] #27 completed in 5ms: health game=2 mode=DEV
+[Project Q] #28 started: dashboard game=2 kpi=resolution_outcome mode=DEV view=trend range=1m
+[Project Q] #28 completed in 10333ms: dashboard game=2 kpi=resolution_outcome mode=DEV view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] #1 completed in 1170ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 2579ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #4 started: dashboard game=2 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #4 completed in 4548ms: dashboard game=2 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #5 started: health game=2 mode=LIVE
+[Project Q] #5 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #6 started: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=1m
+[Project Q] #6 completed in 556ms: dashboard game=2 kpi=leakage_risk mode=LIVE view=trend range=1m
+[Project Q] #7 started: health game=2 mode=LIVE
+[Project Q] #7 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #8 started: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #8 completed in 4805ms: dashboard game=2 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #9 started: health game=2 mode=LIVE
+[Project Q] #9 completed in 1ms: health game=2 mode=LIVE
+[Project Q] #10 started: dashboard game=2 kpi=player_facing_defect_concentration mode=LIVE view=trend range=3m
+[Project Q] #10 completed in 61650ms: dashboard game=2 kpi=player_facing_defect_concentration mode=LIVE view=trend range=3m
+[Project Q] #11 started: health game=2 mode=LIVE
+[Project Q] #11 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #12 started: dashboard game=2 kpi=critical_aging mode=LIVE view=trend range=3m
+[Project Q] #12 completed in 3261ms: dashboard game=2 kpi=critical_aging mode=LIVE view=trend range=3m
+[Project Q] #13 started: health game=2 mode=LIVE
+[Project Q] #13 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #14 started: health game=2 mode=LIVE
+[Project Q] #14 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #15 started: health game=2 mode=DEV
+[Project Q] #15 completed in 794ms: health game=2 mode=DEV
+[Project Q] #16 started: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=3m
+[Project Q] #16 completed in 79545ms: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=3m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] #1 completed in 1487ms: health game=2 mode=LIVE
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Jira request failed before receiving a response. fetch failed (underlying network cause: code: UND_ERR_CONNECT_TIMEOUT, message: Connect Timeout Error (attempted address: scopely.atlassian.net:443, timeout: 10000ms))
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 4102ms: health game=4 mode=LIVE
+[Project Q] #2 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 73692ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=4 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=4 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 4431ms: health game=4 mode=LIVE
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Cannot read properties of undefined (reading 'replace')
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 1ms: health game=4 mode=LIVE
+[Project Q] #2 started: dashboard game=4 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 4ms: dashboard game=4 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=4 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #4 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #4 failed after 2ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m — Project Q could not load complete dashboard data. Missing Bugs by Priority for r2c2 (2026-10-06 to 2026-11-05).
+[Project Q] #5 started: health game=4 mode=LIVE
+[Project Q] #5 completed in 1ms: health game=4 mode=LIVE
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Cannot read properties of undefined (reading 'replace')
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 657ms: Reader open issues (LIVE)
+[Project Q] #1 completed in 658ms: health game=2 mode=LIVE
+[Project Q] #2 started: health game=4 mode=LIVE
+[Project Q] #2 completed in 1ms: health game=4 mode=LIVE
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Cannot read properties of undefined (reading 'replace')
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] #2 started: health game=4 mode=LIVE
+[Project Q] #2 completed in 1ms: health game=4 mode=LIVE
+[Project Q] #3 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 failed after 5ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m — Project Q could not load complete dashboard data. Missing Bugs by Priority for r2c2 (2026-10-06 to 2026-11-05).
+[Project Q] health stage failed after 10535ms: Reader open issues (LIVE) — fetch failed
+[Project Q] #1 failed after 10536ms: health game=2 mode=LIVE — fetch failed
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Cannot read properties of undefined (reading 'replace')
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 1ms: health game=4 mode=LIVE
+[Project Q] #2 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 failed after 3ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m — Project Q could not load complete dashboard data. Missing Bugs by Priority for r2c2 (2026-10-06 to 2026-11-05).
+[Project Q] #3 started: health game=1 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=1 mode=LIVE
+[Project Q] #4 started: health game=4 mode=LIVE
+[Project Q] #4 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #5 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #5 failed after 1ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m — Project Q could not load complete dashboard data. Missing Bugs by Priority for r2c2 (2026-10-06 to 2026-11-05).
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Jira versions returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q is running at http://localhost:3000
+[Project Q] Wheel of Fortune release context refresh skipped during startup: Jira versions returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q is running at http://localhost:3000
+[Project Q] Wheel of Fortune release context refresh skipped during daily snapshot: Jira versions returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q could not save today's ScrabbleGO snapshot: Jira fetch failed while loading Resolution Outcome Health for 2026-11-06 to 2026-11-06: Jira returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q could not save today's Scrabble 2.0 snapshot: Jira fetch failed while loading Resolution Outcome Health for 2026-11-06 to 2026-11-06: Jira returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q could not save today's Stumble Guys snapshot: Jira fetch failed while loading Resolution Outcome Health for 2026-11-06 to 2026-11-06: Jira returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q could not save today's Dice with Buddies snapshot: Jira fetch failed while loading Bugs by Priority for 2026-11-06: Jira versions returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q could not save today's Wheel of Fortune snapshot: Jira fetch failed while loading Created vs Resolved for r2c1 for 2026-11-06: Wheel of Fortune release context is unavailable.
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 failed after 211ms: health game=4 mode=LIVE — Jira versions returned 403: {"error": "Failed to parse Connect Session Auth Token"}
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 4493ms: health game=4 mode=LIVE
+[Project Q] #2 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 failed after 1677ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m — Project Reader LIVE Dice history is unavailable: Dice feature glossary lacks Labels and Feature columns.
+[Project Q] #3 started: health game=4 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #4 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #4 failed after 1643ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m — Project Reader LIVE Dice history is unavailable: Dice feature glossary lacks Labels and Feature columns.
+[Project Q] #5 started: health game=4 mode=LIVE
+[Project Q] #5 completed in 0ms: health game=4 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 4502ms: health game=4 mode=LIVE
+[Project Q] #2 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 20755ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=3m
+[Project Q] #3 completed in 35074ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=3m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] #1 completed in 6642ms: health game=4 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 8654ms: Reader open issues (LIVE)
+[Project Q] #1 completed in 17980ms: health game=4 mode=LIVE
+[Project Q] #2 started: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 35285ms: dashboard game=4 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=4 mode=LIVE
+[Project Q] #3 completed in 1ms: health game=4 mode=LIVE
+[Project Q] #4 started: dashboard game=4 kpi=bug_risk mode=LIVE view=trend range=1m
+[Project Q] #4 completed in 10384ms: dashboard game=4 kpi=bug_risk mode=LIVE view=trend range=1m
+[Project Q] #5 started: health game=4 mode=LIVE
+[Project Q] #5 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #6 started: dashboard game=4 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #6 completed in 16623ms: dashboard game=4 kpi=critical_aging mode=LIVE view=trend range=1m
+[Project Q] #7 started: health game=4 mode=LIVE
+[Project Q] #7 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #8 started: dashboard game=4 kpi=overall_aging mode=LIVE view=trend range=1m
+[Project Q] #8 completed in 34241ms: dashboard game=4 kpi=overall_aging mode=LIVE view=trend range=1m
+[Project Q] #9 started: health game=4 mode=LIVE
+[Project Q] #9 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #10 started: dashboard game=4 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #10 completed in 2340ms: dashboard game=4 kpi=resolution_speed mode=LIVE view=trend range=1m
+[Project Q] #11 started: health game=4 mode=LIVE
+[Project Q] #11 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #12 started: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #12 completed in 9792ms: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #13 started: health game=4 mode=LIVE
+[Project Q] #13 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #14 started: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #14 completed in 0ms: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #15 started: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=snapshot range=3m
+[Project Q] #15 completed in 6995ms: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=snapshot range=3m
+[Project Q] #16 started: health game=4 mode=LIVE
+[Project Q] #16 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #17 started: dashboard game=4 kpi=leakage_risk mode=LIVE view=snapshot range=3m
+[Project Q] #17 completed in 2288ms: dashboard game=4 kpi=leakage_risk mode=LIVE view=snapshot range=3m
+[Project Q] #18 started: dashboard game=4 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #18 completed in 406ms: dashboard game=4 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #19 started: health game=4 mode=LIVE
+[Project Q] #19 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #20 started: health game=4 mode=LIVE
+[Project Q] #20 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #21 started: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #21 completed in 1ms: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=trend range=3m
+[Project Q] #22 started: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=snapshot range=3m
+[Project Q] #22 completed in 7337ms: dashboard game=4 kpi=hotspot_concentration mode=LIVE view=snapshot range=3m
+[Project Q] #23 started: health game=4 mode=LIVE
+[Project Q] #23 completed in 1ms: health game=4 mode=LIVE
+[Project Q] #24 started: dashboard game=4 kpi=leakage_risk mode=LIVE view=snapshot range=3m
+[Project Q] #24 completed in 1983ms: dashboard game=4 kpi=leakage_risk mode=LIVE view=snapshot range=3m
+[Project Q] #25 started: dashboard game=4 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #25 completed in 1ms: dashboard game=4 kpi=leakage_risk mode=LIVE view=trend range=3m
+[Project Q] #26 started: health game=4 mode=LIVE
+[Project Q] #26 completed in 0ms: health game=4 mode=LIVE
+[Project Q] #27 started: health game=4 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 6655ms: Reader open issues (DEV)
+[Project Q] #27 failed after 15030ms: health game=4 mode=DEV — Project Reader DEV Dice history is unavailable: fetch failed
+[Project Q] #28 started: health game=4 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 5770ms: Reader open issues (DEV)
+[Project Q] #28 completed in 18009ms: health game=4 mode=DEV
+[Project Q] #29 started: health game=4 mode=DEV
+[Project Q] #29 completed in 0ms: health game=4 mode=DEV
+[Project Q] #30 started: dashboard game=4 kpi=total_open_bugs mode=DEV view=trend range=1m
+[Project Q] #30 completed in 35966ms: dashboard game=4 kpi=total_open_bugs mode=DEV view=trend range=1m
+[Project Q] #31 started: dashboard game=4 kpi=critical_aging mode=DEV view=trend range=1m
+[Project Q] #31 completed in 10773ms: dashboard game=4 kpi=critical_aging mode=DEV view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 9461ms: Reader open issues (LIVE)
+[Project Q] #1 completed in 19418ms: health game=4 mode=LIVE
+[Project Q] #2 started: health game=4 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 6910ms: Reader open issues (DEV)
+[Project Q] #2 completed in 22618ms: health game=4 mode=DEV
+[Project Q] #3 started: dashboard game=4 kpi=total_open_bugs mode=DEV view=trend range=1m
+[Project Q] #3 completed in 41273ms: dashboard game=4 kpi=total_open_bugs mode=DEV view=trend range=1m
+[Project Q] #4 started: health game=4 mode=DEV
+[Project Q] #4 completed in 3ms: health game=4 mode=DEV
+[Project Q] #5 started: dashboard game=4 kpi=critical_aging mode=DEV view=trend range=1m
+[Project Q] #5 completed in 10694ms: dashboard game=4 kpi=critical_aging mode=DEV view=trend range=1m
+[Project Q] #6 started: health game=4 mode=DEV
+[Project Q] #6 completed in 0ms: health game=4 mode=DEV
+[Project Q] #7 started: dashboard game=4 kpi=overall_aging mode=DEV view=trend range=1m
+[Project Q] #7 completed in 20216ms: dashboard game=4 kpi=overall_aging mode=DEV view=trend range=1m
+[Project Q] #8 started: health game=4 mode=DEV
+[Project Q] #8 completed in 0ms: health game=4 mode=DEV
+[Project Q] #9 started: dashboard game=4 kpi=resolution_speed mode=DEV view=trend range=1m
+[Project Q] #9 completed in 2882ms: dashboard game=4 kpi=resolution_speed mode=DEV view=trend range=1m
+[Project Q] #10 started: health game=4 mode=DEV
+[Project Q] #10 completed in 0ms: health game=4 mode=DEV
+[Project Q] #11 started: dashboard game=4 kpi=fix_quality mode=DEV view=trend range=1m
+[Project Q] #11 completed in 13178ms: dashboard game=4 kpi=fix_quality mode=DEV view=trend range=1m
+[Project Q] #12 started: dashboard game=4 kpi=fix_quality mode=DEV view=snapshot range=1m
+[Project Q] #12 completed in 9160ms: dashboard game=4 kpi=fix_quality mode=DEV view=snapshot range=1m
+[Project Q] #13 started: dashboard game=4 kpi=fix_quality mode=DEV view=trend range=1m
+[Project Q] #13 completed in 1ms: dashboard game=4 kpi=fix_quality mode=DEV view=trend range=1m
+[Project Q] #14 started: health game=4 mode=DEV
+[Project Q] #14 completed in 0ms: health game=4 mode=DEV
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=4 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 997ms: Reader open issues (LIVE)
+[Project Q] #1 completed in 9905ms: health game=4 mode=LIVE
+[Project Q] #2 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 8587ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 10ms: Reader leakage snapshot
+[Project Q] health stage completed in 2527ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 2996ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #2 completed in 11592ms: health game=2 mode=LIVE
+[Project Q] #3 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 completed in 14478ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=1 mode=LIVE
+[Project Q] #1 completed in 2623ms: health game=1 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=1 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 4295ms: Reader open issues (LIVE)
+[Project Q] #1 completed in 7860ms: health game=1 mode=LIVE
+[Project Q] #2 started: health game=1 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 3150ms: Reader open issues (DEV)
+[Project Q] #2 completed in 7944ms: health game=1 mode=DEV
+[Project Q] #3 started: health game=1 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=1 mode=LIVE
+[Project Q] #4 started: dashboard game=1 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #4 completed in 12748ms: dashboard game=1 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #5 started: health game=1 mode=LIVE
+[Project Q] #5 completed in 0ms: health game=1 mode=LIVE
+[Project Q] #6 started: dashboard game=1 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #6 completed in 0ms: dashboard game=1 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #7 started: health game=1 mode=LIVE
+[Project Q] #7 completed in 0ms: health game=1 mode=LIVE
+[Project Q] #8 started: health game=3 mode=LIVE
+[Project Q] #8 completed in 6507ms: health game=3 mode=LIVE
+[Project Q] #9 started: health game=1 mode=LIVE
+[Project Q] #9 completed in 0ms: health game=1 mode=LIVE
+[Project Q] #10 started: dashboard game=1 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #10 completed in 0ms: dashboard game=1 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #11 started: health game=1 mode=LIVE
+[Project Q] #11 completed in 0ms: health game=1 mode=LIVE
+[Project Q] #12 started: dashboard game=1 kpi=leakage_risk mode=LIVE view=trend range=1m
+[Project Q] #12 completed in 12571ms: dashboard game=1 kpi=leakage_risk mode=LIVE view=trend range=1m
+[Project Q] #13 started: health game=1 mode=LIVE
+[Project Q] #13 completed in 0ms: health game=1 mode=LIVE
+Project Q is running at http://localhost:3000
+[Project Q] #1 started: health game=2 mode=LIVE
+[Project Q] health stage started: Reader open issues (LIVE)
+[Project Q] health stage completed in 5719ms: Reader open issues (LIVE)
+[Project Q] health stage started: Reader resolved issues (LIVE, 30 days)
+[Project Q] health stage started: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage started: Reader leakage snapshot
+[Project Q] health stage completed in 32ms: Reader leakage snapshot
+[Project Q] health stage completed in 2188ms: Reader cycle time (LIVE, 30 days)
+[Project Q] health stage completed in 2640ms: Reader resolved issues (LIVE, 30 days)
+[Project Q] #1 completed in 8378ms: health game=2 mode=LIVE
+[Project Q] #2 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #2 completed in 20288ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #3 started: health game=2 mode=LIVE
+[Project Q] #3 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #4 started: health game=2 mode=LIVE
+[Project Q] #4 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #5 started: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #5 completed in 0ms: dashboard game=2 kpi=total_open_bugs mode=LIVE view=trend range=1m
+[Project Q] #6 started: health game=2 mode=LIVE
+[Project Q] #6 completed in 0ms: health game=2 mode=LIVE
+[Project Q] #7 started: health game=2 mode=DEV
+[Project Q] health stage started: Reader open issues (DEV)
+[Project Q] health stage completed in 5329ms: Reader open issues (DEV)
+[Project Q] health stage started: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage started: Reader cycle time (DEV, 30 days)
+[Project Q] health stage started: Reader lifecycle facts (DEV, 30 days)
+[Project Q] health stage completed in 2016ms: Reader cycle time (DEV, 30 days)
+[Project Q] health stage completed in 2311ms: Reader resolved issues (DEV, 30 days)
+[Project Q] health stage completed in 55625ms: Reader lifecycle facts (DEV, 30 days)
+[Project Q] #7 completed in 60960ms: health game=2 mode=DEV
+[Project Q] #8 started: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=1m
+[Project Q] #8 completed in 21141ms: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=1m

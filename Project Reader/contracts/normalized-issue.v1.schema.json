@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project-reader.local/contracts/normalized-issue.v1.schema.json",
+  "title": "Project Reader normalized Jira issue",
+  "description": "Version 1.0 issue-level translation contract. It deliberately contains no KPI or aggregate fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "game", "source", "status", "priority", "environment", "classification", "timestamps", "translation", "lifecycle"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "game": { "type": "string", "minLength": 1 },
+    "source": { "type": "object", "additionalProperties": false, "required": ["system", "issueKey", "reference"], "properties": { "system": { "const": "jira" }, "issueKey": { "type": ["string", "null"] }, "reference": { "type": ["string", "null"] } } },
+    "status": { "type": "object", "additionalProperties": false, "required": ["original", "normalized"], "properties": { "original": { "type": ["string", "null"] }, "normalized": { "enum": ["OPEN", "RESOLVED", "UNKNOWN"] } } },
+    "priority": { "type": "object", "additionalProperties": false, "required": ["original", "criticality"], "properties": { "original": { "type": ["string", "null"] }, "criticality": { "enum": ["CRITICAL", "NON_CRITICAL", "UNKNOWN"] } } },
+    "environment": { "enum": ["DEV", "LIVE", "UNKNOWN"] },
+    "classification": { "type": "object", "additionalProperties": false, "required": ["environment", "status"], "properties": { "environment": { "enum": ["DEV", "LIVE", "UNKNOWN"] }, "status": { "enum": ["translated", "unmapped", "missing-evidence"] } } },
+    "timestamps": { "type": "object", "additionalProperties": false, "required": ["createdAt", "updatedAt", "resolvedAt"], "properties": { "createdAt": { "type": ["string", "null"] }, "updatedAt": { "type": ["string", "null"] }, "resolvedAt": { "type": ["string", "null"] } } },
+    "lifecycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cycleTime"],
+      "properties": {
+        "cycleTime": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["state", "measurement", "valueHours", "valueDays", "startedAt", "endedAt", "reason", "evidence"],
+          "properties": {
+            "state": { "enum": ["AVAILABLE", "UNAVAILABLE"] },
+            "measurement": { "const": "created_to_final_resolution" },
+            "valueHours": { "type": ["number", "null"] },
+            "valueDays": { "type": ["number", "null"] },
+            "startedAt": { "type": ["string", "null"] },
+            "endedAt": { "type": ["string", "null"] },
+            "reason": { "type": ["string", "null"] },
+            "evidence": { "type": "array" }
+          }
+        }
+      }
+    },
+    "translation": { "type": "object", "additionalProperties": false, "required": ["ruleId", "evidence", "notes"], "properties": { "ruleId": { "type": ["string", "null"] }, "evidence": { "type": "array" }, "notes": { "type": "array", "items": { "type": "string" } } } },
+    "eligibility": { "type": "object", "required": ["value", "status", "evidence", "reasons"], "properties": { "value": { "enum": ["ELIGIBLE", "INELIGIBLE", "UNKNOWN"] } } },
+    "resolutionOutcome": { "type": "object", "required": ["original", "normalized", "status", "evidence", "notes"], "properties": { "normalized": { "enum": ["DONE", "WONT_FIX", "BY_DESIGN", "DUPLICATE", "OTHER", "UNRESOLVED", "UNKNOWN"] } } },
+    "classifications": {
+      "type": "object",
+      "required": ["playerFacing", "component", "feature"],
+      "properties": {
+        "playerFacing": {
+          "type": "object",
+          "required": ["originalLabels", "normalized", "matchedLabels", "evidence"],
+          "properties": {
+            "originalLabels": { "type": "array", "items": { "type": "string" } },
+            "normalized": { "enum": ["PLAYER_FACING", "NOT_PLAYER_FACING", "UNKNOWN"] },
+            "matchedLabels": { "type": "array", "items": { "type": "string" } },
+            "evidence": { "type": "array" }
+          }
+        }
+      }
+    },
+    "releaseContext": {
+      "type": "object",
+      "required": ["affectsVersions", "fixVersions", "discovery", "releaseState", "asOf"],
+      "properties": {
+        "affectsVersions": { "type": "array" },
+        "fixVersions": { "type": "array" },
+        "releaseState": { "type": "string" },
+        "asOf": { "type": ["string", "null"] },
+        "historicalMode": { "enum": ["exact", "last-known"] }
+      }
+    },
+    "releaseMembership": {
+      "type": "object",
+      "required": ["matchesAffectedVersion", "matchesFixVersion", "matchedReleaseIds", "matchedReleaseNames", "evidence"],
+      "properties": {
+        "matchesAffectedVersion": { "enum": [true, false, "UNKNOWN"] },
+        "matchesFixVersion": { "enum": [true, false, "UNKNOWN"] },
+        "matchedReleaseIds": { "type": "array", "items": { "type": "string" } },
+        "matchedReleaseNames": { "type": "array", "items": { "type": "string" } },
+        "evidence": { "type": "array" }
+      }
+    },
+    "leakage": {
+      "type": "object",
+      "required": ["numerator", "denominator", "numeratorReasons", "denominatorReasons", "numeratorEvidence", "denominatorEvidence", "numeratorWindow", "denominatorWindow", "policyStatus", "policyEvidence"],
+      "properties": {
+        "numerator": { "enum": ["INCLUDED", "EXCLUDED", "UNKNOWN"] },
+        "denominator": { "enum": ["INCLUDED", "EXCLUDED", "UNKNOWN"] },
+        "numeratorReasons": { "type": "array", "items": { "type": "string" } },
+        "denominatorReasons": { "type": "array", "items": { "type": "string" } },
+        "numeratorEvidence": { "type": "array" },
+        "denominatorEvidence": { "type": "array" },
+        "numeratorWindow": { "type": "object", "required": ["startDate", "endDate", "anchorDate", "context"] },
+        "denominatorWindow": { "type": "object", "required": ["startDate", "endDate", "anchorDate", "context"] },
+        "policyStatus": { "enum": ["APPROVED", "UNAPPROVED", "MISSING_EVIDENCE"] },
+        "policyEvidence": { "type": "array" }
+      }
+    }
+  }
+}

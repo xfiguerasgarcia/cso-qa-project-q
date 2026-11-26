@@ -1,0 +1,5 @@
+kpi_id,kpi_name,rating,example_one_liner
+total_open_bugs,Total Open Bugs,Green,Open bug volume is within the healthy range and does not indicate immediate quality risk.
+total_open_bugs,Total Open Bugs,Yellow,Open bug volume is slightly above the healthy range and should be monitored.
+total_open_bugs,Total Open Bugs,Orange,Open bug volume is elevated and may require focused triage to prevent further quality risk.
+total_open_bugs,Total Open Bugs,Red,Open bug volume is above the critical threshold and should be reviewed with project leadership.

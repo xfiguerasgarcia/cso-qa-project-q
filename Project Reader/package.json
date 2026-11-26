@@ -1,0 +1,14 @@
+{
+  "name": "project-reader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Translation layer that normalizes game-specific Jira evidence for Project Q.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "snapshot:historical-version-state": "node scripts/capture-historical-version-state.mjs stumble-guys"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

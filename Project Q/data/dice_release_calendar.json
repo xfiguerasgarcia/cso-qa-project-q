@@ -1,0 +1,180 @@
+{
+  "updatedAt": "2026-11-06T11:04:47.707Z",
+  "projectId": "1209554880845130",
+  "releases": [
+    {
+      "name": "9.6.0",
+      "releaseDate": "2026-06-26",
+      "lockdownDate": "2026-05-28",
+      "asanaTaskId": "1215760869655937"
+    },
+    {
+      "name": "9.6.5",
+      "releaseDate": "2026-06-26",
+      "lockdownDate": "2026-06-19",
+      "asanaTaskId": "1215760869655935"
+    },
+    {
+      "name": "9.6.1",
+      "releaseDate": "2026-06-28",
+      "lockdownDate": "2026-06-17",
+      "asanaTaskId": "1215869207319557"
+    },
+    {
+      "name": "9.7.5",
+      "releaseDate": "2026-07-09",
+      "lockdownDate": "2026-07-02",
+      "asanaTaskId": "1216197991542737"
+    },
+    {
+      "name": "9.7.0",
+      "releaseDate": "2026-07-10",
+      "lockdownDate": "2026-06-16",
+      "asanaTaskId": "1215622453619744"
+    },
+    {
+      "name": "9.8.0",
+      "releaseDate": "2026-07-27",
+      "lockdownDate": "2026-06-30",
+      "asanaTaskId": "1215622333355428"
+    },
+    {
+      "name": "9.8.1",
+      "releaseDate": "2026-07-28",
+      "lockdownDate": "2026-07-17",
+      "asanaTaskId": "1216549233793839"
+    },
+    {
+      "name": "9.8.5",
+      "releaseDate": "2026-07-28",
+      "lockdownDate": "2026-07-21",
+      "asanaTaskId": "1216196780592064"
+    },
+    {
+      "name": "9.8.10",
+      "releaseDate": "2026-08-12",
+      "lockdownDate": "2026-07-13",
+      "asanaTaskId": "1215622333355434"
+    },
+    {
+      "name": "9.8.15",
+      "releaseDate": "2026-08-12",
+      "lockdownDate": "2026-08-10",
+      "asanaTaskId": "1216196780592077"
+    },
+    {
+      "name": "9.9.0",
+      "releaseDate": "2026-08-30",
+      "lockdownDate": "2026-08-04",
+      "asanaTaskId": "1215622333355439"
+    },
+    {
+      "name": "9.9.5",
+      "releaseDate": "2026-08-31",
+      "lockdownDate": "2026-08-21",
+      "asanaTaskId": "1216196780592080"
+    },
+    {
+      "name": "9.9.1",
+      "releaseDate": "2026-09-01",
+      "lockdownDate": "2026-08-20",
+      "asanaTaskId": "1217514684548257"
+    },
+    {
+      "name": "9.9.10",
+      "releaseDate": "2026-09-15",
+      "lockdownDate": "2026-08-17",
+      "asanaTaskId": "1215622333355442"
+    },
+    {
+      "name": "9.9.15",
+      "releaseDate": "2026-09-15",
+      "lockdownDate": "2026-09-07",
+      "asanaTaskId": "1216354405059860"
+    },
+    {
+      "name": "9.10.5",
+      "releaseDate": "2026-09-28",
+      "lockdownDate": "2026-09-21",
+      "asanaTaskId": "1216196780592083"
+    },
+    {
+      "name": "9.10.0",
+      "releaseDate": "2026-10-01",
+      "lockdownDate": "2026-09-04",
+      "asanaTaskId": "1215622333355444"
+    },
+    {
+      "name": "9.11.0",
+      "releaseDate": "2026-10-14",
+      "lockdownDate": "2026-09-17",
+      "asanaTaskId": "1215622333355446"
+    },
+    {
+      "name": "9.12.0",
+      "releaseDate": "2026-10-26",
+      "lockdownDate": "2026-10-05",
+      "asanaTaskId": "1216354405059856"
+    },
+    {
+      "name": "9.12.10",
+      "releaseDate": "2026-11-01",
+      "lockdownDate": "2026-10-13",
+      "asanaTaskId": "1218768580723204"
+    },
+    {
+      "name": "9.13.0",
+      "releaseDate": "2026-11-15",
+      "lockdownDate": "2026-10-27",
+      "asanaTaskId": "1216354405059870"
+    },
+    {
+      "name": "9.13.5",
+      "releaseDate": "2026-11-23",
+      "lockdownDate": "2026-11-06",
+      "asanaTaskId": "1216196780592097"
+    },
+    {
+      "name": "9.13.10",
+      "releaseDate": "2026-12-06",
+      "lockdownDate": "2026-11-09",
+      "asanaTaskId": "1216354405059873"
+    },
+    {
+      "name": "9.13.15",
+      "releaseDate": "2026-12-07",
+      "lockdownDate": "2026-11-23",
+      "asanaTaskId": "1216196780592070"
+    },
+    {
+      "name": "9.13.25",
+      "releaseDate": "2026-12-21",
+      "lockdownDate": "2026-12-04",
+      "asanaTaskId": "1219482843835000"
+    },
+    {
+      "name": "9.14.0",
+      "releaseDate": "2027-01-17",
+      "lockdownDate": "2026-12-07",
+      "asanaTaskId": "1217180983290118"
+    },
+    {
+      "name": "9.14.15",
+      "releaseDate": "2027-01-18",
+      "lockdownDate": "2027-01-11",
+      "asanaTaskId": "1219675911203548"
+    },
+    {
+      "name": "9.14.10",
+      "releaseDate": "2027-01-31",
+      "lockdownDate": "2027-01-04",
+      "asanaTaskId": "1216354405059876"
+    },
+    {
+      "name": "10.0.0",
+      "releaseDate": "2027-02-14",
+      "lockdownDate": "2027-01-18",
+      "asanaTaskId": "1217311011702346"
+    }
+  ]
+}

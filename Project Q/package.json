@@ -1,0 +1,12 @@
+{
+  "name": "project-q",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check project-reader-adapter.mjs && node --check reader-mode-contract.mjs && node --check reader-gateway.mjs && node --check reader-fact-dashboard-adapters.mjs && node --check reader-health-card-context.mjs && node --check reader-dashboard-routing.mjs && node --check reader-display-dimensions.mjs && node --check public/app.js",
+    "test": "node --test"
+  }
+}
