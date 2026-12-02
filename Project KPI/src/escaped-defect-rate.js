@@ -8,6 +8,8 @@ export function calculateEscapedDefectRate({ latestRelease, preLaunch, postLaunc
   if (preLaunch?.availability !== "AVAILABLE") return unavailable(preLaunch?.unavailableReasons?.[0]);
   if (postLaunch?.availability !== "AVAILABLE") return unavailable(postLaunch?.unavailableReasons?.[0]);
 
+  if (!Array.isArray(preLaunch.issues) || !Array.isArray(postLaunch.issues)) return unavailable("Project Reader did not provide complete release issue cohorts.");
+
   const defects = dedupe([...(preLaunch.issues ?? []), ...(postLaunch.issues ?? [])]);
   if (!defects.length) return unavailable("Project Reader provided no eligible defects for the selected release.");
   const escapedCriticalIssueCount = (postLaunch.issues ?? []).filter((issue) => issue.priority?.criticality === "CRITICAL").length;

@@ -1,3 +1,5 @@
+import { createStumbleGuysWorkstreamFilter } from "./stumble-guys-workstreams.js";
+import { combineAvailability } from "../workstreams.js";
 import { STUMBLE_GUYS_SPACE } from "../config/stumble-guys.js";
 import { isWithinReportingWindow, resolveReportingWindow } from "../time-boundaries.js";
 import { translateStumbleGuysIssue } from "./stumble-guys.js";
@@ -7,8 +9,8 @@ const contexts = new Set(["DEV", "LIVE", "ALL"]);
 const priorityKeys = ["P0", "P1", "P2", "P3", "SUB0", "NONE", "UNKNOWN"];
 
 /** Factual final-resolution cycle-time totals; no averages or KPI logic. */
-export async function requestStumbleGuysCycleTimeFacts({ context, from, to, granularity = "day", timezone = STUMBLE_GUYS_SPACE.reportingTimezone, classificationPerspective = "CURRENT", includeIssueKeys = false, pageSize = 500 } = {}, source) {
-  const request = { context, from, to, granularity, timezone, classificationPerspective, includeIssueKeys, pageSize };
+export async function requestStumbleGuysCycleTimeFacts({ context, from, to, granularity = "day", timezone = STUMBLE_GUYS_SPACE.reportingTimezone, classificationPerspective = "CURRENT", includeIssueKeys = false, pageSize = 500, workstreamIds } = {}, source) {
+  const request = { context, from, to, granularity, timezone, classificationPerspective, includeIssueKeys, pageSize, workstreamIds };
   const validation = validate(request);
   if (validation.length) return unavailable(request, validation);
   if (!source || typeof source.fetchIssues !== "function") return unavailable(request, ["An authorized Jira source with fetchIssues is required."]);
@@ -25,6 +27,8 @@ export async function requestStumbleGuysCycleTimeFacts({ context, from, to, gran
   catch (error) { return unavailable(request, [`Issue source is unavailable: ${error.message}`], { requestDefinition: definition }); }
   if (!Array.isArray(rawIssues)) return unavailable(request, ["Issue source did not return an issue array."], { requestDefinition: definition });
 
+  const workstreams = createStumbleGuysWorkstreamFilter(workstreamIds);
+  const dailyWorkstreams = new Map(dates(from, to).map((date) => [date, createStumbleGuysWorkstreamFilter(workstreamIds)]));
   const pointData = new Map(dates(from, to).map((date) => [date, []]));
   const unassigned = [];
   let ineligible = 0;
@@ -36,6 +40,8 @@ export async function requestStumbleGuysCycleTimeFacts({ context, from, to, gran
     if (classificationPerspective === "HISTORICAL" && resolvedDate) issue = translateStumbleGuysIssue(raw, { asOf: resolvedDate, historicalVersionStates, historicalMode: "exact" });
     if (issue.environment === "UNKNOWN" && context !== "ALL") { unknownContext += 1; continue; }
     if (context !== "ALL" && issue.environment !== context) continue;
+    if (dailyWorkstreams.has(resolvedDate)) dailyWorkstreams.get(resolvedDate).include(issue);
+    if (!workstreams.include(issue)) continue;
     const cycleTime = issue.lifecycle.cycleTime;
     if (!resolvedDate || !isWithinReportingWindow(issue.timestamps.resolvedAt, window)) {
       unassigned.push({ key: issue.source.issueKey, priority: priorityKey(issue), criticality: issue.priority.criticality, reason: cycleTime.reason ?? "resolutiondate is invalid or unavailable" });
@@ -48,7 +54,10 @@ export async function requestStumbleGuysCycleTimeFacts({ context, from, to, gran
   if (granularity === "period" && unassigned.length) addUnassignedPeriodEvidence(outputPoints[0], unassigned, includeIssueKeys);
   const measured = points.reduce((total, value) => total + value.overall.measuredIssueCount, 0);
   const unavailableCount = points.reduce((total, value) => total + value.overall.unavailableIssueCount, 0) + unassigned.length;
-  const availability = measured && unavailableCount ? "PARTIALLY_AVAILABLE" : measured ? "AVAILABLE" : unavailableCount ? "UNAVAILABLE" : "AVAILABLE";
+  const baseAvailability = measured && unavailableCount ? "PARTIALLY_AVAILABLE" : measured ? "AVAILABLE" : unavailableCount ? "UNAVAILABLE" : "AVAILABLE";
+  const scope = workstreams.evidence();
+  const availability = combineAvailability(baseAvailability, scope.availability);
+  for (const point of outputPoints) applyWorkstreamScope(point, granularity === "period" ? scope : dailyWorkstreams.get(point.date).evidence());
   return {
     factSet: "cycle_time_facts", metric: "cycle_time", measurement: "created_to_final_resolution",
     game: "stumble-guys", context, classificationPerspective,
@@ -56,13 +65,26 @@ export async function requestStumbleGuysCycleTimeFacts({ context, from, to, gran
     excludedIssueCounts: { ineligible, unknownContext },
     unassignedUnavailableIssueCount: unassigned.length,
     unavailableIssues: unassigned.map(({ key, reason }) => ({ ...(includeIssueKeys ? { key } : {}), reason })),
-    unavailableReasons: [...new Set(unassigned.map((value) => value.reason))],
+    unavailableReasons: [...new Set([...unassigned.map((value) => value.reason), ...(scope.availability !== "AVAILABLE" ? ["Workstream association is UNKNOWN for one or more eligible issues."] : [])])],
     evidence: {
       capabilityVersion: definition.capabilityVersion,
+      workstreamFilter: scope,
       measurementPolicy: "final Jira resolutiondate minus Jira created",
       source: { system: "Jira", requestDefinition: definition, candidateIssueCount: rawIssues.length },
     },
   };
+}
+
+function applyWorkstreamScope(point, scope) {
+  point.evidence = [...point.evidence, { workstreamFilter: scope }];
+  point.availability = combineAvailability(point.availability, scope.availability);
+  if (scope.availability === "UNAVAILABLE") {
+    point.overall = null;
+    point.critical = { availability: "UNAVAILABLE", measuredIssueCount: null, unavailableIssueCount: null, totalHours: null };
+    point.byPriority = null;
+  } else if (scope.availability === "PARTIALLY_AVAILABLE") {
+    point.critical.availability = combineAvailability(point.critical.availability, scope.availability);
+  }
 }
 
 function point(date, values, includeIssueKeys) {

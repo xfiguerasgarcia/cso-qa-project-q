@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Reader latest major release request v1",
+  "description": "Current-only latest completed major release. Available for stumble-guys (Jira SPACE two-part versions) wheel-of-fortune (Confluence major Branch), and dice-with-buddies (three-part Asana versions ending in .0). Other registered games return UNAVAILABLE. Accepts only game.",
+  "type": "object",
+  "required": ["game"],
+  "additionalProperties": false,
+  "properties": { "game": { "type": "string", "enum": ["stfc", "stumble-guys", "dice-with-buddies", "scrabble-go", "scrabble-2", "wheel-of-fortune"] } }
+}

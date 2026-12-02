@@ -1,3 +1,6 @@
+import { validateWorkstreamRequest, withWorkstreamEvidence } from "./workstreams.js";
+import { requestStumbleGuysWorkstreams, createStumbleGuysWorkstreamFilter } from "./games/stumble-guys-workstreams.js";
+import { unavailableMajorRelease } from "./latest-major-release.js";
 import { STUMBLE_GUYS_SPACE } from "./config/stumble-guys.js";
 import { STFC } from "./config/stfc.js";
 import { STFC_CAPABILITIES, STFC_CAPABILITY_VERSION, getStfcReleaseTimelineRecords, getStfcRequestDefinition, requestStfcReleases, translateStfcIssue } from "./games/stfc.js";
@@ -10,7 +13,7 @@ import {
   translateLifecycleEvents,
   translateResolutionOutcome,
 } from "./games/stumble-guys-space-capabilities.js";
-import { getStumbleGuysReleaseTimelineRecords, requestStumbleGuysReleaseIssueSubset, requestStumbleGuysReleaseIssues, requestStumbleGuysReleases } from "./games/stumble-guys-releases.js";
+import { selectStumbleGuysLatestMajorRelease, getStumbleGuysReleaseTimelineRecords, requestStumbleGuysReleaseIssueSubset, requestStumbleGuysReleaseIssues, requestStumbleGuysReleases } from "./games/stumble-guys-releases.js";
 import { requestStumbleGuysIssueHistory } from "./games/stumble-guys-history.js";
 import { requestStumbleGuysIssueFacts } from "./games/stumble-guys-facts.js";
 import { requestStumbleGuysLifecycleFacts } from "./games/stumble-guys-lifecycle-facts.js";
@@ -26,7 +29,7 @@ import { SCRABBLE_GO, SCRABBLE_2 } from "./config/scrabble.js";
 import { WHEEL_OF_FORTUNE } from "./config/wheel-of-fortune.js";
 import { scrabbleAdapter, wheelOfFortuneAdapter } from "./games/other-game-adapters.js";
 import { createFactualApis } from "./games/generic-factual-apis.js";
-import { diceReleaseContext, getDiceWithBuddiesReleaseTimelineRecords, requestDiceWithBuddiesReleaseIssueSubset, requestDiceWithBuddiesReleases } from "./games/dice-with-buddies-releases.js";
+import { selectDiceLatestMajorRelease, diceReleaseContext, getDiceWithBuddiesReleaseTimelineRecords, requestDiceWithBuddiesReleaseIssueSubset, requestDiceWithBuddiesReleases } from "./games/dice-with-buddies-releases.js";
 import { getConfiguredSourceStatus as configuredSourceStatus, resolveConfiguredSource } from "./sources/configured-source.js";
 import { getCapabilityManifest, getCapabilityManifestCatalog as getManifestCatalog, validateCapabilityManifest } from "./capability-manifests.js";
 import { captureHistoricalVersionStateSnapshot as captureLedgerSnapshot, getHistoricalVersionStateCoverage as getLedgerCoverage, importHistoricalVersionStateRecords as importLedgerRecords } from "./historical-version-state-ledger.js";
@@ -61,6 +64,9 @@ const adapters = Object.freeze({
     translateIssue: translateStumbleGuysIssue,
     getRequestDefinition: getStumbleGuysRequestDefinition,
     requestReleases: requestStumbleGuysReleases,
+    requestWorkstreams: requestStumbleGuysWorkstreams,
+    validateWorkstreamIds: (ids) => { createStumbleGuysWorkstreamFilter(ids); },
+    requestLatestMajorRelease: selectStumbleGuysLatestMajorRelease,
     getReleaseTimelineRecords: getStumbleGuysReleaseTimelineRecords,
     requestReleaseIssues: requestStumbleGuysReleaseIssues,
     requestReleaseIssueSubset: requestStumbleGuysReleaseIssueSubset,
@@ -83,6 +89,7 @@ const adapters = Object.freeze({
     translateIssue: translateDiceWithBuddiesIssue,
     getRequestDefinition: getDiceWithBuddiesRequestDefinition,
     requestReleases: requestDiceWithBuddiesReleases,
+    requestLatestMajorRelease: selectDiceLatestMajorRelease,
     getReleaseTimelineRecords: getDiceWithBuddiesReleaseTimelineRecords,
     requestReleaseIssueSubset: requestDiceWithBuddiesReleaseIssueSubset,
     requestReleaseDeadlineFacts: requestDiceWithBuddiesReleaseDeadlineFacts,
@@ -174,6 +181,24 @@ export async function getGameTranslationOptions({ game, source, asOf = null } = 
   return typeof adapter.getTranslationOptions === "function" ? adapter.getTranslationOptions({ source, asOf }) : {};
 }
 
+/** Strict current-only major release API; never delegates to latest-release selection. */
+export async function requestLatestMajorRelease(request = {}, source) {
+  if (!request || typeof request !== "object" || Array.isArray(request)) throw new TypeError("requestLatestMajorRelease requires an object.");
+  const extra = Object.keys(request).filter((key) => key !== "game");
+  if (extra.length) throw new TypeError(`Unsupported requestLatestMajorRelease parameters: ${extra.join(", ")}`);
+  if (typeof request.game !== "string") throw new TypeError("game is required.");
+  const { game } = request;
+  const adapter = getGameAdapter(game);
+  if (!adapter.capabilities.includes("latest-major-release") || typeof adapter.requestLatestMajorRelease !== "function") return unavailableMajorRelease(game, "Latest major release capability is unavailable for this game.");
+  try {
+    const resolved = source ?? await resolveConfiguredSource({ game });
+    const [sourceVersions, externalContext] = await Promise.all([resolved.fetchVersions({ game }), adapter.needsReleaseContext ? resolved.fetchReleaseContext({ game }) : Promise.resolve(null)]);
+    return adapter.requestLatestMajorRelease({ sourceVersions, externalContext });
+  } catch {
+    return unavailableMajorRelease(game, "Latest major release source is unavailable.");
+  }
+}
+
 /** Returns the latest eligible live release by Reader-owned release date. */
 export async function requestLatestRelease({ game, asOf = null, historicalMode = "exact" } = {}, source) {
   let catalog;
@@ -224,17 +249,29 @@ export function requestReleaseIssues({ game, ...request } = {}) {
   return getGameAdapter(game).requestReleaseIssues(request);
 }
 
+/** Reader-owned discovery; consumers never construct workstream rules. */
+export function requestWorkstreams(request = {}) {
+  if (!request || typeof request !== "object" || Array.isArray(request) || Object.keys(request).some((key) => key !== "game")) throw new TypeError("requestWorkstreams accepts only { game }.");
+  if (typeof request.game !== "string") throw new TypeError("game is required.");
+  const adapter = getGameAdapter(request.game);
+  return typeof adapter.requestWorkstreams === "function" ? adapter.requestWorkstreams() : { game: request.game, availability: "UNAVAILABLE", workstreams: [], unavailableReasons: ["No validated workstream taxonomy is registered for this game."], evidence: {} };
+}
+
 export async function requestReleaseIssueSubset({ game, ...request } = {}, source) {
   const adapter = getGameAdapter(game);
   if (typeof adapter.requestReleaseIssueSubset !== "function") throw new RangeError(`Release issue subsets are not configured for game: ${game}`);
-  return adapter.requestReleaseIssueSubset(request, source ?? await resolveConfiguredSource({ game }));
+  validateWorkstreamRequest(adapter, game, request.workstreamIds);
+  const result = await adapter.requestReleaseIssueSubset(request, source ?? await resolveConfiguredSource({ game }));
+  return withWorkstreamEvidence(result, adapter, request.workstreamIds);
 }
 
 /** Factual selected-release completion state at a Reader-owned milestone. */
 export async function requestReleaseDeadlineFacts({ game, ...request } = {}, source) {
   const adapter = getGameAdapter(game);
   if (typeof adapter.requestReleaseDeadlineFacts !== "function") throw new RangeError(`Release deadline facts are not configured for game: ${game}`);
-  return adapter.requestReleaseDeadlineFacts(request, source ?? await resolveConfiguredSource({ game }));
+  validateWorkstreamRequest(adapter, game, request.workstreamIds);
+  const result = await adapter.requestReleaseDeadlineFacts(request, source ?? await resolveConfiguredSource({ game }));
+  return withWorkstreamEvidence(result, adapter, request.workstreamIds);
 }
 
 export async function requestIssueHistory({ game, ...request } = {}, source) {
@@ -246,7 +283,9 @@ export async function requestIssueHistory({ game, ...request } = {}, source) {
 export async function requestIssueFacts({ game, ...request } = {}, source) {
   const adapter = getGameAdapter(game);
   if (typeof adapter.requestIssueFacts !== "function") throw new RangeError(`Issue facts are not configured for game: ${game}`);
-  return adapter.requestIssueFacts(request, source ?? await resolveConfiguredSource({ game }));
+  validateWorkstreamRequest(adapter, game, request.workstreamIds);
+  const result = await adapter.requestIssueFacts(request, source ?? await resolveConfiguredSource({ game }));
+  return withWorkstreamEvidence(result, adapter, request.workstreamIds);
 }
 
 export async function requestLifecycleFacts({ game, ...request } = {}, source) {
@@ -258,7 +297,9 @@ export async function requestLifecycleFacts({ game, ...request } = {}, source) {
 export async function requestCycleTimeFacts({ game, ...request } = {}, source) {
   const adapter = getGameAdapter(game);
   if (typeof adapter.requestCycleTimeFacts !== "function") throw new RangeError(`Cycle Time facts are not configured for game: ${game}`);
-  return adapter.requestCycleTimeFacts(request, source ?? await resolveConfiguredSource({ game }));
+  validateWorkstreamRequest(adapter, game, request.workstreamIds);
+  const result = await adapter.requestCycleTimeFacts(request, source ?? await resolveConfiguredSource({ game }));
+  return withWorkstreamEvidence(result, adapter, request.workstreamIds);
 }
 
 export async function requestGameAreas({ game, ...request } = {}, source) {

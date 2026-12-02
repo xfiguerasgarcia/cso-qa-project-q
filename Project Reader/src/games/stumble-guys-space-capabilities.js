@@ -1,8 +1,8 @@
 import { STUMBLE_GUYS_SPACE } from "../config/stumble-guys.js";
 
-export const STUMBLE_GUYS_SPACE_CAPABILITY_VERSION = "stumble-guys-space.v32";
+export const STUMBLE_GUYS_SPACE_CAPABILITY_VERSION = "stumble-guys-space.v35";
 export const STUMBLE_GUYS_SPACE_CAPABILITIES = Object.freeze([
-  "issue-eligibility", "priority-criticality", "resolution-outcomes", "lifecycle-events", "lifecycle-facts", "cycle-time", "cycle-time-facts", "component-classification", "game-areas", "player-facing", "release-context", "historical-release-state", "release-catalog", "release-timeline", "release-membership", "release-cohorts", "release-deadline-facts", "issue-history", "issue-facts", "discovery-context",
+  "issue-eligibility", "priority-criticality", "resolution-outcomes", "lifecycle-events", "lifecycle-facts", "cycle-time", "cycle-time-facts", "component-classification", "game-areas", "workstreams", "player-facing", "release-context", "historical-release-state", "release-catalog", "latest-major-release", "release-timeline", "release-membership", "release-cohorts", "release-deadline-facts", "issue-history", "issue-facts", "discovery-context",
 ]);
 
 export function getStumbleGuysRequestDefinition({ useCase = "quality-issues", includeResolved = false, asOf = null, resolvedSince = null, resolutionDateFrom = null, resolutionDateEndExclusive = null, createdBeforeExclusive = null, resolutionDateFromOrUnresolved = null, updatedFrom = null, updatedBeforeExclusive = null, releaseName = null, reportingTimezone = STUMBLE_GUYS_SPACE.reportingTimezone } = {}) {
@@ -164,6 +164,7 @@ function historicalReleaseEntries(values, options) {
 }
 
 function historicalReleaseEntry(version = {}, { asOf, historicalVersionStates, historicalMode }) {
+  version ??= {};
   const asOfDate = requestedDate(asOf);
   const match = historicalObservation(version, historicalVersionStates, asOfDate, historicalMode);
   const base = { id: version.id ?? null, name: version.name ?? null, released: null, releaseDate: null, state: "UNAVAILABLE", requestedAsOfDate: asOfDate, provenance: historicalMode };
@@ -198,7 +199,7 @@ function componentNames(components) { return Array.isArray(components) ? compone
 function display(value) { return typeof value === "string" ? value : value?.name ?? value?.value ?? null; }
 function event(type, history, item) { return { type, timestamp: history.created ?? null, source: { fromStatus: item.fromString ?? null, toStatus: item.toString ?? null }, evidence: [{ sourceField: "status", observedValue: { from: item.fromString ?? null, to: item.toString ?? null }, interpretation: type }] }; }
 function inWindow(timestamp, from, to) { return Boolean(timestamp) && (!from || timestamp >= from) && (!to || timestamp <= to); }
-function releaseEntries(values) { return Array.isArray(values) ? values.map((version) => ({ id: version.id ?? null, name: version.name ?? null, released: typeof version.released === "boolean" ? version.released : null, releaseDate: version.releaseDate ?? null, state: typeof version.released === "boolean" ? "AVAILABLE" : "UNKNOWN" })) : []; }
+function releaseEntries(values) { return Array.isArray(values) ? values.map((version) => ({ id: version?.id ?? null, name: version?.name ?? null, released: typeof version?.released === "boolean" ? version.released : null, releaseDate: version?.releaseDate ?? null, state: typeof version?.released === "boolean" ? "AVAILABLE" : "UNKNOWN" })) : []; }
 function requestedDate(asOf) { return typeof asOf === "string" && /^\d{4}-\d{2}-\d{2}/.test(asOf) ? asOf.slice(0, 10) : null; }
 function discovery(value) { const original = display(value); const normalized = ({ Development: "DEVELOPMENT", "Release Train": "RELEASE_TRAIN", "Pre-Live (Live Ops)": "PRE_LIVE", Live: "LIVE" }[original] ?? "UNKNOWN"); return { original, normalized, status: original ? normalized === "UNKNOWN" ? "unmapped" : "translated" : "missing-evidence", evidence: [{ sourceField: "Bug found during", observedValue: original, interpretation: normalized }], notes: ["Discovery context is not used to infer player impact."] }; }
 function legacyLiveEnvironment(fields) {

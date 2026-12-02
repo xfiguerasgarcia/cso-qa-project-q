@@ -30,21 +30,24 @@ export function createTimeToFixDashboard(timeToFix) {
   };
 }
 
-export function createEscapedDefectRateDashboard(escapedDefectRate) {
+function releaseDashboard(title, result) {
   return {
-    title: "Escaped Defect Rate",
-    state: escapedDefectRate.state,
-    valuePercent: escapedDefectRate.valuePercent,
-    summary: escapedDefectRate.state === "UNAVAILABLE" ? "Unavailable" : `${escapedDefectRate.valuePercent}%`,
-    explanation: escapedDefectRate.state === "UNAVAILABLE"
-      ? escapedDefectRate.reason
-      : `${escapedDefectRate.escapedCriticalIssueCount} post-release critical defects out of ${escapedDefectRate.totalDefectCount} eligible defects found for ${escapedDefectRate.release.name}.`,
-    release: escapedDefectRate.release ?? null,
-    escapedCriticalIssueCount: escapedDefectRate.escapedCriticalIssueCount ?? null,
-    totalDefectCount: escapedDefectRate.totalDefectCount ?? null,
+    title,
+    state: result.state,
+    valuePercent: result.valuePercent,
+    summary: result.valuePercent == null ? "Unavailable" : `${result.valuePercent}% average${result.limitations?.length ? ` (limited sample: ${result.releaseCount}/${result.expectedReleaseCount} releases)` : ""}`,
+    explanation: result.valuePercent == null ? result.reason : `Arithmetic mean of the KPI calculated separately for the latest ${result.releaseCount} major release${result.releaseCount === 1 ? "" : "s"}.${result.limitations?.length ? ` ${result.limitations.map((item) => item.message).join(" ")}` : ""}`,
+    releaseCount: result.releaseCount ?? 0,
+    expectedReleaseCount: result.expectedReleaseCount ?? 3,
+    limitations: result.limitations ?? [],
+    releases: result.releases ?? [],
   };
 }
 
+export function createEscapedDefectRateDashboard(escapedDefectRate) {
+  return releaseDashboard("Escaped Defect Rate", escapedDefectRate);
+}
+
 export function createLiveBugsPerReleaseDashboard(liveBugs) {
-  return { title: "Live Bugs per Release", state: liveBugs.state, valuePercent: liveBugs.valuePercent, summary: liveBugs.valuePercent == null ? "Unavailable" : `${liveBugs.valuePercent}%`, explanation: liveBugs.valuePercent == null ? liveBugs.reason : `${liveBugs.unresolvedAtDeadlineCount} unresolved at release out of ${liveBugs.totalIssueCount} eligible pre-release defects.`, release: liveBugs.release ?? null };
+  return releaseDashboard("Live Bugs per Release", liveBugs);
 }

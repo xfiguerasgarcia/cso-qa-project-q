@@ -6629,6 +6629,54 @@
         "reopenedRatePct": null,
         "averageTimeToReopenHours": null,
         "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-25",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-26",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-27",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-28",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-29",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-30",
+        "reopenedCount": 0,
+        "closedCount": 1,
+        "reopenedRatePct": 0,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
       }
     ],
     "WOF:DEV:WOF-LIVE-DEV-V1-2026-10-01:WOF-FIX-QUALITY-V1-2026-10-01": [
@@ -7806,6 +7854,54 @@
       },
       {
         "date": "2026-11-24",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-25",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-26",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-27",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-28",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-29",
+        "reopenedCount": 0,
+        "closedCount": 0,
+        "reopenedRatePct": null,
+        "averageTimeToReopenHours": null,
+        "reopenedIssuesAnalysedCount": 0
+      },
+      {
+        "date": "2026-11-30",
         "reopenedCount": 0,
         "closedCount": 0,
         "reopenedRatePct": null,

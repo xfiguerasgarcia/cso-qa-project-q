@@ -1,6 +1,7 @@
 /** Project KPI formula over Reader's release-deadline aggregate. */
 export function calculateLiveBugsPerRelease(facts) {
-  if (facts?.availability === "UNAVAILABLE") return unavailable(facts?.unavailableReasons?.[0]);
+  if (!["AVAILABLE", "PARTIALLY_AVAILABLE"].includes(facts?.availability)) return unavailable(facts?.unavailableReasons?.[0]);
+  if (facts.totalIssueCount == null || facts.unresolvedAtDeadlineCount == null) return unavailable("Project Reader did not provide complete release counts.");
   const total = Number(facts?.totalIssueCount);
   const unresolved = Number(facts?.unresolvedAtDeadlineCount);
   if (!Number.isFinite(total) || total <= 0 || !Number.isFinite(unresolved)) return unavailable("Project Reader did not provide a measurable release cohort.");

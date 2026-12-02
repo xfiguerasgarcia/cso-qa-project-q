@@ -1,3 +1,4 @@
+import { classifyStumbleGuysWorkstream } from "./stumble-guys-workstreams.js";
 /**
  * SPACE adapter. Affected Version's verified release state, rather than Bug
  * found during, determines player-impact environment classification.
@@ -16,6 +17,7 @@ export function translateStumbleGuysIssue(issue = {}, { asOf = null, historicalV
   const classification = classifyAffectedVersions(asOf ? { versions: releaseContext.affectsVersions } : issue.fields ?? {});
   return { ...result(source, details.shared, classification.environment, classification.status, classification.ruleId, [...classification.evidence, details.priorityEvidence], classification.notes, {
     eligibility,
+    workstream: classifyStumbleGuysWorkstream(issue.fields?.versions),
     resolutionOutcome: translateResolutionOutcome(issue),
     lifecycle: { cycleTime: translateCycleTime(issue) },
     classifications: translateClassifications(issue, { eligibility, environment: classification.environment }),
@@ -35,7 +37,7 @@ function classifyAffectedVersions(fields) {
     ? unreleased.length ? "LIVE_WITH_MIXED_RELEASE_STATE" : "LIVE_WITH_RELEASED_AFFECTS_VERSION"
     : unknownState.length ? "UNKNOWN"
     : "DEV";
-  const evidence = [{ sourceField: "Affects versions", observedValue: versions.map((version) => ({ name: version.name, released: version.released })), interpretation }];
+  const evidence = [{ sourceField: "Affects versions", observedValue: versions.map((version) => ({ name: version?.name ?? null, released: version?.released ?? null })), interpretation }];
   // A released affected version establishes live player impact. Additional
   // unreleased or unknown-state versions do not negate that evidence.
   if (released.length) return translated("LIVE", evidence, unreleased.length || unknownState.length ? ["At least one Affects Version is released; the issue is LIVE even though other version states differ or are unavailable."] : []);

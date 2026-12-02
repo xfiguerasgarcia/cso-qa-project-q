@@ -2,9 +2,9 @@ import { DICE_WITH_BUDDIES } from "../config/dice-with-buddies.js";
 import { translateDiceWithBuddiesIssue } from "./dice-with-buddies.js";
 import { translateCycleTime } from "./stumble-guys-space-capabilities.js";
 
-export const DICE_WITH_BUDDIES_CAPABILITY_VERSION = "dice-with-buddies.v5";
+export const DICE_WITH_BUDDIES_CAPABILITY_VERSION = "dice-with-buddies.v6";
 export const DICE_WITH_BUDDIES_CAPABILITIES = Object.freeze([
-  "issue-eligibility", "priority-criticality", "priority-dimensions", "resolution-outcomes", "lifecycle-events", "lifecycle-facts", "cycle-time", "cycle-time-facts", "issue-history", "issue-facts", "feature-classification", "game-areas", "release-context", "historical-release-state", "release-catalog", "release-timeline", "release-membership", "release-cohorts", "release-deadline-facts",
+  "issue-eligibility", "priority-criticality", "priority-dimensions", "resolution-outcomes", "lifecycle-events", "lifecycle-facts", "cycle-time", "cycle-time-facts", "issue-history", "issue-facts", "feature-classification", "game-areas", "release-context", "historical-release-state", "release-catalog", "latest-major-release", "release-timeline", "release-membership", "release-cohorts", "release-deadline-facts",
 ]);
 
 export function getDiceWithBuddiesRequestDefinition({ useCase = "quality-issues", includeResolved = false, resolutionDateFrom = null, resolutionDateEndExclusive = null, createdBeforeExclusive = null, resolutionDateFromOrUnresolved = null } = {}) {

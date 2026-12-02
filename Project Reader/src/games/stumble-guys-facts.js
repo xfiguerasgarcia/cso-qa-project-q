@@ -1,10 +1,11 @@
+import { filterStumbleGuysWorkstreams } from "./stumble-guys-workstreams.js";
 import { requestStumbleGuysIssueHistory } from "./stumble-guys-history.js";
 import { requestStumbleGuysGameAreas } from "./stumble-guys-game-areas.js";
 
 const supportedMetrics = new Set(["open", "created", "resolved", "priority", "criticality", "aging", "gameArea", "playerFacing", "resolutionOutcome"]);
 
 /** Aggregate-only factual view over one Reader-owned issue-history retrieval. */
-export async function requestStumbleGuysIssueFacts({ includeIssueKeys = false, ageBuckets = [], gameAreaIds = null, granularity = "day", metrics = ["open", "created", "resolved", "priority", "criticality", "aging", "gameArea", "playerFacing", "resolutionOutcome"], ...request } = {}, source) {
+export async function requestStumbleGuysIssueFacts({ workstreamIds, includeIssueKeys = false, ageBuckets = [], gameAreaIds = null, granularity = "day", metrics = ["open", "created", "resolved", "priority", "criticality", "aging", "gameArea", "playerFacing", "resolutionOutcome"], ...request } = {}, source) {
   const validationReason = validateFactsRequest({ ageBuckets, gameAreaIds, granularity, metrics });
   if (validationReason) return unavailable(request, validationReason);
 
@@ -21,8 +22,11 @@ export async function requestStumbleGuysIssueFacts({ includeIssueKeys = false, a
 
   // History owns source transport, candidate JQL, eligibility, and context selection.
   const history = await requestStumbleGuysIssueHistory({ ...request, granularity: "day", metrics: ["open", "created", "resolved", "priority", "criticality"], includeTranslatedIssues: true }, source);
-  const points = history.points.map((point) => factPoint(point, { includeIssueKeys, ageBuckets, allowedAreas, metrics, timezone: history.window.timezone }));
-  const outputPoints = granularity === "period" ? [periodPoint(points, { includeIssueKeys, metrics })] : points;
+  const points = history.points.map((point) => factPoint(point, { includeIssueKeys, ageBuckets, allowedAreas, workstreamIds, metrics, timezone: history.window.timezone }));
+  const evaluated = history.points.some((point) => Array.isArray(point.readerIssues));
+  const unique = new Map(history.points.flatMap((point) => point.readerIssues ?? []).filter((issue) => !allowedAreas || (issue.gameArea?.state === "ASSIGNED" && allowedAreas.has(issue.gameArea.id))).map((issue) => [issue.source.issueKey ?? JSON.stringify(issue), issue]));
+  const scope = filterStumbleGuysWorkstreams([...unique.values()], workstreamIds).evidence;
+  const outputPoints = granularity === "period" ? [periodPoint(points, { includeIssueKeys, metrics, workstreamIds })] : points;
   return {
     factSet: "issue_facts", game: "stumble-guys", context: history.context,
     classificationPerspective: history.classificationPerspective,
@@ -31,23 +35,27 @@ export async function requestStumbleGuysIssueFacts({ includeIssueKeys = false, a
     points: outputPoints, releases: history.releases, excludedIssues: history.excludedIssues,
     evidence: {
       ...history.evidence,
+      ...(evaluated ? { workstreamFilter: { ...scope, countScope: "Unique eligible/context/Game-Area-selected candidate issues across the requested window, not a sum of daily snapshots." } } : {}),
       gameAreaAggregationPolicy: "SINGLE_PRIMARY_AREA",
       playerFacingPolicy: "Reader-owned classification; UNKNOWN remains explicit.",
       periodPolicy: "For period granularity, open facts are the requested window's final-day snapshot; created and resolved facts are totals of their daily events.",
     },
-    unavailableReasons: history.unavailableReasons,
+    unavailableReasons: [...history.unavailableReasons, ...(scope.availability !== "AVAILABLE" ? ["Workstream association is UNKNOWN for one or more eligible issues."] : [])],
   };
 }
 
 function factPoint(point, options) {
   if (point.availability !== "AVAILABLE") return { date: point.date, availability: point.availability, excludedIssueCounts: excluded(point.excludedIssues), evidence: point.evidence, unavailableReasons: point.unavailableReasons };
-  const issues = (point.readerIssues ?? []).filter((issue) => !options.allowedAreas || (issue.gameArea?.state === "ASSIGNED" && options.allowedAreas.has(issue.gameArea.id)));
+  const areaSelected = (point.readerIssues ?? []).filter((issue) => !options.allowedAreas || (issue.gameArea?.state === "ASSIGNED" && options.allowedAreas.has(issue.gameArea.id)));
+  const scope = filterStumbleGuysWorkstreams(areaSelected, options.workstreamIds);
+  const issues = scope.issues;
+  if (scope.evidence.availability === "UNAVAILABLE") return { date: point.date, availability: "UNAVAILABLE", evidence: { ...point.evidence, workstreamFilter: scope.evidence }, unavailableReasons: ["Workstream evidence is unavailable for the selected IDs."], excludedIssueCounts: excluded(point.excludedIssues) };
   const open = issues.filter((issue) => isOpen(issue, point.evidence.timeBoundary.endExclusive));
   const created = issues.filter((issue) => localDate(issue.timestamps.createdAt, options.timezone) === point.date);
   const resolved = issues.filter((issue) => localDate(issue.timestamps.resolvedAt, options.timezone) === point.date);
   const wantsOpen = needsOpen(options.metrics);
   const wantsResolved = options.metrics.includes("resolved") || options.metrics.includes("resolutionOutcome");
-  const output = { date: point.date, availability: "AVAILABLE", excludedIssueCounts: excluded(point.excludedIssues), evidence: point.evidence, unavailableReasons: [] };
+  const output = { date: point.date, availability: scope.evidence.availability, excludedIssueCounts: excluded(point.excludedIssues), evidence: { ...point.evidence, workstreamFilter: scope.evidence }, unavailableReasons: scope.evidence.availability === "AVAILABLE" ? [] : ["Workstream associations are incomplete."] };
   if (wantsOpen) output.open = openFacts(open, point.date, options);
   if (options.metrics.includes("created")) output.created = eventFacts(created, options);
   if (wantsResolved) {
@@ -136,10 +144,10 @@ function keys(issues) { return issues.map((issue) => issue.source.issueKey); }
 function excluded(values = []) { return { ineligible: values.filter((value) => /eligible/i.test(value.reason)).length, unknownContext: values.filter((value) => /UNKNOWN|context/i.test(value.reason)).length }; }
 
 function periodPoint(points, options) {
-  const available = points.filter((point) => point.availability === "AVAILABLE");
+  const available = points.filter((point) => point.availability !== "UNAVAILABLE");
   if (!available.length) return { date: null, availability: "UNAVAILABLE", unavailableReasons: [...new Set(points.flatMap((point) => point.unavailableReasons ?? []))] };
   const last = available.at(-1);
-  const output = { ...last, date: null, period: { from: available[0].date, to: last.date } };
+  const output = { ...last, availability: options.workstreamIds !== undefined && points.some((point) => point.availability !== "AVAILABLE") ? "PARTIALLY_AVAILABLE" : last.availability, date: null, period: { from: available[0].date, to: last.date } };
   if (output.created) output.created = sumEvents(available, "created", options);
   if (output.resolved) {
     output.resolved = sumEvents(available, "resolved", options);
@@ -149,7 +157,7 @@ function periodPoint(points, options) {
 }
 function sumEvents(points, field, options) { const includedIssueKeys = points.flatMap((point) => point[field]?.includedIssueKeys ?? []); return { issueCount: points.reduce((total, point) => total + (point[field]?.issueCount ?? 0), 0), ...(options.includeIssueKeys ? { includedIssueKeys } : {}) }; }
 function sumOutcomes(points) { const result = { DONE: 0, WONT_FIX: 0, BY_DESIGN: 0, DUPLICATE: 0, OTHER: 0, UNKNOWN: 0 }; for (const point of points) for (const key of Object.keys(result)) result[key] += point.resolved?.resolutionOutcomeCounts?.[key] ?? 0; return result; }
-function availabilityFor(points, inherited) { if (inherited === "UNAVAILABLE" || !points.some((point) => point.availability === "AVAILABLE")) return "UNAVAILABLE"; return points.some((point) => point.availability !== "AVAILABLE") || inherited === "PARTIALLY_AVAILABLE" ? "PARTIALLY_AVAILABLE" : "AVAILABLE"; }
+function availabilityFor(points, inherited) { if (inherited === "UNAVAILABLE" || !points.some((point) => point.availability !== "UNAVAILABLE")) return "UNAVAILABLE"; return points.some((point) => point.availability !== "AVAILABLE") || inherited === "PARTIALLY_AVAILABLE" ? "PARTIALLY_AVAILABLE" : "AVAILABLE"; }
 function validateFactsRequest({ ageBuckets, gameAreaIds, granularity, metrics }) {
   if (!["day", "period"].includes(granularity)) return "granularity must be day or period.";
   if (!Array.isArray(metrics) || !metrics.length || metrics.some((metric) => !supportedMetrics.has(metric))) return "metrics must contain only supported factual metrics.";

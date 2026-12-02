@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Reader public operation envelope v1",
+  "type": "object",
+  "required": [
+    "operation",
+    "parameters"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "operation": {
+      "enum": [
+        "requestLatestMajorRelease",
+        "requestLatestRelease",
+        "requestReleases",
+        "requestReleaseTimeline",
+        "requestReleaseDeadlineFacts",
+        "requestWorkstreams",
+        "requestIssueFacts",
+        "requestCycleTimeFacts",
+        "requestReleaseIssueSubset"
+      ]
+    },
+    "parameters": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "requestLatestMajorRelease"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parameters": {
+            "$ref": "latest-major-release-request.v1.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "requestReleaseDeadlineFacts"
+          },
+          "parameters": {
+            "required": [
+              "game"
+            ],
+            "properties": {
+              "game": {
+                "const": "wheel-of-fortune"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parameters": {
+            "$ref": "wof-release-deadline-facts-request.v1.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "requestWorkstreams"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parameters": {
+            "$ref": "workstreams.v1.schema.json#/$defs/request"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "requestIssueFacts",
+              "requestCycleTimeFacts",
+              "requestReleaseIssueSubset",
+              "requestReleaseDeadlineFacts"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parameters": {
+            "$ref": "workstreams.v1.schema.json#/$defs/filter"
+          }
+        }
+      }
+    }
+  ]
+}

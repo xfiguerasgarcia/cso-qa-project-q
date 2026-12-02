@@ -4169,6 +4169,15 @@
         "duplicate": 2,
         "other": 3,
         "total": 340
+      },
+      {
+        "date": "2026-11-30",
+        "done": 322,
+        "wontFix": 2,
+        "byDesign": 13,
+        "duplicate": 2,
+        "other": 3,
+        "total": 342
       }
     ],
     "WOF:DEV:WOF-LIVE-DEV-V1-2026-10-01:WOF-RESOLUTION-OUTCOME-V1-2026-10-01": [
@@ -4373,6 +4382,15 @@
         "duplicate": 0,
         "other": 0,
         "total": 1
+      },
+      {
+        "date": "2026-11-30",
+        "done": 0,
+        "wontFix": 0,
+        "byDesign": 0,
+        "duplicate": 0,
+        "other": 0,
+        "total": 0
       }
     ]
   }

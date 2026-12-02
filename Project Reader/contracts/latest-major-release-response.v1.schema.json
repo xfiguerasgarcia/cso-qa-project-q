@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Reader latest major release response v1",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "availability",
+    "game",
+    "version",
+    "liveDate",
+    "releaseId",
+    "platformDates",
+    "evidence",
+    "unavailableReasons"
+  ],
+  "properties": {
+    "contractVersion": {
+      "const": "1.0"
+    },
+    "availability": {
+      "enum": [
+        "AVAILABLE",
+        "UNAVAILABLE"
+      ]
+    },
+    "game": {
+      "type": "string"
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d+\\.\\d+(?:\\.0)?$"
+    },
+    "liveDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "releaseId": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "platformDates": {
+      "type": "object",
+      "required": [
+        "ios",
+        "android"
+      ],
+      "properties": {
+        "ios": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "android": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "description": "Stumble Guys uses Jira releaseDate; Dice uses the Asana rollout date. Separate platform dates are null for these games. WOF preserves Confluence platform dates."
+    },
+    "evidence": {
+      "type": "object",
+      "description": "Adapter-owned source evidence: JIRA / SPACE for Stumble Guys; ASANA Releases matched to Jira DICEPROJ for Dice; CONFLUENCE / 669255125 for WOF."
+    },
+    "unavailableReasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "availability": {
+            "const": "AVAILABLE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "liveDate": {
+            "type": "string"
+          },
+          "releaseId": {
+            "type": "string"
+          },
+          "unavailableReasons": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "version": {
+            "type": "null"
+          },
+          "liveDate": {
+            "type": "null"
+          },
+          "releaseId": {
+            "type": "null"
+          },
+          "unavailableReasons": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "game": {
+            "const": "dice-with-buddies"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "version": {
+            "pattern": "^\\d+\\.\\d+\\.0$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "game": {
+            "enum": [
+              "stumble-guys",
+              "wheel-of-fortune"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "version": {
+            "pattern": "^\\d+\\.\\d+$"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "releaseClassification": {
+      "description": "Additional game-owned release catalog/cohort metadata. Stumble Guys: two numeric components are major. Dice: exactly three numeric components ending in .0 are major; nonzero final components are minor/patch. Other names are unclassified.",
+      "type": "object",
+      "required": [
+        "releaseType",
+        "isMajorRelease"
+      ],
+      "oneOf": [
+        {
+          "properties": {
+            "releaseType": {
+              "const": "MAJOR"
+            },
+            "isMajorRelease": {
+              "const": true
+            }
+          }
+        },
+        {
+          "properties": {
+            "releaseType": {
+              "const": "PATCH"
+            },
+            "isMajorRelease": {
+              "const": false
+            }
+          }
+        },
+        {
+          "properties": {
+            "releaseType": {
+              "const": "UNKNOWN"
+            },
+            "isMajorRelease": {
+              "type": "null"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

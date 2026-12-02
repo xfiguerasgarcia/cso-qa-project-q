@@ -1,18 +1,29 @@
 {
-  "updatedAt": "2026-11-25T04:58:03.550Z",
+  "updatedAt": "2026-11-30T15:11:30.429Z",
   "pageId": "669255125",
-  "latestProductionVersion": "4.15.1",
-  "latestProductionReleaseDate": "2026-11-13",
+  "latestProductionVersion": "4.15.2",
+  "latestProductionReleaseDate": "2026-11-26",
   "releases": [
+    {
+      "name": "4.15.2",
+      "version": "4.15.2",
+      "iosStatus": "LIVE",
+      "androidStatus": "LIVE",
+      "iosLiveDate": "2026-11-26",
+      "androidLiveDate": "2026-11-26",
+      "isProduction": true,
+      "productionDate": "2026-11-26",
+      "releaseDate": "2026-11-26"
+    },
     {
       "name": "4.15.1",
       "version": "4.15.1",
-      "iosStatus": "LIVE",
-      "androidStatus": "LIVE",
+      "iosStatus": "SUPPORTED",
+      "androidStatus": "SUPPORTED",
       "iosLiveDate": "2026-11-15",
       "androidLiveDate": "2026-11-13",
-      "isProduction": true,
-      "productionDate": "2026-11-13",
+      "isProduction": false,
+      "productionDate": null,
       "releaseDate": "2026-11-13"
     },
     {

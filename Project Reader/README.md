@@ -62,7 +62,7 @@ The versioned v1.0 contract is [contracts/normalized-issue.v1.schema.json](contr
 
 The validated scope is SPACE Bug only. `UNKNOWN` remains the safe default when an affected version or its release state is absent.
 
-The v1 contract now also exposes Reader-owned `eligibility`, `resolutionOutcome`, `classifications`, `releaseContext`, and `lifecycle.cycleTime`. `classifications.playerFacing` preserves `originalLabels`, returns `PLAYER_FACING`, `NOT_PLAYER_FACING`, or `UNKNOWN`, lists `matchedLabels`, and preserves evidence. All public APIs are game-agnostic: callers select an adapter with `game`, while game-specific Jira fields and policy stay inside Reader. `requestIssueHistory(...)` defaults to the current Reader DEV/LIVE/UNKNOWN classification across its chart dates; any released Affects Version takes precedence and is LIVE. It can explicitly opt into true daily historical classification. Use `translateIssue`, `translateIssueLifecycleEvents`, `getGameRequestDefinition`, and `getGameCapabilityVersion` rather than game-named exports. `getSupportedGames()` lists registered adapters. The current Stumble Guys adapter identifier is `stumble-guys-space.v32`.
+The v1 contract now also exposes Reader-owned `eligibility`, `resolutionOutcome`, `classifications`, `releaseContext`, and `lifecycle.cycleTime`. `classifications.playerFacing` preserves `originalLabels`, returns `PLAYER_FACING`, `NOT_PLAYER_FACING`, or `UNKNOWN`, lists `matchedLabels`, and preserves evidence. All public APIs are game-agnostic: callers select an adapter with `game`, while game-specific Jira fields and policy stay inside Reader. `requestIssueHistory(...)` defaults to the current Reader DEV/LIVE/UNKNOWN classification across its chart dates; any released Affects Version takes precedence and is LIVE. It can explicitly opt into true daily historical classification. Use `translateIssue`, `translateIssueLifecycleEvents`, `getGameRequestDefinition`, and `getGameCapabilityVersion` rather than game-named exports. `getSupportedGames()` lists registered adapters. The current Stumble Guys adapter identifier is `stumble-guys-space.v35`.
 
 ## Project Q interface
 
@@ -80,23 +80,15 @@ Use [.env.example](.env.example) as the safe configuration template; place
 real values in the process environment or an uncommitted local configuration
 file, then restart the process that hosts Reader.
 
-Dice with Buddies (`dice-with-buddies.v3`) is Reader's second registered
-adapter. It publishes the same generic factual APIs as Stumble Guys, with
-Reader-issued priority IDs and Feature/Game Area IDs. Its configured source
-uses Reader-local Jira credentials plus
-`PROJECT_READER_DICE_WITH_BUDDIES_ASANA_TOKEN`:
-`PROJECT_READER_DICE_WITH_BUDDIES_JIRA_BASE_URL`,
-`PROJECT_READER_DICE_WITH_BUDDIES_JIRA_EMAIL`,
-`PROJECT_READER_DICE_WITH_BUDDIES_JIRA_API_TOKEN`, and
-`PROJECT_READER_DICE_WITH_BUDDIES_ASANA_TOKEN` are required. Optional
-`PROJECT_READER_DICE_WITH_BUDDIES_ASANA_BASE_URL` overrides the standard
-Asana endpoint. Dice uses the shared `CONFLUENCE_BASE_URL` for Confluence.
-Reader fetches Asana Releases
-project `1209554880845130` and Confluence glossary page `484180997` itself;
-it never exposes credentials or delegates those reads to Project Q. Dice
-player-facing facts are deliberately `UNSUPPORTED` until an approved policy is
-provided; Dice historical environment classification is deliberately
-`UNAVAILABLE` unless dated historical release-context evidence is added.
+Dice with Buddies (`dice-with-buddies.v6`) publishes the generic factual and
+release APIs with Reader-issued priority and Feature/Game Area IDs. Its source
+uses shared `JIRA_BASE_URL`, `JIRA_EMAIL`, `JIRA_API_TOKEN` and `ASANA_TOKEN`.
+Optional `ASANA_BASE_URL` overrides the standard Asana endpoint;
+`CONFLUENCE_BASE_URL` selects the shared Confluence tenant. Reader fetches Asana
+Releases project `1209554880845130` and Confluence glossary page `484180997`
+itself. The Client/Full rollout subtask date is the release milestone; parent
+task date ranges and Jira version dates are not substitutes. Reader retains
+explicit unavailable evidence when sources cannot be read.
 
 `scrabble-go`, `scrabble-2`, and `wheel-of-fortune` reuse the same shared
 deployment credentials: `JIRA_BASE_URL`, `JIRA_EMAIL`, and
@@ -110,6 +102,77 @@ Confluence Releases Data database `1994620992`; WOF parses Confluence Builds pag
 To retrieve the current latest release without inspecting the catalog, call
 `requestLatestRelease({ game: "stumble-guys" })`. Reader selects the eligible
 live release with the most recent valid release date.
+
+To retrieve Wheel of Fortune’s latest completed major release, import from the
+package entry point (including local `file:` installations):
+
+```js
+import { requestLatestMajorRelease, dispatchRequest } from "project-reader";
+
+await requestLatestMajorRelease({ game: "wheel-of-fortune" });
+// Equivalent generic dispatch:
+await dispatchRequest({
+  operation: "requestLatestMajorRelease",
+  parameters: { game: "wheel-of-fortune" },
+});
+```
+
+This returns `{ availability, game, version, liveDate, releaseId, platformDates,
+evidence, unavailableReasons }`. Only a Confluence Branch matching `^\d+\.\d+$`
+qualifies. Reader deduplicates branches and orders versions numerically, uses iOS
+Live Date / Android 100% rollout evidence regardless of current status, preserves
+platform dates, and uses the later date when they disagree. The release ID must
+map exactly to the selected major Jira version. Missing dates, an absent or
+ambiguous ID mapping, or source failure returns explicit `UNAVAILABLE` with null
+result fields. Stumble Guys also supports this operation using Jira-owned dates
+and release state. Dice also supports it using Asana rollout milestones and
+three-part versions ending in `.0`; other games currently return `UNAVAILABLE`. Unknown games throw
+`RangeError`; missing game and extra parameters (including `asOf`, `majorOnly`,
+and source data) throw `TypeError`. No fallback to `requestLatestRelease` occurs.
+The current operation accepts only `{ game }` and uses Reader’s configured source.
+
+`getSupportedOperations()` lists the generic release dispatcher operations.
+The request envelope is documented in `contracts/request.v1.schema.json`, with
+strict major-release parameters in
+`contracts/latest-major-release-request.v1.schema.json`.
+The capability is `latest-major-release`, implemented by `wheel-of-fortune.v5`.
+As validated on December 1, 2026: major `4.15`, live date `2026-11-12`, release ID
+`47394`; generic latest release remains patch `4.15.2` (ID `48563`).
+
+For pre/post-release defects, pass the returned `releaseId` directly into
+`requestReleaseIssueSubset({ game: "wheel-of-fortune", releaseId, cohort,
+asOf })`. Reader resolves the same selected Branch/date, even while a patch is
+currently LIVE. Available responses include `release.releaseDate`, `liveDate`,
+platform dates and evidence. Membership remains the exact selected Affects
+Version ID; patches are not automatically included. See the
+[WOF cohort integration example](docs/release-context-contract.md#wheel-of-fortune-major-release-cohorts).
+
+For Stumble Guys, use the same public operation:
+
+```js
+import { requestLatestMajorRelease, requestReleases } from "project-reader";
+
+const latestMajor = await requestLatestMajorRelease({ game: "stumble-guys" });
+const catalog = await requestReleases({ game: "stumble-guys", context: "LIVE" });
+const majorReleases = catalog.releases.filter((release) => release.isMajorRelease === true);
+```
+
+Stumble Guys `stumble-guys-space.v35` defines a major as exactly two numeric
+components (`0.104`, `1.105`, `1.00`, `0.99`); three-part names such as `0.105.5`
+are patches/minor releases. No fixed component width is required. Reader chooses
+the highest numeric eligible released major with a valid Jira release date,
+excluding archived and unreleased versions. `liveDate` comes from Jira
+`releaseDate`; separate platform dates are null. The response retains the same
+shape as WOF, with `evidence.source: "JIRA"` and `projectKey: "SPACE"`.
+Catalogue and cohort release metadata expose `releaseType` (`MAJOR`, `PATCH`,
+`UNKNOWN`) and `isMajorRelease` (`true`, `false`, `null`). Classification describes
+the version name; eligibility and release state still determine whether it is
+selectable. The returned ID works directly with existing Stumble Guys pre/post
+cohorts, whose `release.releaseDate` and `release.liveDate` match the selector.
+Patch IDs are not included automatically. `requestLatestRelease()` can still
+return a patch. The dispatcher and strict `{ game }` request shape are unchanged.
+The response and classification schema is
+`contracts/latest-major-release-response.v1.schema.json`.
 
 To retrieve dated releases within a window, call `requestReleaseTimeline`:
 
@@ -138,6 +201,40 @@ deadline })`. Reader returns total selected-release issues created before the
 deadline plus resolved, unresolved, and unavailable counts. It reconstructs
 the deadline state from Jira status history; it does not infer it from current
 status or final resolution date.
+
+WOF `wheel-of-fortune.v5` now supports the same release-deadline operation:
+
+```js
+import { requestLatestMajorRelease, requestReleaseDeadlineFacts } from "project-reader";
+
+const selected = await requestLatestMajorRelease({ game: "wheel-of-fortune" });
+if (selected.availability === "AVAILABLE") {
+  const facts = await requestReleaseDeadlineFacts({
+    game: "wheel-of-fortune",
+    releaseId: selected.releaseId,
+    deadline: "RELEASE_DATE",
+  });
+  // Use totalIssueCount and unresolvedAtDeadlineCount only when
+  // facts.availability is AVAILABLE; handle partial/unavailable history explicitly.
+}
+```
+
+This selects eligible exact-release pre-release bugs and reconstructs their
+status at local midnight at the start of the release date (`Europe/Madrid` by
+default). WOF `Closed` is completed; `Verify` and other non-Closed statuses are
+unresolved. Current status and final resolutiondate do not replace history.
+The response includes `totalIssueCount`, `resolvedByDeadlineCount`,
+`unresolvedAtDeadlineCount`, and `unavailableIssueCount`. Optional
+`includeIssueKeys: true` adds keys and per-issue status evidence. Missing history
+returns `PARTIALLY_AVAILABLE` or `UNAVAILABLE`, not an assumed zero. Empty,
+successfully read cohorts return AVAILABLE with zero counts.
+
+The consumer can calculate unresolved-at-release / total pre-release issues
+only with complete evidence and a nonzero denominator; Reader returns counts.
+LOCKDOWN_DATE remains explicitly unavailable without approved lockdown evidence.
+The dispatcher supports `operation: "requestReleaseDeadlineFacts"` with the
+same parameters. The WOF request schema is
+`contracts/wof-release-deadline-facts-request.v1.schema.json`.
 
 `getConfiguredSourceStatus({ game: "stumble-guys" })` reports only safe
 configured-source readiness metadata. It never returns credential values or
@@ -195,3 +292,41 @@ npm test
 1. Confirm whether `Undefined` should receive an explicit criticality mapping; it currently remains `UNKNOWN`.
 2. Confirm whether Fix Version should constrain any future KPI-specific query.
 3. No verified SPACE feature mapping exists; feature classification remains explicit `UNKNOWN`/`UNSUPPORTED` until evidence is supplied.
+
+## Reader-owned workstreams
+
+Stumble Guys `stumble-guys-space.v35` now supports
+`requestWorkstreams({ game: "stumble-guys" })` and optional `workstreamIds`
+on `requestIssueFacts`, `requestCycleTimeFacts`, `requestReleaseIssueSubset`
+and `requestReleaseDeadlineFacts`. M1 includes every numeric 0.xxx version and its patches (including 0.105.5);
+M2 is >= 1.0 and excludes every 0.xxx version. Reader uses its approved Affects
+Version association; consumers supply IDs only. Workstreams do not filter
+release selection. Missing/ambiguous associations stay explicit and filtered
+facts become partial/unavailable instead of silently returning zero.
+
+See [workstream usage, evidence, and safeguards](docs/workstreams.md).
+
+## Dice major releases
+
+```js
+import { requestLatestMajorRelease } from "project-reader";
+
+const release = await requestLatestMajorRelease({ game: "dice-with-buddies" });
+```
+
+Dice `dice-with-buddies.v6` treats exactly three numeric components ending in
+`.0` as major (`9.12.0`, `9.11.0`). Three-part versions with a nonzero final
+component are minor releases, exposed as `releaseType: "PATCH"` (`9.12.10`,
+`9.10.6`). `requestReleases` and cohort/deadline release metadata expose
+`releaseType` and `isMajorRelease`; consumers need no Dice version parser.
+
+The selector orders majors numerically, requires an Asana Client/Full rollout
+date on or before today and an exact non-archived Jira version ID, and returns
+the same public shape as SG/WOF: availability, game, version, liveDate,
+releaseId, platformDates, evidence and unavailableReasons. Separate platform
+dates are null for Dice. The returned ID/date can be passed directly into
+existing pre/post cohorts and release/lockdown deadline APIs. Release selection
+is independent of the latest minor and Asana list order. Only `{ game }` is
+accepted; no fallback to requestLatestRelease or a patch ID occurs.
+
+[Dice integration and validation](docs/dice-major-release-validation.md).

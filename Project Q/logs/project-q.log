@@ -669,3 +669,4 @@ Project Q is running at http://localhost:3000
 [Project Q] #7 completed in 60960ms: health game=2 mode=DEV
 [Project Q] #8 started: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=1m
 [Project Q] #8 completed in 21141ms: dashboard game=2 kpi=overall_aging mode=DEV view=trend range=1m
+Project Q is running at http://localhost:3000

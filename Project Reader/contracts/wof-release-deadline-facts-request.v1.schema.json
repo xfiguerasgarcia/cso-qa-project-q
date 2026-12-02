@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wheel of Fortune release deadline facts request v1",
+  "type": "object",
+  "required": ["game", "releaseId", "deadline"],
+  "additionalProperties": false,
+  "properties": {
+    "game": { "const": "wheel-of-fortune" },
+    "releaseId": { "oneOf": [{ "type": "string", "minLength": 1 }, { "type": "number" }] },
+    "deadline": { "enum": ["RELEASE_DATE", "LOCKDOWN_DATE"], "description": "RELEASE_DATE is supported. LOCKDOWN_DATE returns UNAVAILABLE until approved lockdown evidence exists." },
+    "includeIssueKeys": { "type": "boolean", "default": false },
+    "timezone": { "type": "string", "default": "Europe/Madrid", "description": "IANA reporting timezone; used for the pre-release creation-date window and local-midnight history boundary." },
+    "pageSize": { "type": "integer", "minimum": 1, "maximum": 1000 },
+    "changelogPageSize": { "type": "integer", "minimum": 1, "maximum": 1000, "default": 100 },
+    "changelogConcurrency": { "type": "integer", "minimum": 1, "maximum": 50, "default": 8 }
+  }
+}

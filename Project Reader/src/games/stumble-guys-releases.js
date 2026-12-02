@@ -1,3 +1,5 @@
+import { filterStumbleGuysWorkstreams } from "./stumble-guys-workstreams.js";
+import { unavailableMajorRelease } from "../latest-major-release.js";
 import { translateStumbleGuysIssue } from "./stumble-guys.js";
 import { getStumbleGuysRequestDefinition } from "./stumble-guys-space-capabilities.js";
 
@@ -33,6 +35,49 @@ export function requestStumbleGuysReleases({ context, asOf = null, historicalMod
   };
 }
 
+/** Same public operation as WOF, with Jira-owned SPACE release state and dates. */
+export function selectStumbleGuysLatestMajorRelease({ sourceVersions } = {}) {
+  const game = "stumble-guys";
+  const sourceEvidence = { source: "JIRA", projectKey: "SPACE" };
+  const unavailable = (reason) => unavailableMajorRelease(game, reason, sourceEvidence);
+  if (!Array.isArray(sourceVersions)) return unavailable("Jira version catalogue is unavailable.");
+  const catalog = requestStumbleGuysReleases({ context: "LIVE", sourceVersions });
+  const candidates = catalog.releases.filter((release) => release.isMajorRelease === true && validReleaseDate(release.releaseDate));
+  candidates.sort((a, b) => compareMajorVersion(b.name, a.name) || String(a.name).localeCompare(String(b.name)));
+  const selected = candidates[0];
+  if (!selected) return unavailable("No eligible released major version with a valid Jira release date is available.");
+  const version = selected.name.trim();
+  const matches = sourceVersions.filter((entry) => String(entry?.name ?? "").trim() === version);
+  const id = selected.id == null ? "" : String(selected.id).trim();
+  // Repeated identical rows are harmless; conflicting dates/state/identity fail closed.
+  if (!id || matches.some((entry) => String(entry.id ?? "").trim() !== id || entry.released !== true || entry.archived === true || validReleaseDate(entry.releaseDate) !== selected.releaseDate)
+      || sourceVersions.some((entry) => String(entry?.id ?? "").trim() === id && String(entry?.name ?? "").trim() !== version)) {
+    return unavailable(`An unambiguous Jira release ID and date mapped exactly to ${version} are unavailable.`);
+  }
+  return { contractVersion: "1.0", availability: "AVAILABLE", game, version, liveDate: selected.releaseDate, releaseId: id,
+    platformDates: { ios: null, android: null },
+    evidence: { ...sourceEvidence, jiraVersion: { id, name: version }, releaseDate: selected.releaseDate,
+      releaseType: "MAJOR", selectionPolicy: "Highest numeric two-part Jira version; released, non-archived, with a valid Jira release date.",
+      releaseEvidence: selected.evidence }, unavailableReasons: [],
+  };
+}
+
+/** Two numeric components are major; three are patch/minor; other names are unknown. */
+function releaseVersionKind(name) {
+  const normalized = String(name ?? "").trim();
+  const releaseType = /^\d+\.\d+$/.test(normalized) ? "MAJOR" : /^\d+\.\d+\.\d+$/.test(normalized) ? "PATCH" : "UNKNOWN";
+  return { releaseType, isMajorRelease: releaseType === "UNKNOWN" ? null : releaseType === "MAJOR" };
+}
+function validReleaseDate(value) {
+  const normalized = dateOnly(value);
+  return normalized && !Number.isNaN(Date.parse(normalized)) && new Date(normalized).toISOString().slice(0, 10) === normalized ? normalized : null;
+}
+function compareMajorVersion(left, right) {
+  const a = left.trim().split(".").map(BigInt); const b = right.trim().split(".").map(BigInt);
+  for (let i = 0; i < 2; i++) if (a[i] !== b[i]) return a[i] > b[i] ? 1 : -1;
+  return 0;
+}
+
 /**
  * Deprecated compatibility response. It retains release membership only;
  * release milestone subsets replace the former leakage decision output.
@@ -58,7 +103,7 @@ export function requestStumbleGuysReleaseIssues({ releaseId, context, asOf = nul
 }
 
 /** Source-backed, mutually exclusive DEV/RT/LIVE release milestone cohorts. */
-export async function requestStumbleGuysReleaseIssueSubset({ releaseId, cohort, asOf = null, historicalVersionStates = [], historicalMode = "exact", pageSize } = {}, source) {
+export async function requestStumbleGuysReleaseIssueSubset({ releaseId, cohort, asOf = null, historicalVersionStates = [], historicalMode = "exact", pageSize, workstreamIds } = {}, source) {
   const requestedAsOf = dateOnly(asOf);
   const request = { releaseId, cohort, asOf: requestedAsOf, historicalMode };
   if (!releaseId) return unavailableSubset(request, null, ["releaseId is required."]);
@@ -112,16 +157,19 @@ export async function requestStumbleGuysReleaseIssueSubset({ releaseId, cohort, 
     if (decision.included) issues.push({ ...issue, releaseMembership, milestoneSubset: decision.evidence });
     else excludedIssues.push({ key: issue.source.issueKey, reason: decision.reason, evidence: decision.evidence });
   }
+  const scoped = filterStumbleGuysWorkstreams(issues, workstreamIds);
+  for (const issue of scoped.excluded) excludedIssues.push({ key: issue.source.issueKey, reason: `Workstream: ${issue.workstream.state === "ASSIGNED" ? "WORKSTREAM_NOT_SELECTED" : issue.workstream.reason}`, workstream: issue.workstream });
   return {
-    contractVersion: "1.0", game: "stumble-guys", release: releaseSummary(release), cohort, asOf: requestedAsOf, availability: "AVAILABLE",
-    issues, includedIssueKeys: issues.map((issue) => issue.source.issueKey), excludedIssues,
+    contractVersion: "1.0", game: "stumble-guys", release: releaseSummary(release), cohort, asOf: requestedAsOf, availability: scoped.evidence.availability,
+    issues: scoped.issues, includedIssueKeys: scoped.issues.map((issue) => issue.source.issueKey), excludedIssues,
     evidence: {
+      workstreamFilter: scoped.evidence,
       eligibilityPolicy: "SPACE Bug; non-archived; non-Toolbox; labels supplied and not backtracking; selected Affects Version required.",
       boundaryRule: boundaryRule(cohort, release.releaseDate, release.lockdownDate, requestedAsOf),
       releaseState: release.eligibility, historicalState: release.historicalState,
       source: { requestDefinition: definition, issueCountReceived: sourceIssues.length, releaseMetadataSupplied: true, lockdownDateEvidenceSupplied: ["DEV_DEFECTS", "RT_DEFECTS"].includes(cohort) },
     },
-    unavailableReasons: [],
+    unavailableReasons: scoped.evidence.availability === "AVAILABLE" ? [] : ["Workstream association is UNKNOWN for one or more eligible selected-release issues."],
   };
 }
 
@@ -169,7 +217,7 @@ function unavailableSubset(request, release, unavailableReasons, source = {}) {
 }
 
 function releaseSummary(release) {
-  return { id: release?.id ?? null, name: release?.name ?? null, releaseDate: release?.releaseDate ?? null, lockdownDate: release?.lockdownDate ?? null, state: release?.context ?? "UNKNOWN", eligibility: release?.eligibility ?? { value: "UNKNOWN", reasons: ["Selected release was not supplied."], evidence: [] }, historicalState: release?.historicalState ?? null, evidence: release?.evidence ?? [] };
+  return { id: release?.id ?? null, name: release?.name ?? null, ...releaseVersionKind(release?.name), liveDate: release?.releaseDate ?? null, releaseDate: release?.releaseDate ?? null, lockdownDate: release?.lockdownDate ?? null, state: release?.context ?? "UNKNOWN", eligibility: release?.eligibility ?? { value: "UNKNOWN", reasons: ["Selected release was not supplied."], evidence: [] }, historicalState: release?.historicalState ?? null, evidence: release?.evidence ?? [] };
 }
 
 function translateRelease(version, options) {
@@ -180,7 +228,7 @@ function translateRelease(version, options) {
   const name = version.name ?? version.version_name ?? raw?.version_name ?? null;
   const released = current ? boolean(version.released) : boolean(raw?.released);
   const archived = current ? boolean(version.archived) : boolean(raw?.archived);
-  const releaseDate = current ? version.releaseDate ?? null : raw?.release_date ?? null;
+  const releaseDate = validReleaseDate(current ? version.releaseDate : raw?.release_date);
   const lockdown = lockdownDate({ id, name }, options.lockdownDates);
   const state = current ? "CURRENT" : observation ? options.historicalMode === "exact" ? "EXACT" : "LAST_KNOWN" : "UNAVAILABLE";
   const historicalState = {
@@ -195,7 +243,7 @@ function translateRelease(version, options) {
   if (releaseContext !== "UNKNOWN" && releaseContext !== options.context) reasons.push(`Release is ${releaseContext}, not ${options.context}.`);
   const value = reasons.length ? released === null ? "UNKNOWN" : "INELIGIBLE" : "ELIGIBLE";
   return {
-    id, name, released, archived, releaseDate, lockdownDate: lockdown.value,
+    id, name, ...releaseVersionKind(name), released, archived, releaseDate, lockdownDate: lockdown.value,
     eligibility: { value, reasons, evidence: [{ sourceField: "released", observedValue: released, interpretation: releaseContext }, { sourceField: "archived", observedValue: archived, interpretation: archived ? "INELIGIBLE" : "NOT_ARCHIVED" }, ...lockdown.evidence] },
     context: releaseContext, historicalState,
     source: { system: "jira", projectKey: "SPACE", versionId: id, versionName: name },

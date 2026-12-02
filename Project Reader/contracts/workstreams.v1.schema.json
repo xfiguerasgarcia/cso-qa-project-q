@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reader-owned workstream discovery and factual filtering v1",
+  "$defs": {
+    "request": {
+      "type": "object", "required": ["game"], "additionalProperties": false,
+      "properties": { "game": { "type": "string" } }
+    },
+    "filter": {
+      "type": "object", "required": ["game"],
+      "properties": {
+        "game": { "type": "string" },
+        "workstreamIds": { "type": "array", "minItems": 1, "items": { "enum": ["M1", "M2"] }, "description": "Optional. Omitted includes all states. Duplicate IDs are canonicalized. UNASSIGNED and UNKNOWN are classification states, not selectable IDs." }
+      },
+      "allOf": [{ "if": { "required": ["workstreamIds"] }, "then": { "properties": { "game": { "const": "stumble-guys" } } } }]
+    },
+    "discoveryResponse": {
+      "type": "object", "required": ["game", "availability", "workstreams", "evidence", "unavailableReasons"],
+      "properties": {
+        "game": { "type": "string" },
+        "availability": { "enum": ["AVAILABLE", "UNAVAILABLE"] },
+        "workstreams": { "type": "array", "items": { "type": "object", "required": ["id", "name", "status", "versionRule"], "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "status": { "enum": ["ACTIVE", "INACTIVE"] }, "versionRule": { "type": "string" } } } },
+        "evidence": { "type": "object" }, "unavailableReasons": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "filterEvidence": {
+      "type": "object", "required": ["availability", "applied", "selectedIds", "taxonomy", "includedIssueCount", "candidateIssueCount", "excludedIssueCount", "excludedCountsByReason"],
+      "properties": {
+        "availability": { "enum": ["AVAILABLE", "PARTIALLY_AVAILABLE", "UNAVAILABLE"] },
+        "applied": { "type": "boolean" },
+        "selectedIds": { "type": ["array", "null"], "items": { "type": "string" } },
+        "taxonomyVersion": { "type": ["string", "null"] },
+        "taxonomy": { "type": ["object", "null"] },
+        "candidateIssueCount": { "type": ["integer", "null"], "minimum": 0 },
+        "includedIssueCount": { "type": ["integer", "null"], "minimum": 0 },
+        "excludedIssueCount": { "type": ["integer", "null"], "minimum": 0 },
+        "excludedCountsByReason": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+        "classificationCounts": { "type": "object", "required": ["M1", "M2", "UNASSIGNED", "UNKNOWN"], "additionalProperties": { "type": "integer", "minimum": 0 } }
+      }
+    }
+  }
+}

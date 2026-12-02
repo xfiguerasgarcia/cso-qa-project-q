@@ -34,7 +34,7 @@ test("SPACE translation satisfies v1 and preserves Jira traceability", () => {
 });
 
 test("the public API is game-agnostic and routes Stumble Guys through its registered adapter", async () => {
-  assert.equal(getGameCapabilityVersion("stumble-guys"), "stumble-guys-space.v32");
+  assert.equal(getGameCapabilityVersion("stumble-guys"), "stumble-guys-space.v35");
   assert.deepEqual(getSupportedGames(), ["stfc", "stumble-guys", "dice-with-buddies", "scrabble-go", "scrabble-2", "wheel-of-fortune"]);
   assert.ok(getGameCapabilities("stumble-guys").includes("release-catalog"));
   assert.throws(() => translateIssue({ game: "unknown-game", issue: {} }), /Unsupported game/);
@@ -672,7 +672,7 @@ test("Project Q can request a SPACE use case without assembling JQL", async () =
   const source = createJiraSource({ searchPage: async (request) => { received = request; return { issues: [raw("SPACE-REQUEST", [released], "P1", { project: { key: "SPACE" }, issuetype: { name: "Bug" }, components: [] })], isLast: true }; } });
   const response = await requestStumbleGuysIssues({ context: "LIVE" }, source);
   assert.match(received.jql, /project = SPACE/);
-  assert.equal(response.capabilityVersion, "stumble-guys-space.v32");
+  assert.equal(response.capabilityVersion, "stumble-guys-space.v35");
   assert.deepEqual(response.issues.map((issue) => issue.source.issueKey), ["SPACE-REQUEST"]);
 });
 

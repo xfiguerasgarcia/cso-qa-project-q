@@ -18,10 +18,12 @@
     "component-classification": "Reader interpretation of Jira Components",
     "feature-classification": "Reader interpretation of a game Feature",
     "game-areas": "Reader-issued Game Area catalogue and facts",
+    "workstreams": "Reader-owned workstream taxonomy, issue classification and factual filtering",
     "player-facing": "Reader player-facing classification",
     "release-context": "Current release context used for environment interpretation",
     "historical-release-state": "As-of release-state evidence for historical environment classification",
     "release-catalog": "Reader-owned release selection and catalog",
+    "latest-major-release": "Latest completed major release by adapter-owned numeric version rules",
     "release-timeline": "Dated release list with Reader-owned status",
     "release-membership": "Selected Affects Version membership",
     "release-cohorts": "Pre/post/DEV/RT release issue subsets",
@@ -45,7 +47,7 @@
       }
     },
     "stumble-guys": {
-      "adapterCapabilityVersion": "stumble-guys-space.v32",
+      "adapterCapabilityVersion": "stumble-guys-space.v35",
       "owner": "Xavier Figueras",
       "sources": {
         "jira": "Jira SPACE Bugs, versions, issue fields, and changelog",
@@ -53,6 +55,8 @@
         "lockdown": "Reader-owned approved lockdown metadata"
       },
       "capabilities": {
+        "workstreams": { "status": "AVAILABLE", "source": "Reader taxonomy + Jira Affects Version", "evidenceRequirement": "Taxonomy stumble-guys.workstreams.v2: M1 = all numeric versions with major component 0, including patches such as 0.105.5; M2 = numeric major component >= 1; all 0.xxx excluded from M2. All associated Affects Versions must unambiguously agree. Missing evidence is UNKNOWN; known nonmatching or empty associations are UNASSIGNED.", "supportedOperations": ["requestIssueFacts", "requestCycleTimeFacts", "requestReleaseIssueSubset", "requestReleaseDeadlineFacts"], "taxonomyVersion": "stumble-guys.workstreams.v2", "testEvidence": "test/workstreams.test.js", "limitation": "Current issue Affects Version association, even for historical factual contexts. UNKNOWN filtered associations produce partial/unavailable facts; no release-selection filtering." },
+        "latest-major-release": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira SPACE version name has exactly two numeric components; released=true, not archived, valid releaseDate, and an unambiguous exact Jira ID mapping. Numeric version ordering; 1.00 and 0.104 are major, 0.105.5 is a patch.", "testEvidence": "test/stumble-guys-major-release.test.js", "limitation": "Current-only read. Only game is accepted; unsupported parameters throw validation errors. Missing evidence returns UNAVAILABLE." },
         "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Project, issue type, status, and Components must be supplied.", "testEvidence": "SPACE eligibility fixtures" },
         "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; P0/P1 are critical.", "testEvidence": "SPACE priority fixtures" },
         "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied; the approved Done, Won't Fix, By Design, Duplicate, and Other grouping is applied.", "testEvidence": "resolution outcome fixtures" },
@@ -76,7 +80,7 @@
       }
     },
     "dice-with-buddies": {
-      "adapterCapabilityVersion": "dice-with-buddies.v5",
+      "adapterCapabilityVersion": "dice-with-buddies.v6",
       "owner": "Xavier Figueras",
       "sources": {
         "jira": "Jira DICEPROJ Bugs, versions, issue fields, and changelog",
@@ -84,6 +88,7 @@
         "confluence": "Reader-owned Confluence QA Labels Glossary 484180997"
       },
       "capabilities": {
+        "latest-major-release": { "status": "AVAILABLE", "source": "asana+jira", "evidenceRequirement": "Exactly three numeric version components with final component .0; valid Asana Releases Client/Full rollout date on or before today and exact, non-archived Jira DICEPROJ version ID. Numeric ordering, independent of current minor release or Asana list order.", "testEvidence": "test/dice-major-release.test.js", "limitation": "Current-only reading; only game is accepted. Missing or ambiguous selected identity/date returns UNAVAILABLE. Screenshot task date ranges, Jira dates and release flags do not replace Asana rollout evidence." },
         "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Project, issue type, status, Components, and Labels must be supplied.", "testEvidence": "Dice eligibility fixtures" },
         "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; Blocker/Critical are critical.", "testEvidence": "Dice priority fixtures" },
         "priority-dimensions": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Reader-issued Dice priority catalogue is configured.", "testEvidence": "Dice priority dimension fixtures" },
@@ -150,10 +155,12 @@
       }
     },
     "wheel-of-fortune": {
-      "adapterCapabilityVersion": "wheel-of-fortune.v2",
+      "adapterCapabilityVersion": "wheel-of-fortune.v5",
       "owner": "Xavier Figueras",
       "sources": { "jira": "Jira WOF Bugs, versions, issue fields, and changelog", "confluence": "Reader-owned Confluence Builds 669255125" },
       "capabilities": {
+        "release-deadline-facts": { "status": "PARTIAL", "source": "confluence+jira", "supportedDeadlines": ["RELEASE_DATE"], "deadlineAvailability": { "RELEASE_DATE": "AVAILABLE", "LOCKDOWN_DATE": "UNSUPPORTED" }, "evidenceRequirement": "Exact selected-release pre-release WOF Bug cohort, completed Confluence live date and complete Jira status changelog are required. Closed is completed at the local-midnight release boundary.", "limitation": "RELEASE_DATE is supported. LOCKDOWN_DATE remains unavailable without an approved lockdown date. Missing status evidence is counted as unavailable, never inferred from current status or resolutiondate.", "testEvidence": "test/wof-release-deadline-facts.test.js" },
+        "latest-major-release": { "status": "AVAILABLE", "source": "confluence+jira", "evidenceRequirement": "Confluence 669255125 Branch matching ^\\d+\\.\\d+$, valid iOS Live Date or Android completed rollout date, and an exact Jira version ID mapping. Numeric version ordering; later platform date completes release.", "testEvidence": "test/latest-major-release.test.js", "limitation": "Current-only read; unsupported parameters throw validation errors. Missing or ambiguous Jira mapping returns UNAVAILABLE." },
         "issue-eligibility": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "WOF Bug scope and workflow status must be supplied.", "testEvidence": "WOF adapter fixtures" },
         "priority-criticality": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Priority must be supplied; Blocker/Critical are critical.", "testEvidence": "WOF adapter fixtures" },
         "resolution-outcomes": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Jira Resolution and Status must be supplied.", "testEvidence": "WOF adapter fixtures" },
@@ -165,7 +172,7 @@
         "release-catalog": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A production LIVE build in Confluence must match a numeric Jira version.", "testEvidence": "WOF adapter fixtures" },
         "release-timeline": { "status": "AVAILABLE", "source": "confluence", "evidenceRequirement": "A dated LIVE Confluence build must match a non-archived numeric Jira version.", "testEvidence": "adapter-owned release timeline fixtures" },
         "release-membership": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Selected Jira version and issue Affects Versions must be supplied.", "testEvidence": "WOF adapter fixtures" },
-        "release-cohorts": { "status": "PARTIAL", "source": "confluence", "evidenceRequirement": "Release date is available from the Builds source.", "limitation": "PRE_RELEASE_DEFECTS and POST_RELEASE_DEFECTS are supported; DEV_DEFECTS and RT_DEFECTS remain unavailable because no approved lockdown date exists.", "testEvidence": "WOF release cohort fixtures" },
+        "release-cohorts": { "status": "PARTIAL", "source": "confluence", "evidenceRequirement": "Selected exact Jira release ID must map unambiguously to a Branch and completed platform live-date evidence from Builds 669255125, shared with the major-release selector.", "limitation": "PRE_RELEASE_DEFECTS and POST_RELEASE_DEFECTS are supported; DEV_DEFECTS and RT_DEFECTS remain unavailable because no approved lockdown date exists.", "testEvidence": "test/wof-release-cohorts.test.js" },
         "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current production build context are required.", "testEvidence": "WOF factual API fixtures" },
         "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "WOF factual API fixtures" }
       }
