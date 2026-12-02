@@ -3,6 +3,7 @@ import { requestStumbleGuysWorkstreams, createStumbleGuysWorkstreamFilter } from
 import { unavailableMajorRelease } from "./latest-major-release.js";
 import { STUMBLE_GUYS_SPACE } from "./config/stumble-guys.js";
 import { STFC } from "./config/stfc.js";
+import { tripeaksAdapter } from "./games/tripeaks.js";
 import { STFC_CAPABILITIES, STFC_CAPABILITY_VERSION, getStfcReleaseTimelineRecords, getStfcRequestDefinition, requestStfcReleases, translateStfcIssue } from "./games/stfc.js";
 import { translateStumbleGuysIssue } from "./games/stumble-guys.js";
 import {
@@ -105,6 +106,7 @@ const adapters = Object.freeze({
   "scrabble-go": Object.freeze(scrabbleAdapter(SCRABBLE_GO, "scrabble-go.v3")),
   "scrabble-2": Object.freeze(scrabbleAdapter(SCRABBLE_2, "scrabble-2.v3")),
   "wheel-of-fortune": Object.freeze(wheelOfFortuneAdapter),
+  tripeaks: tripeaksAdapter,
 });
 
 export function getGameAdapter(game) {

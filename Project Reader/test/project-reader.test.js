@@ -35,7 +35,7 @@ test("SPACE translation satisfies v1 and preserves Jira traceability", () => {
 
 test("the public API is game-agnostic and routes Stumble Guys through its registered adapter", async () => {
   assert.equal(getGameCapabilityVersion("stumble-guys"), "stumble-guys-space.v35");
-  assert.deepEqual(getSupportedGames(), ["stfc", "stumble-guys", "dice-with-buddies", "scrabble-go", "scrabble-2", "wheel-of-fortune"]);
+  assert.deepEqual(getSupportedGames(), ["stfc", "stumble-guys", "dice-with-buddies", "scrabble-go", "scrabble-2", "wheel-of-fortune", "tripeaks"]);
   assert.ok(getGameCapabilities("stumble-guys").includes("release-catalog"));
   assert.throws(() => translateIssue({ game: "unknown-game", issue: {} }), /Unsupported game/);
   const source = createJiraSource({ searchPage: async () => ({ issues: [raw("SPACE-GENERIC", [released], "P1", { project: { key: "SPACE" }, issuetype: { name: "Bug" }, components: [] })], isLast: true }) });

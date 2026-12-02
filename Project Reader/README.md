@@ -1,5 +1,9 @@
 # Project Reader
 
+Tripeaks (`tripeaks.v2`) now supports TP Bug eligibility and priority interpretation.
+See the [Tripeaks contract and integration examples](docs/tripeaks-adapter.md)
+for confirmed rules and pending DEV/LIVE and spreadsheet release evidence.
+
 ## Historical Stumble Guys release state
 
 Reader can preserve raw SPACE Jira-version observations in its own durable,

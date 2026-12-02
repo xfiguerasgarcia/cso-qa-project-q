@@ -11,6 +11,11 @@ let testResolver = null;
 let localEnvironmentLoaded = false;
 
 registerConfiguredSourceProfile({
+  game: "tripeaks", sourceType: "jira", projectKey: "TP",
+  configuration: { baseUrl: "JIRA_BASE_URL", email: "JIRA_EMAIL", token: "JIRA_API_TOKEN", timeout: "JIRA_SOURCE_TIMEOUT_MS" },
+});
+
+registerConfiguredSourceProfile({
   game: "stumble-guys", sourceType: "jira", projectKey: "SPACE",
   configuration: {
     // Jira credentials are deployment-wide and shared by game adapters.

@@ -1,5 +1,9 @@
 # Project Reader capabilities
 
+Tripeaks `tripeaks.v2` adds issue eligibility, priority criticality and priority
+dimensions. All other Tripeaks capabilities remain unsupported; see the
+[Tripeaks contract](tripeaks-adapter.md) for pending team and spreadsheet evidence.
+
 Project Reader translates authorized source evidence into normalized,
 issue-level facts. It does not calculate project KPIs, rates, thresholds,
 health states, dashboards, or scores.

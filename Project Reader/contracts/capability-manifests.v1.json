@@ -176,6 +176,45 @@
         "issue-history": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and current production build context are required.", "testEvidence": "WOF factual API fixtures" },
         "issue-facts": { "status": "AVAILABLE", "source": "jira", "evidenceRequirement": "Bounded Jira candidate query and requested fact evidence are required.", "testEvidence": "WOF factual API fixtures" }
       }
+    },
+    "tripeaks": {
+      "adapterCapabilityVersion": "tripeaks.v2",
+      "owner": "Xavier Figueras",
+      "sources": {
+        "jira": "Jira TP (project ID 11024) Bug metadata and raw issue fields; validated 2026-12-02"
+      },
+      "capabilities": {
+        "issue-eligibility": {
+          "status": "AVAILABLE",
+          "source": "jira",
+          "evidenceRequirement": "TP Bug with explicit Components evidence. Exclude exact WebStore (13411) only, including when another component is also present; no status or label exclusions in the bugbase. Missing scope evidence stays UNKNOWN.",
+          "testEvidence": "test/tripeaks-adapter.test.js"
+        },
+        "priority-criticality": {
+          "status": "AVAILABLE",
+          "source": "jira",
+          "evidenceRequirement": "Raw Jira Priority: Blocker and High are CRITICAL; Medium, Minor and Low are NON_CRITICAL. Undefined, missing and unmapped values remain UNKNOWN.",
+          "testEvidence": "test/tripeaks-adapter.test.js"
+        },
+        "priority-dimensions": {
+          "status": "AVAILABLE",
+          "source": "jira",
+          "evidenceRequirement": "Reader-owned priority catalogue follows the six team-approved Jira priorities; UNKNOWN is an additional missing/unmapped evidence bucket.",
+          "testEvidence": "test/tripeaks-adapter.test.js"
+        },
+        "release-context": {
+          "status": "UNSUPPORTED",
+          "source": null,
+          "evidenceRequirement": "Approved policy: any affected version with confirmed player rollout makes LIVE; all affected versions confirmed internal/testing only makes DEV; otherwise UNKNOWN. Raw Jira versions are validated, but the authoritative rollout source and mapping remain unvalidated.",
+          "limitation": "Rollout source integration is pending. Normal source-backed reads remain UNKNOWN; do not infer confirmation from Jira release flags or dates."
+        },
+        "latest-major-release": {
+          "status": "UNSUPPORTED",
+          "source": null,
+          "evidenceRequirement": "Team-approved major naming rule is exactly three numeric components ending in .0 (16.4.0, 16.5.0). Authoritative spreadsheet identity, columns, release-completion dates and version matching remain unvalidated.",
+          "limitation": "Naming alone cannot establish the latest completed major release; spreadsheet access is pending."
+        }
+      }
     }
   }
 }
